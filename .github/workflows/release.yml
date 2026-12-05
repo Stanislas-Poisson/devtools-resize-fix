@@ -1,7 +1,8 @@
 name: Release
 
 # A tag X.Y.Z (or X.Y.Z-prerelease) on main publishes the release: one zip per browser and its checksum, with the notes
-# generated from the pull requests.
+# generated from the pull requests. When the secret CRX_PRIVATE_KEY is set, the chromium build is also signed as a CRX:
+# the file to upload to the Chrome Web Store, which requires it for verified uploads (HOWTO.md#signed-uploads).
 on:
   push:
     tags: ['*']
@@ -13,6 +14,8 @@ permissions:
 env:
   GH_TOKEN: ${{ github.token }}
   VERSION_TAG_REGEX: ${{ vars.VERSION_TAG_REGEX }}
+  # A secret cannot be read in an `if`: this tells whether it is set, without its value.
+  HAS_CRX_KEY: ${{ secrets.CRX_PRIVATE_KEY != '' }}
 
 jobs:
   release:
@@ -87,8 +90,38 @@ jobs:
             sha256sum "$zip" > "${zip}.sha256"
           done
 
+      - name: Sign the chromium build as a CRX
+        if: env.HAS_CRX_KEY == 'true'
+        env:
+          CRX_PRIVATE_KEY: ${{ secrets.CRX_PRIVATE_KEY }}
+        run: |
+          work="$RUNNER_TEMP/crx"
+          trap 'rm -rf "$work"' EXIT
+          mkdir -p "$work"
+
+          # The key is written to a file that only this step can read, and removed at the end
+          (umask 077; printf '%s\n' "$CRX_PRIVATE_KEY" > "$work/key.pem")
+
+          zip=$(ls dist/*-chromium.zip)
+          unzip -q "$zip" -d "$work/ext"
+          google-chrome --headless=new --no-sandbox \
+            --pack-extension="$work/ext" --pack-extension-key="$work/key.pem"
+
+          crx="${zip%.zip}.crx"
+          mv "$work/ext.crx" "$crx"
+
+          # A CRX3 file starts with "Cr24" and the version 3
+          if [ "$(head -c 4 "$crx")" != "Cr24" ]; then
+            echo "::error::$crx is not a CRX file."
+            exit 1
+          fi
+
+          sha256sum "$crx" > "${crx}.sha256"
+
       - name: Create the release
         run: |
+          # No CRX file without the key: the pattern must then match nothing, not stay as it is
+          shopt -s nullglob
           flags=(--latest)
           if [[ $GITHUB_REF_NAME == *-* ]]; then
             flags=(--prerelease --latest=false)
@@ -99,4 +132,4 @@ jobs:
             --title "${GITHUB_REPOSITORY#*/} $GITHUB_REF_NAME" \
             --generate-notes \
             "${flags[@]}" \
-            dist/*.zip dist/*.sha256
+            dist/*.zip dist/*.crx dist/*.sha256

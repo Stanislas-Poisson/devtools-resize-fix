@@ -120,4 +120,4 @@ No login, account, or configuration is required. To verify: open DevTools (F12),
 
 The dashboard can require that every update is signed with a key of the maintainer
 ([Protect your package updates](https://developer.chrome.com/docs/webstore/update#protect-package-updates)).
-The decision and the steps are in `TODO.md`. The private key is never in this repository.
+The steps are in the HOWTO ([signed uploads](../HOWTO.md#signed-uploads)); the release attaches the signed CRX. The private key is never in this repository.

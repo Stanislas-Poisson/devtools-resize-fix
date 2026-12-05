@@ -157,6 +157,38 @@ messages is a warning: they are shown in English. The links of the notice of a l
 The CI builds, checks, tests, and only then makes the zip. A tag `X.Y.Z` on `main` makes the release with the zip and its
 checksum.
 
+### Signed uploads
+
+The Chrome Web Store can require that every update is signed with a key of the maintainer
+([Protect your package updates](https://developer.chrome.com/docs/webstore/update#protect-package-updates)): a stolen
+developer account is then not enough to publish. The store gets the public key and takes a CRX file signed with the
+private one, not a zip. The release makes that CRX from the chromium zip when the secret `CRX_PRIVATE_KEY` is set on the
+repository, and attaches it to the release, with its checksum. The upload to the store stays a manual step: the CRX of the
+release, in the dashboard (Package, Upload new package).
+
+The private key is never in this repository, in the Google account, or in a command line. One key for each extension.
+The file on the machine is only a passage: it is read once to set the secret of the repository and to make the encrypted
+copy, then destroyed.
+
+```bash
+# 1. The key, in a folder that only you can read
+(umask 077; mkdir -p ~/.config/crx-keys)
+(umask 077; openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:2048 -out ~/.config/crx-keys/devtools-resize-fix.pem)
+
+# 2. The public key, to paste in the dashboard (Package, Verified uploads)
+openssl rsa -in ~/.config/crx-keys/devtools-resize-fix.pem -pubout
+
+# 3. The secret of the repository, read from the file: the value is not on the command line
+bash -ic 'ghp secret set CRX_PRIVATE_KEY --repo Stanislas-Poisson/devtools-resize-fix < ~/.config/crx-keys/devtools-resize-fix.pem'
+
+# 4. The encrypted copy in kb-secrets, checked, and the file on the machine destroyed (make encrypt shreds it)
+cd ~/code/kb-secrets
+make encrypt SRC=$HOME/.config/crx-keys/devtools-resize-fix.pem NAME=Cles_CRX/devtools-resize-fix
+make decrypt Cles_CRX/devtools-resize-fix | openssl rsa -noout -check
+```
+
+A lost key means a request to the support of the store, which can take up to a week.
+
 ## Rebuilding the icons
 
 Icons are generated deterministically with Pillow, no external assets, into `public/icons`:
