@@ -1,6 +1,6 @@
 # Privacy Policy - DevTools Resize Fix
 
-Last updated: 2026-07-09
+Last updated: 2026-12-05
 
 **DevTools Resize Fix does not collect, transmit, or share any user data of
 any kind.** It stores a small amount of technical diagnostic data, but only
