@@ -121,6 +121,16 @@ async function assertExtensionLoaded(driver, base) {
   )
 }
 
+// The page of the options is opened the way the tests open it, with a short limit: a page that does not draw fails the
+// start, with what it shows, and not each of the tests after a minute.
+async function assertPageDraws(driver, base) {
+  const first = await driver.getWindowHandle()
+
+  await openPage(driver, `${base}options/index.html`, 'main h2', 25_000)
+  await driver.close()
+  await driver.switchTo().window(first)
+}
+
 // The version, the user agent, and the file and the command line of the browser (its page chrome://version).
 async function describeBrowser(driver) {
   const capabilities = await driver.getCapabilities()
@@ -175,6 +185,7 @@ async function launchOnce(dir, devtools) {
     await driver.get(`${base}options/index.html`)
     await driver.executeScript('return document.readyState')
     await assertExtensionLoaded(driver, base)
+    await assertPageDraws(driver, base)
   } catch (error) {
     await driver.quit().catch(() => {})
     throw error
@@ -229,7 +240,7 @@ export async function launch({
 }
 
 // Opens a page of the extension in a new tab and waits until it has drawn its content (the element `ready`).
-export async function openPage(driver, url, ready) {
+export async function openPage(driver, url, ready, timeout = 60_000) {
   await driver.switchTo().newWindow('tab')
   await driver.get(url)
 
@@ -240,7 +251,7 @@ export async function openPage(driver, url, ready) {
           `return !!document.querySelector(arguments[0])`,
           ready,
         ),
-      { message: `${url} to draw ${ready}` },
+      { message: `${url} to draw ${ready}`, timeout },
     )
   } catch (error) {
     // What the page shows when it does not draw: without it, a run on a machine that cannot be reached says nothing.
