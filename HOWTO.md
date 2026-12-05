@@ -139,6 +139,11 @@ two browsers that `browsers.json` supports. A browser is added to the list of th
 before: the tests of a browser that the extension does not claim would only test another one. The tests run under
 `xvfb-run`, as above.
 
+Since Chrome 137, the Chrome of a machine ignores `--load-extension`, which the tests use to load the build: the extension
+is then blocked (`ERR_BLOCKED_BY_CLIENT`). The tests need Chrome for Testing. Selenium Manager downloads it when no Chrome
+is installed, as on a machine like yours; on the runner, which has Chrome, the CI downloads it and gives its path in
+`CHROME_BINARY`, which the tests use when it is set.
+
 ### Add a language
 
 Two things, nothing else:

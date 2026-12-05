@@ -110,7 +110,8 @@ const args = (dir, devtools) => [
 // an error page that counts as loaded. The address says it: the run stops here, with what the browser is, instead of
 // waiting on every test.
 async function assertExtensionLoaded(driver, base) {
-  const url = await driver.getCurrentUrl()
+  // The page tells where it is: getCurrentUrl answers the address that was asked for, even for an error page.
+  const url = await driver.executeScript('return location.href')
 
   if (url.startsWith(base)) {
     return
@@ -170,8 +171,14 @@ async function launchOnce(dir, devtools) {
       .excludeSwitches('disable-extensions')
       .setLoggingPrefs({ browser: 'ALL' })
 
-    // Chrome for Testing, downloaded by Selenium Manager: the Chrome of a machine can ignore --load-extension.
-    options.setBrowserVersion('stable')
+    // Chrome for Testing: the Chrome of a machine ignores --load-extension (since Chrome 137). Without CHROME_BINARY,
+    // Selenium Manager takes the Chrome that is installed, and downloads Chrome for Testing only if there is none.
+    if (process.env.CHROME_BINARY) {
+      options.setChromeBinaryPath(process.env.CHROME_BINARY)
+    } else {
+      options.setBrowserVersion('stable')
+    }
+
     builder.forBrowser(Browser.CHROME).setChromeOptions(options)
   }
 
