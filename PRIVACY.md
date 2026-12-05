@@ -28,15 +28,19 @@ panel after a reload).
 Two things live in `chrome.storage.local` (never synced, never
 transmitted, cleared if you remove the extension):
 
-- **Settings** - the nudge size (px) and restore delay (ms) you set on
-  the options page, plus whether the fix is enabled.
+- **Settings** - what you choose on the options page: whether the fix is
+  enabled, the nudge size (px) and restore delay (ms), the language, the
+  appearance (theme, colour vision, contrast, motion, text size and
+  spacing), and whether the debug log is kept.
 - **Debug log** - a rolling log (last 100 entries) of the extension's own
   operations: window IDs, dimensions, and timing of each resize cycle.
   No page URL, title, or content is ever included. This log exists
   because `devtools_page` scripts have no console reachable through
-  normal DevTools inspection; it's visible at
-  `chrome-extension://<extension-id>/debug.html`, a plain page you have
-  to navigate to on purpose - nothing is shown automatically.
+  normal DevTools inspection. It is shown in the **Debug log** view of
+  the options page, only when you open it on purpose - nothing is shown
+  automatically. It is on by default: turn it off with the switch at the
+  top of that view and nothing is recorded; the **Clear** button deletes
+  what is already there.
 
 ## Permissions used
 
@@ -50,9 +54,9 @@ transmitted, cleared if you remove the extension):
 ## Source code
 
 The full source is public and MIT-licensed:
-https://github.com/Stanislas-Poisson/devtools-resize-fix
+<https://github.com/Stanislas-Poisson/devtools-resize-fix>
 
 ## Contact
 
 Questions or concerns: open an issue at
-https://github.com/Stanislas-Poisson/devtools-resize-fix/issues
+<https://github.com/Stanislas-Poisson/devtools-resize-fix/issues>
