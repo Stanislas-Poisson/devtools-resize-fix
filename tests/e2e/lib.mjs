@@ -106,6 +106,42 @@ const args = (dir, devtools) => [
   '--disable-features=DisableLoadExtensionCommandLineSwitch',
 ]
 
+// A browser that ignores --load-extension (the Chrome of a machine, since Chrome 137) answers a page of the extension with
+// an error page that counts as loaded. The address says it: the run stops here, with what the browser is, instead of
+// waiting on every test.
+async function assertExtensionLoaded(driver, base) {
+  const url = await driver.getCurrentUrl()
+
+  if (url.startsWith(base)) {
+    return
+  }
+
+  throw new Error(
+    `the extension is not loaded: the first page is ${url}\n${await describeBrowser(driver)}`,
+  )
+}
+
+// The version, the user agent, and the file and the command line of the browser (its page chrome://version).
+async function describeBrowser(driver) {
+  const capabilities = await driver.getCapabilities()
+  const lines = [
+    `browser: ${capabilities.getBrowserName()} ${capabilities.getBrowserVersion()}`,
+    `driver: ${JSON.stringify(capabilities.get('chrome') ?? capabilities.get('msedge') ?? {})}`,
+  ]
+
+  try {
+    await driver.get('chrome://version')
+    const text = await driver.executeScript(
+      `return document.body.innerText.split('\\n').filter((line) => /executable|command line|version|user agent/i.test(line)).join(' | ').slice(0, 900)`,
+    )
+    lines.push(`chrome://version: ${text}`)
+  } catch (error) {
+    lines.push(`chrome://version: not readable (${error.message})`)
+  }
+
+  return lines.join('\n')
+}
+
 async function launchOnce(dir, devtools) {
   const builder = new Builder()
 
@@ -138,6 +174,7 @@ async function launchOnce(dir, devtools) {
     await driver.manage().setTimeouts({ pageLoad: 30_000, script: 30_000 })
     await driver.get(`${base}options/index.html`)
     await driver.executeScript('return document.readyState')
+    await assertExtensionLoaded(driver, base)
   } catch (error) {
     await driver.quit().catch(() => {})
     throw error
