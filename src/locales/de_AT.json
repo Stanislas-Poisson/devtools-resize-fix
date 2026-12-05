@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Behebt den Chromium-Fehler, bei dem angedockte DevTools das Seitenlayout nach dem Neuladen zerstören."
+  },
+  "options": {
+    "title": "Einstellungen",
+    "enabled": "Aktiviert",
+    "enabledHelp": "Schaltet die Korrektur vollständig ab, ohne die Erweiterung zu entfernen.",
+    "language": "Sprache",
+    "languageAuto": "Dem Browser folgen",
+    "languageUnreviewed": "Diese Übersetzung wurde nicht von einer Person geprüft, die die Sprache spricht. Sie kann Fehler enthalten.",
+    "languageReport": "Fehler melden",
+    "languageEdit": "In der Datei korrigieren",
+    "nudgePx": "Größe der Verschiebung (px)",
+    "nudgePxHelp": "Um wie viele Pixel die Fensterbreite verkleinert und wiederhergestellt wird. Zu klein, und manche Systeme ignorieren es; zu groß, und es fällt auf.",
+    "restoreDelayMs": "Wiederherstellungsverzögerung (ms)",
+    "restoreDelayMsHelp": "Zeit zwischen dem Verkleinern und dem Wiederherstellen des Fensters. Ist sie zu kurz, kann der Browser die beiden Änderungen zu einer wirkungslosen zusammenfassen.",
+    "reset": "Auf Standard zurücksetzen",
+    "saved": "Gespeichert.",
+    "navigation": "Bereiche der Einstellungen",
+    "about": "Über",
+    "aboutText": "Behebt den Chromium-Fehler, bei dem angedockte DevTools nach einem Neuladen das Layout einer Seite zerstören. Version"
+  },
+  "appearance": {
+    "title": "Darstellung",
+    "help": "Farben, Kontrast, Bewegung und Text, damit Sie am besten sehen und lesen. Jede Seite der Erweiterung folgt diesen Einstellungen.",
+    "themeLabel": "Design",
+    "theme": {
+      "auto": "Dem System folgen",
+      "light": "Hell",
+      "dark": "Dunkel"
+    },
+    "visionLabel": "Farbsehen",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Rot-Grün-Sehschwäche",
+      "blue-yellow": "Blau-Gelb-Sehschwäche",
+      "monochrome": "Keine Farbe"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Dem System folgen",
+      "standard": "Standard",
+      "high": "Hoch"
+    },
+    "motionLabel": "Bewegung",
+    "motion": {
+      "auto": "Dem System folgen",
+      "reduce": "Reduziert"
+    },
+    "scaleLabel": "Textgröße",
+    "previewTitle": "Vorschau",
+    "previewHelp": "So sehen die Seiten mit Ihren Einstellungen aus. Jede Änderung erscheint hier sofort.",
+    "previewText": "Dies ist ein Beispielabsatz, um die Textgröße und den Abstand zwischen Buchstaben, Wörtern und Zeilen zu beurteilen.",
+    "previewLink": "Ein Link",
+    "previewPrimary": "Hauptaktion",
+    "previewSecondary": "Weitere Aktion",
+    "palette": "Farben",
+    "primary": "Primär",
+    "success": "Erfolg",
+    "warning": "Warnung",
+    "error": "Fehler",
+    "info": "Information",
+    "successText": "Die Einstellung wurde gespeichert.",
+    "warningText": "Die Fenstergröße wird geändert.",
+    "errorText": "Der Wert liegt außerhalb des zulässigen Bereichs.",
+    "infoText": "Die Korrektur greift, wenn die DevTools geöffnet sind.",
+    "spacingLabel": "Textabstand",
+    "spacing": {
+      "default": "Üblich",
+      "wide": "Weit",
+      "wcag": "Mindestwert nach WCAG 1.4.12",
+      "widest": "Am weitesten"
+    }
+  },
+  "debug": {
+    "record": "Protokoll aufzeichnen",
+    "paused": "Das Protokoll ist aus. Es wird nichts aufgezeichnet.",
+    "title": "Debug-Protokoll",
+    "on": "Korrektur aktiviert",
+    "off": "Korrektur deaktiviert",
+    "clear": "Leeren",
+    "empty": "Noch nichts protokolliert. Öffnen Sie die DevTools auf einer Seite und laden Sie sie neu."
+  },
+  "about": {
+    "source": "Quellcode",
+    "issues": "Problem melden",
+    "privacy": "Datenschutzerklärung",
+    "madeBy": "Entwickelt von Stanislas Poisson (Zairakai)",
+    "support": "Den Stream unterstützen",
+    "website": "Website",
+    "links": "Projekt",
+    "profiles": "Mich finden",
+    "footerTitle": "Über den Autor",
+    "footerText": "Stanislas Poisson, Senior-Fullstack-Entwickler, baut das Zairakai-Ökosystem offen auf und programmiert es live auf Twitch.",
+    "licence": "MIT-Lizenz",
+    "group": "Die Zairakai-Gruppe"
+  }
+}

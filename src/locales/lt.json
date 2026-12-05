@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Ištaiso Chromium klaidą, kai prijungtas DevTools sugadina puslapio išdėstymą po perkrovimo. Aktyvus tik kol DevTools atidarytas."
+  },
+  "options": {
+    "title": "Nustatymai",
+    "enabled": "Įjungta",
+    "enabledHelp": "Visiškai išjungia pataisą nepašalinant plėtinio.",
+    "language": "Kalba",
+    "languageAuto": "Sekti naršyklę",
+    "languageUnreviewed": "Šio vertimo nepatikrino asmuo, kalbantis šia kalba. Jame gali būti klaidų.",
+    "languageReport": "Pranešti apie klaidą",
+    "languageEdit": "Taisyti faile",
+    "nudgePx": "Poslinkio dydis (px)",
+    "nudgePxHelp": "Per kiek pikselių langas sumažinamas ir atkuriamas. Per mažai ir kai kurios sistemos to nepaiso; per daug ir tai matoma.",
+    "restoreDelayMs": "Atkūrimo delsa (ms)",
+    "restoreDelayMsHelp": "Laikas tarp lango sumažinimo ir atkūrimo. Jei jis per trumpas, naršyklė gali sujungti abu pakeitimus į vieną, kuris nieko nedaro.",
+    "reset": "Atkurti numatytąsias reikšmes",
+    "saved": "Išsaugota.",
+    "navigation": "Nustatymų skyriai",
+    "about": "Apie",
+    "aboutText": "Ištaiso „Chromium“ klaidą, dėl kurios prisegtas „DevTools“ po įkėlimo iš naujo sugadina puslapio išdėstymą. Versija"
+  },
+  "appearance": {
+    "title": "Išvaizda",
+    "help": "Spalvos, kontrastas, judėjimas ir tekstas, kad matytumėte ir skaitytumėte geriausiai. Kiekvienas plėtinio puslapis laikosi šių pasirinkimų.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Sekti sistemą",
+      "light": "Šviesi",
+      "dark": "Tamsi"
+    },
+    "visionLabel": "Spalvų matymas",
+    "vision": {
+      "standard": "Standartinis",
+      "red-green": "Raudonai žalias daltonizmas",
+      "blue-yellow": "Mėlynai geltonas daltonizmas",
+      "monochrome": "Be spalvos"
+    },
+    "contrastLabel": "Kontrastas",
+    "contrast": {
+      "auto": "Sekti sistemą",
+      "standard": "Standartinis",
+      "high": "Aukštas"
+    },
+    "motionLabel": "Judėjimas",
+    "motion": {
+      "auto": "Sekti sistemą",
+      "reduce": "Sumažintas"
+    },
+    "scaleLabel": "Teksto dydis",
+    "previewTitle": "Peržiūra",
+    "previewHelp": "Taip puslapiai atrodo su jūsų pasirinkimais. Kiekvienas pakeitimas čia matomas iš karto.",
+    "previewText": "Tai pavyzdinė pastraipa, pagal kurią galite įvertinti teksto dydį ir tarpus tarp raidžių, žodžių ir eilučių.",
+    "previewLink": "Nuoroda",
+    "previewPrimary": "Pagrindinis veiksmas",
+    "previewSecondary": "Kitas veiksmas",
+    "palette": "Spalvos",
+    "primary": "Pagrindinė",
+    "success": "Pavyko",
+    "warning": "Įspėjimas",
+    "error": "Klaida",
+    "info": "Informacija",
+    "successText": "Nustatymas išsaugotas.",
+    "warningText": "Lango dydis bus pakeistas.",
+    "errorText": "Reikšmė už leistino intervalo ribų.",
+    "infoText": "Pataisa veikia, kai „DevTools“ atidarytas.",
+    "spacingLabel": "Teksto tarpai",
+    "spacing": {
+      "default": "Įprasti",
+      "wide": "Platūs",
+      "wcag": "WCAG 1.4.12 minimumas",
+      "widest": "Platiausi"
+    }
+  },
+  "debug": {
+    "record": "Įrašyti žurnalą",
+    "paused": "Žurnalas išjungtas. Nieko neįrašoma.",
+    "title": "Derinimo žurnalas",
+    "on": "Pataisa įjungta",
+    "off": "Pataisa išjungta",
+    "clear": "Išvalyti",
+    "empty": "Kol kas nieko neužregistruota. Atidarykite „DevTools“ puslapyje ir įkelkite jį iš naujo."
+  },
+  "about": {
+    "source": "Šaltinio kodas",
+    "issues": "Pranešti apie problemą",
+    "privacy": "Privatumo politika",
+    "madeBy": "Autorius: Stanislas Poisson (Zairakai)",
+    "support": "Paremti transliaciją",
+    "website": "Svetainė",
+    "links": "Projektas",
+    "profiles": "Raskite mane",
+    "footerTitle": "Apie autorių",
+    "footerText": "Stanislas Poisson, vyresnysis „fullstack“ programuotojas, atvirai kuria „Zairakai“ ekosistemą ir programuoja ją gyvai per „Twitch“.",
+    "licence": "MIT licencija",
+    "group": "„Zairakai“ grupė"
+  }
+}

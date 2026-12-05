@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Ka whakatika i te pōrearea a Chromium e pakaru ai te whakatakotoranga o te whārangi i muri i te utu anō i te DevTools e tuhia ana."
+  },
+  "options": {
+    "title": "Ngā tautuhinga",
+    "enabled": "Kua whakahohea",
+    "enabledHelp": "Ka whakawetohia rawa te whakatika me te kore e tango i te toronga.",
+    "language": "Reo",
+    "languageAuto": "Whai i te pūtirotiro",
+    "languageUnreviewed": "Kāore tēnei whakamāoritanga i arotakea e tētahi tangata e kōrero ana i te reo. Tērā pea he hapa kei roto.",
+    "languageReport": "Pūrongo hapa",
+    "languageEdit": "Whakatikaina i te kōnae",
+    "nudgePx": "Rahi o te nekeneke (px)",
+    "nudgePxHelp": "E hia ngā pika e whakaitihia ai, e whakahokia ai hoki te whānui o te matapihi. Ki te iti rawa, ka warewarehia e ētahi pūnaha; ki te rahi rawa, ka kitea.",
+    "restoreDelayMs": "Whakaroa whakaora (ms)",
+    "restoreDelayMsHelp": "Te wā i waenga i te whakaiti me te whakahoki i te matapihi. Mēnā he poto rawa, ka taea e te pūtirotiro te whakakotahi i ngā panoni e rua hei kotahi kāore e mahi i tētahi mea.",
+    "reset": "Tautuhi anō ki ngā taunoa",
+    "saved": "Kua tiakina.",
+    "navigation": "Ngā wāhanga o ngā tautuhinga",
+    "about": "Mō",
+    "aboutText": "Ka whakatika i te hapa Chromium e whakakino ai ngā DevTools kua tāpiri i te hanga o te whārangi i muri i te utanga anō. Putanga"
+  },
+  "appearance": {
+    "title": "Te āhua",
+    "help": "Ngā tae, te rerekētanga mārama, te neke me ngā kupu, kia kite, kia pānui pai koe. Ka whai ia whārangi o te toronga i ēnei kōwhiringa.",
+    "themeLabel": "Kaupapa",
+    "theme": {
+      "auto": "Whai i te pūnaha",
+      "light": "Marama",
+      "dark": "Pouri"
+    },
+    "visionLabel": "Te kitenga tae",
+    "vision": {
+      "standard": "Pūmau",
+      "red-green": "Matapō tae whero-kākāriki",
+      "blue-yellow": "Matapō tae kikorangi-kōwhai",
+      "monochrome": "Kāore he tae"
+    },
+    "contrastLabel": "Te rerekētanga mārama",
+    "contrast": {
+      "auto": "Whai i te pūnaha",
+      "standard": "Pūmau",
+      "high": "Teitei"
+    },
+    "motionLabel": "Te neke",
+    "motion": {
+      "auto": "Whai i te pūnaha",
+      "reduce": "Kua whakaitihia"
+    },
+    "scaleLabel": "Te rahi o ngā kupu",
+    "previewTitle": "Arokite",
+    "previewHelp": "Koinei te āhua o ngā whārangi ki ō kōwhiringa. Ka puta ia panoni ki konei i taua wā tonu.",
+    "previewText": "He tauira wāhanga tēnei hei ine i te rahi o ngā kupu me te māroke i waenga i ngā reta, ngā kupu me ngā rārangi.",
+    "previewLink": "He hono",
+    "previewPrimary": "Mahi matua",
+    "previewSecondary": "Mahi atu",
+    "palette": "Ngā tae",
+    "primary": "Tuatahi",
+    "success": "Angitu",
+    "warning": "Whakatūpato",
+    "error": "Hapa",
+    "info": "Mōhiohio",
+    "successText": "Kua tiakina te tautuhinga.",
+    "warningText": "Ka whakarahia te rahi o te matapihi.",
+    "errorText": "Kei waho te uara i te whānuitanga.",
+    "infoText": "Ka mahi te whakatika ina tuwhera ngā DevTools.",
+    "spacingLabel": "Te māroke o ngā kupu",
+    "spacing": {
+      "default": "Whaitikanga",
+      "wide": "Whānui",
+      "wcag": "Te iti rawa o WCAG 1.4.12",
+      "widest": "Te whānui rawa"
+    }
+  },
+  "debug": {
+    "record": "Hopukia te rangitaki",
+    "paused": "Kua whakaweto te rangitaki. Kāore he mea e hopukina.",
+    "title": "Pūkete whakatika hapa",
+    "on": "Kua whakahohea te whakatika",
+    "off": "Kua monokia te whakatika",
+    "clear": "Whakakorea",
+    "empty": "Kāore anō kia tuhia he mea. Whakatuwheratia ngā DevTools ki tētahi whārangi, ka utaina anō."
+  },
+  "about": {
+    "source": "Waehere pūtake",
+    "issues": "Pūrongo raru",
+    "privacy": "Kaupapahere matatapu",
+    "madeBy": "Nā Stanislas Poisson (Zairakai) i hanga",
+    "support": "Tautoko i te rere",
+    "website": "Pae tukutuku",
+    "links": "Kaupapa",
+    "profiles": "Kimihia au",
+    "footerTitle": "Mō te kaituhi",
+    "footerText": "Ko Stanislas Poisson, he kaiwhakawhanake fullstack matua, e hanga ana i te pūnaha Zairakai i te tuwhera, ā, e tuhi waehere ana i a ia i te ora i Twitch.",
+    "licence": "Raihana MIT",
+    "group": "Te rōpū Zairakai"
+  }
+}

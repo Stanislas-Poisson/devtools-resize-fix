@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Odpravi napako v Chromiumu, pri kateri zasidrani DevTools po ponovnem nalaganju pokvari postavitev strani."
+  },
+  "options": {
+    "title": "Nastavitve",
+    "enabled": "Vklopljeno",
+    "enabledHelp": "Popolnoma izklopi popravek, ne da bi odstranil razširitev.",
+    "language": "Jezik",
+    "languageAuto": "Sledi brskalniku",
+    "languageUnreviewed": "Tega prevoda ni preveril nekdo, ki govori ta jezik. Lahko vsebuje napake.",
+    "languageReport": "Prijavi napako",
+    "languageEdit": "Popravi v datoteki",
+    "nudgePx": "Velikost premika (px)",
+    "nudgePxHelp": "Za koliko slikovnih pik se širina okna zmanjša in obnovi. Premajhna in nekateri sistemi jo prezrejo; prevelika in je vidna.",
+    "restoreDelayMs": "Zakasnitev obnovitve (ms)",
+    "restoreDelayMsHelp": "Čas med zmanjšanjem in obnovitvijo okna. Če je prekratek, lahko brskalnik obe spremembi združi v eno, ki ne naredi nič.",
+    "reset": "Ponastavi na privzeto",
+    "saved": "Shranjeno.",
+    "navigation": "Razdelki nastavitev",
+    "about": "O razširitvi",
+    "aboutText": "Odpravlja napako v Chromiumu, zaradi katere zasidrani DevTools po ponovnem nalaganju pokvarijo videz strani. Različica"
+  },
+  "appearance": {
+    "title": "Videz",
+    "help": "Barve, kontrast, gibanje in besedilo, da vidite in berete čim bolje. Vsaka stran razširitve upošteva te izbire.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Sledi sistemu",
+      "light": "Svetla",
+      "dark": "Temna"
+    },
+    "visionLabel": "Barvni vid",
+    "vision": {
+      "standard": "Standardno",
+      "red-green": "Rdeče-zelena barvna slepota",
+      "blue-yellow": "Modro-rumena barvna slepota",
+      "monochrome": "Brez barv"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Sledi sistemu",
+      "standard": "Standardni",
+      "high": "Visok"
+    },
+    "motionLabel": "Gibanje",
+    "motion": {
+      "auto": "Sledi sistemu",
+      "reduce": "Zmanjšano"
+    },
+    "scaleLabel": "Velikost besedila",
+    "previewTitle": "Predogled",
+    "previewHelp": "Tako izgledajo strani z vašimi izbirami. Vsaka sprememba se tu prikaže takoj.",
+    "previewText": "To je primer odstavka, po katerem lahko presodite velikost besedila in razmik med črkami, besedami in vrsticami.",
+    "previewLink": "Povezava",
+    "previewPrimary": "Glavno dejanje",
+    "previewSecondary": "Drugo dejanje",
+    "palette": "Barve",
+    "primary": "Glavna",
+    "success": "Uspeh",
+    "warning": "Opozorilo",
+    "error": "Napaka",
+    "info": "Informacija",
+    "successText": "Nastavitev je shranjena.",
+    "warningText": "Velikost okna se bo spremenila.",
+    "errorText": "Vrednost je zunaj dovoljenega obsega.",
+    "infoText": "Popravek deluje, ko je DevTools odprt.",
+    "spacingLabel": "Razmik besedila",
+    "spacing": {
+      "default": "Običajen",
+      "wide": "Širok",
+      "wcag": "Minimum po WCAG 1.4.12",
+      "widest": "Najširši"
+    }
+  },
+  "debug": {
+    "record": "Beleži dnevnik",
+    "paused": "Dnevnik je izklopljen. Nič se ne beleži.",
+    "title": "Dnevnik odpravljanja napak",
+    "on": "Popravek vklopljen",
+    "off": "Popravek izklopljen",
+    "clear": "Počisti",
+    "empty": "Zaenkrat ni nič zabeleženo. Odprite DevTools na strani in jo znova naložite."
+  },
+  "about": {
+    "source": "Izvorna koda",
+    "issues": "Prijavi težavo",
+    "privacy": "Pravilnik o zasebnosti",
+    "madeBy": "Avtor: Stanislas Poisson (Zairakai)",
+    "support": "Podpri stream",
+    "website": "Spletno mesto",
+    "links": "Projekt",
+    "profiles": "Najdi me",
+    "footerTitle": "O avtorju",
+    "footerText": "Stanislas Poisson, višji fullstack razvijalec, gradi ekosistem Zairakai odprto in ga programira v živo na Twitchu.",
+    "licence": "Licenca MIT",
+    "group": "Skupina Zairakai"
+  }
+}

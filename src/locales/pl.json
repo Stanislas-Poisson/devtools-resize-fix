@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Naprawia błąd Chromium, w którym zadokowane DevTools psują układ strony po przeładowaniu. Aktywne tylko przy otwartych DevTools."
+  },
+  "options": {
+    "title": "Ustawienia",
+    "enabled": "Włączona",
+    "enabledHelp": "Całkowicie wyłącza poprawkę bez usuwania rozszerzenia.",
+    "language": "Język",
+    "languageAuto": "Zgodnie z przeglądarką",
+    "languageUnreviewed": "To tłumaczenie nie zostało sprawdzone przez osobę, która zna ten język. Może zawierać błędy.",
+    "languageReport": "Zgłoś błąd",
+    "languageEdit": "Popraw w pliku",
+    "nudgePx": "Wielkość przesunięcia (px)",
+    "nudgePxHelp": "O ile pikseli szerokość okna jest zmniejszana i przywracana. Zbyt mała i niektóre systemy ją ignorują; zbyt duża i jest widoczna.",
+    "restoreDelayMs": "Opóźnienie przywrócenia (ms)",
+    "restoreDelayMsHelp": "Czas między zmniejszeniem a przywróceniem okna. Jeśli jest zbyt krótki, przeglądarka może scalić obie zmiany w jedną, która nic nie robi.",
+    "reset": "Przywróć ustawienia domyślne",
+    "saved": "Zapisano.",
+    "navigation": "Sekcje ustawień",
+    "about": "Informacje",
+    "aboutText": "Naprawia błąd Chromium, przez który zadokowane DevTools psują układ strony po jej ponownym załadowaniu. Wersja"
+  },
+  "appearance": {
+    "title": "Wygląd",
+    "help": "Kolory, kontrast, ruch i tekst, aby widzieć i czytać jak najlepiej. Każda strona rozszerzenia stosuje te wybory.",
+    "themeLabel": "Motyw",
+    "theme": {
+      "auto": "Zgodnie z systemem",
+      "light": "Jasny",
+      "dark": "Ciemny"
+    },
+    "visionLabel": "Widzenie kolorów",
+    "vision": {
+      "standard": "Standardowe",
+      "red-green": "Daltonizm czerwono-zielony",
+      "blue-yellow": "Daltonizm niebiesko-żółty",
+      "monochrome": "Bez koloru"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Zgodnie z systemem",
+      "standard": "Standardowy",
+      "high": "Wysoki"
+    },
+    "motionLabel": "Ruch",
+    "motion": {
+      "auto": "Zgodnie z systemem",
+      "reduce": "Ograniczony"
+    },
+    "scaleLabel": "Rozmiar tekstu",
+    "previewTitle": "Podgląd",
+    "previewHelp": "Tak wyglądają strony z Twoimi wyborami. Każda zmiana jest tu widoczna od razu.",
+    "previewText": "To jest przykładowy akapit, który pozwala ocenić rozmiar tekstu oraz odstępy między literami, słowami i wierszami.",
+    "previewLink": "Odnośnik",
+    "previewPrimary": "Działanie główne",
+    "previewSecondary": "Inne działanie",
+    "palette": "Kolory",
+    "primary": "Główny",
+    "success": "Sukces",
+    "warning": "Ostrzeżenie",
+    "error": "Błąd",
+    "info": "Informacja",
+    "successText": "Ustawienie zostało zapisane.",
+    "warningText": "Rozmiar okna zostanie zmieniony.",
+    "errorText": "Wartość jest poza zakresem.",
+    "infoText": "Poprawka działa, gdy DevTools jest otwarte.",
+    "spacingLabel": "Odstępy w tekście",
+    "spacing": {
+      "default": "Zwykłe",
+      "wide": "Szerokie",
+      "wcag": "Minimum z WCAG 1.4.12",
+      "widest": "Najszersze"
+    }
+  },
+  "debug": {
+    "record": "Zapisuj dziennik",
+    "paused": "Dziennik jest wyłączony. Nic nie jest zapisywane.",
+    "title": "Dziennik debugowania",
+    "on": "Poprawka włączona",
+    "off": "Poprawka wyłączona",
+    "clear": "Wyczyść",
+    "empty": "Nic jeszcze nie zapisano. Otwórz DevTools na stronie i załaduj ją ponownie."
+  },
+  "about": {
+    "source": "Kod źródłowy",
+    "issues": "Zgłoś problem",
+    "privacy": "Polityka prywatności",
+    "madeBy": "Autor: Stanislas Poisson (Zairakai)",
+    "support": "Wesprzyj stream",
+    "website": "Strona internetowa",
+    "links": "Projekt",
+    "profiles": "Znajdź mnie",
+    "footerTitle": "O autorze",
+    "footerText": "Stanislas Poisson, starszy programista fullstack, buduje ekosystem Zairakai otwarcie i programuje go na żywo na Twitchu.",
+    "licence": "Licencja MIT",
+    "group": "Grupa Zairakai"
+  }
+}

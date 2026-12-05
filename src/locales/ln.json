@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Epesi lisusu ndenge ya Chromium oyo DevTools etiami ebebisaka mobembo ya lokasa nsima ya kozongisa."
+  },
+  "options": {
+    "title": "Ba réglages",
+    "enabled": "Esili kobanda",
+    "enabledHelp": "Ekokata mbongwana yango mobimba, kozanga kolongola extension.",
+    "language": "Monɔkɔ",
+    "languageAuto": "Kolanda navigateur",
+    "languageUnreviewed": "Moto oyo alobaka monɔkɔ ayekoli naino ntina oyo te. Ekoki kozala na mabunga.",
+    "languageReport": "Koyebisa libunga",
+    "languageEdit": "Kobongisa yango na fichier",
+    "nudgePx": "Monene ya kolongola (px)",
+    "nudgePxHelp": "Pixels boni bobola ya fenêtre ekokita mpe ekozongisama. Soki ezali moke mingi, bisaleli mosusu bikotala yango te; soki ezali monene mingi, ekomonana.",
+    "restoreDelayMs": "Kozela ya kozongisa (ms)",
+    "restoreDelayMsHelp": "Ntango kati ya kokitisa mpe kozongisa fenêtre. Soki ezali mokuse mingi, navigateur ekoki kosangisa mbongwana mibale yango na moko oyo esalaka eloko te.",
+    "reset": "Zongisa ba valeurs ya liboso",
+    "saved": "Ebombami.",
+    "navigation": "Bisika ya ba réglages",
+    "about": "Mpo na",
+    "aboutText": "Ebongisi libunga ya Chromium epai DevTools oyo ebakami ebebisaka lolenge ya lokasa nsima ya kotia lisusu. Version"
+  },
+  "appearance": {
+    "title": "Lolenge",
+    "help": "Mbala, bokeseni ya mwinda, mouvement mpe makomi, mpo ozala komona mpe kotanga malamu. Lokasa nyonso ya extension elandi ba choix oyo.",
+    "themeLabel": "Thème",
+    "theme": {
+      "auto": "Kolanda système",
+      "light": "Pole",
+      "dark": "Moindo"
+    },
+    "visionLabel": "Komona mbala",
+    "vision": {
+      "standard": "Ya kati",
+      "red-green": "Bolembu ya komona mbala motane-vert",
+      "blue-yellow": "Bolembu ya komona mbala bleu-jaune",
+      "monochrome": "Mbala te"
+    },
+    "contrastLabel": "Bokeseni ya mwinda",
+    "contrast": {
+      "auto": "Kolanda système",
+      "standard": "Ya kati",
+      "high": "Likolo"
+    },
+    "motionLabel": "Mouvement",
+    "motion": {
+      "auto": "Kolanda système",
+      "reduce": "Ekitisami"
+    },
+    "scaleLabel": "Monene ya makomi",
+    "previewTitle": "Komona liboso",
+    "previewHelp": "Boye nde ba lokasa ezali komonana na ba choix na yo. Mbongwana nyonso ezali komonana awa mbala moko.",
+    "previewText": "Oyo ezali paragraphe ya ndakisa, mpo na kosambisa monene ya makomi mpe esika kati ya nsima, maloba mpe milongo.",
+    "previewLink": "Lien",
+    "previewPrimary": "Mosala monene",
+    "previewSecondary": "Mosala mosusu",
+    "palette": "Mbala",
+    "primary": "Ya liboso",
+    "success": "Elonga",
+    "warning": "Likebisi",
+    "error": "Libunga",
+    "info": "Boyebi",
+    "successText": "Réglage ebombami.",
+    "warningText": "Monene ya fenêtre ekobongwana.",
+    "errorText": "Motuya ezali libanda ya ntango.",
+    "infoText": "Mbongwana esalaka ntango DevTools efungwami.",
+    "spacingLabel": "Esika ya makomi",
+    "spacing": {
+      "default": "Ya mokolo na mokolo",
+      "wide": "Monene",
+      "wcag": "Mokuse ya WCAG 1.4.12",
+      "widest": "Monene koleka"
+    }
+  },
+  "debug": {
+    "record": "Koloba mokanda ya makambo",
+    "paused": "Mokanda ya makambo ezali kozimba. Eloko moko te ekomami.",
+    "title": "Journal ya débogage",
+    "on": "Mbongwana efungwami",
+    "off": "Mbongwana ekangami",
+    "clear": "Longola",
+    "empty": "Naino ekomami eloko te. Fungola DevTools na lokasa mpe tia yango lisusu."
+  },
+  "about": {
+    "source": "Code ya source",
+    "issues": "Koyebisa mokakatano",
+    "privacy": "Politiki ya sekele",
+    "madeBy": "Esalemi na Stanislas Poisson (Zairakai)",
+    "support": "Kosunga stream",
+    "website": "Site web",
+    "links": "Projet",
+    "profiles": "Luka ngai",
+    "footerTitle": "Mpo na mokomi",
+    "footerText": "Stanislas Poisson, développeur fullstack ya likolo, azali kotongela système ya Zairakai na polele mpe azali kokoma code na yango na Twitch na ngonga moko.",
+    "licence": "Licence MIT",
+    "group": "Etuluku ya Zairakai"
+  }
+}

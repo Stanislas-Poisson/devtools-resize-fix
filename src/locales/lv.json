@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Labo Chromium kļūdu, kad piestiprināts DevTools pēc pārlādes sabojā lapas izkārtojumu. Aktīvs tikai, kamēr DevTools ir atvērts."
+  },
+  "options": {
+    "title": "Iestatījumi",
+    "enabled": "Ieslēgts",
+    "enabledHelp": "Pilnībā izslēdz labojumu, neizņemot paplašinājumu.",
+    "language": "Valoda",
+    "languageAuto": "Sekot pārlūkam",
+    "languageUnreviewed": "Šo tulkojumu nav pārbaudījis cilvēks, kas runā šajā valodā. Tajā var būt kļūdas.",
+    "languageReport": "Ziņot par kļūdu",
+    "languageEdit": "Labot failā",
+    "nudgePx": "Nobīdes lielums (px)",
+    "nudgePxHelp": "Par cik pikseļiem loga platums tiek samazināts un atjaunots. Pārāk maz, un dažas sistēmas to ignorē; pārāk daudz, un tas ir redzams.",
+    "restoreDelayMs": "Atjaunošanas aizkave (ms)",
+    "restoreDelayMsHelp": "Laiks starp loga samazināšanu un atjaunošanu. Ja tas ir pārāk īss, pārlūks var apvienot abas izmaiņas vienā, kas neko nedara.",
+    "reset": "Atjaunot noklusējuma vērtības",
+    "saved": "Saglabāts.",
+    "navigation": "Iestatījumu sadaļas",
+    "about": "Par",
+    "aboutText": "Labo Chromium kļūdu, kad piestiprinātie DevTools pēc pārlādes sabojā lapas izkārtojumu. Versija"
+  },
+  "appearance": {
+    "title": "Izskats",
+    "help": "Krāsas, kontrasts, kustība un teksts, lai jūs redzētu un lasītu pēc iespējas labāk. Katra paplašinājuma lapa ievēro šīs izvēles.",
+    "themeLabel": "Tēma",
+    "theme": {
+      "auto": "Sekot sistēmai",
+      "light": "Gaiša",
+      "dark": "Tumša"
+    },
+    "visionLabel": "Krāsu redze",
+    "vision": {
+      "standard": "Standarta",
+      "red-green": "Sarkani zaļā krāsu aklums",
+      "blue-yellow": "Zili dzeltenā krāsu aklums",
+      "monochrome": "Bez krāsas"
+    },
+    "contrastLabel": "Kontrasts",
+    "contrast": {
+      "auto": "Sekot sistēmai",
+      "standard": "Standarta",
+      "high": "Augsts"
+    },
+    "motionLabel": "Kustība",
+    "motion": {
+      "auto": "Sekot sistēmai",
+      "reduce": "Samazināta"
+    },
+    "scaleLabel": "Teksta izmērs",
+    "previewTitle": "Priekšskatījums",
+    "previewHelp": "Tā lapas izskatās ar jūsu izvēlēm. Katra izmaiņa šeit parādās uzreiz.",
+    "previewText": "Šis ir parauga rindkopa, lai novērtētu teksta izmēru un atstarpes starp burtiem, vārdiem un rindām.",
+    "previewLink": "Saite",
+    "previewPrimary": "Galvenā darbība",
+    "previewSecondary": "Cita darbība",
+    "palette": "Krāsas",
+    "primary": "Galvenā",
+    "success": "Veiksmīgi",
+    "warning": "Brīdinājums",
+    "error": "Kļūda",
+    "info": "Informācija",
+    "successText": "Iestatījums tika saglabāts.",
+    "warningText": "Loga izmērs tiks mainīts.",
+    "errorText": "Vērtība ir ārpus diapazona.",
+    "infoText": "Labojums darbojas, kad DevTools ir atvērti.",
+    "spacingLabel": "Teksta atstarpes",
+    "spacing": {
+      "default": "Parastas",
+      "wide": "Platas",
+      "wcag": "WCAG 1.4.12 minimums",
+      "widest": "Visplatākās"
+    }
+  },
+  "debug": {
+    "record": "Ierakstīt žurnālu",
+    "paused": "Žurnāls ir izslēgts. Nekas netiek ierakstīts.",
+    "title": "Atkļūdošanas žurnāls",
+    "on": "Labojums ieslēgts",
+    "off": "Labojums izslēgts",
+    "clear": "Notīrīt",
+    "empty": "Vēl nekas nav reģistrēts. Atveriet DevTools lapā un pārlādējiet to."
+  },
+  "about": {
+    "source": "Pirmkods",
+    "issues": "Ziņot par problēmu",
+    "privacy": "Privātuma politika",
+    "madeBy": "Autors: Stanislas Poisson (Zairakai)",
+    "support": "Atbalstīt straumi",
+    "website": "Tīmekļa vietne",
+    "links": "Projekts",
+    "profiles": "Atrodiet mani",
+    "footerTitle": "Par autoru",
+    "footerText": "Stanislas Poisson, vecākais fullstack izstrādātājs, atklāti būvē Zairakai ekosistēmu un programmē to tiešraidē Twitch.",
+    "licence": "MIT licence",
+    "group": "Zairakai grupa"
+  }
+}

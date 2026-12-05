@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Ekola ensobi ya Chromium DevTools ezibiddwa lw'ewaliriza ebifaananyi by'omukutu oluvannyuma lw'okuddamu okuggyamu."
+  },
+  "options": {
+    "title": "Ennongoosereza",
+    "enabled": "Kiggule",
+    "enabledHelp": "Kiggyawo ddala okutereeza nga tojjawo kyongerezeddwako.",
+    "language": "Olulimi",
+    "languageAuto": "Goberera ekyokulaba",
+    "languageUnreviewed": "Omuntu ayogera olulimi tannaba kwekebejja omubaaka guno. Guyinza okuba n'ensobi.",
+    "languageReport": "Lipoota ensobi",
+    "languageEdit": "Gitereeze mu fayiro",
+    "nudgePx": "Obunene bw'okusengula (px)",
+    "nudgePxHelp": "Pikseli meka obugazi bw'edirisa bwe bukendezebwa ne bukomezebwawo. Bwe buba butono nnyo, enkola ezimu tezibufaako; bwe buba bunene nnyo, bulabika.",
+    "restoreDelayMs": "Okulwawo okukomyawo (ms)",
+    "restoreDelayMsHelp": "Obudde wakati w'okukendeeza n'okukomyawo edirisa. Bwe buba bumpi nnyo, ekyokulaba kiyinza okugatta enkyukakyuka zombi okuba emu etakola kintu.",
+    "reset": "Zzaawo ebyasooka",
+    "saved": "Kitereddwa.",
+    "navigation": "Ebitundu by'ennongoosereza",
+    "about": "Ebikwata ku",
+    "aboutText": "Kitereeza ensobi ya Chromium DevTools ezikwatiddwa bwe zimenya enteekateeka y'olupapula nga weddamu okulutikka. Enkyusa"
+  },
+  "appearance": {
+    "title": "Endabika",
+    "help": "Langi, enjawulo y'ekitangaala, entambula n'ebiwandiiko, olabe era osome bulungi. Buli lupapula lw'ekyongerezeddwako lugoberera okulonda kuno.",
+    "themeLabel": "Omulamwa",
+    "theme": {
+      "auto": "Goberera enkola",
+      "light": "Kyeru",
+      "dark": "Kikwafu"
+    },
+    "visionLabel": "Okulaba langi",
+    "vision": {
+      "standard": "Ya bulijjo",
+      "red-green": "Obuzibe bwa langi emmyuufu-kiragala",
+      "blue-yellow": "Obuzibe bwa langi eya bbululu-kyenvu",
+      "monochrome": "Nga tewali langi"
+    },
+    "contrastLabel": "Enjawulo y'ekitangaala",
+    "contrast": {
+      "auto": "Goberera enkola",
+      "standard": "Ya bulijjo",
+      "high": "Waggulu"
+    },
+    "motionLabel": "Entambula",
+    "motion": {
+      "auto": "Goberera enkola",
+      "reduce": "Ekendezeddwa"
+    },
+    "scaleLabel": "Obunene bw'ebiwandiiko",
+    "previewTitle": "Okulaba nga bukyali",
+    "previewHelp": "Bwe zityo empapula bwe zirabika n'okulonda kwo. Buli nkyukakyuka erabika wano mangu ddala.",
+    "previewText": "Guno ye lunyiriri lw'ekyokulabirako, okwekkaanya obunene bw'ebiwandiiko n'ebbanga wakati w'ennukuta, ebigambo n'ennyiriri.",
+    "previewLink": "Ekiyungo",
+    "previewPrimary": "Ekikolwa ekikulu",
+    "previewSecondary": "Ekikolwa ekirala",
+    "palette": "Langi",
+    "primary": "Ekikulu",
+    "success": "Obuwanguzi",
+    "warning": "Okulabula",
+    "error": "Ensobi",
+    "info": "Amawulire",
+    "successText": "Ennongoosereza etereddwa.",
+    "warningText": "Obunene bw'edirisa bujja kukyusibwa.",
+    "errorText": "Omuwendo guli bweru w'ekibinja.",
+    "infoText": "Okutereeza kukola nga DevTools eggule.",
+    "spacingLabel": "Ebbanga ly'ebiwandiiko",
+    "spacing": {
+      "default": "Eya bulijjo",
+      "wide": "Ennene",
+      "wcag": "Wansi wa WCAG 1.4.12",
+      "widest": "Eyennyiriddwa ennyo"
+    }
+  },
+  "debug": {
+    "record": "Wandiika ebiwandiiko",
+    "paused": "Ebiwandiiko bizikiddwa. Tewali kiwandiikibwa.",
+    "title": "Ebiwandiiko by'okuggyawo ensobi",
+    "on": "Okutereeza kuggule",
+    "off": "Okutereeza kuggaddwa",
+    "clear": "Longoosa",
+    "empty": "Tewali kyawandiikiddwa. Ggulawo DevTools ku lupapula oddemu olutikke."
+  },
+  "about": {
+    "source": "Koodi y'ensibuko",
+    "issues": "Lipoota ekizibu",
+    "privacy": "Enkola y'ekyama",
+    "madeBy": "Kikoleddwa Stanislas Poisson (Zairakai)",
+    "support": "Kwasa omukutu",
+    "website": "Omukutu",
+    "links": "Pulojekiti",
+    "profiles": "Mpeereza",
+    "footerTitle": "Ebikwata ku mutandisi",
+    "footerText": "Stanislas Poisson, omukolo wa fullstack asinga, azimba enkola ya Zairakai mu lwatu era agikolera koodi butereevu ku Twitch.",
+    "licence": "Layisinsi ya MIT",
+    "group": "Ekibinja kya Zairakai"
+  }
+}

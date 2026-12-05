@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Lagar Chromium-villu þar sem fest DevTools brýtur útlit síðu eftir endurhleðslu. Virkt aðeins meðan DevTools er opið."
+  },
+  "options": {
+    "title": "Stillingar",
+    "enabled": "Virkt",
+    "enabledHelp": "Slekkur alveg á lagfæringunni án þess að fjarlægja viðbótina.",
+    "language": "Tungumál",
+    "languageAuto": "Fylgja vafranum",
+    "languageUnreviewed": "Þessi þýðing hefur ekki verið yfirfarin af einstaklingi sem talar tungumálið. Hún getur innihaldið villur.",
+    "languageReport": "Tilkynna villu",
+    "languageEdit": "Laga í skránni",
+    "nudgePx": "Stærð tilfærslu (px)",
+    "nudgePxHelp": "Um hversu marga díla breidd gluggans er minnkuð og endurheimt. Of lítið og sum kerfi hunsa það; of mikið og það sést.",
+    "restoreDelayMs": "Töf á endurheimt (ms)",
+    "restoreDelayMsHelp": "Tíminn milli þess að glugginn er minnkaður og endurheimtur. Sé hann of stuttur getur vafrinn sameinað breytingarnar tvær í eina sem gerir ekkert.",
+    "reset": "Endurstilla sjálfgefin gildi",
+    "saved": "Vistað.",
+    "navigation": "Hlutar stillinganna",
+    "about": "Um",
+    "aboutText": "Lagar Chromium-villu þar sem fastir DevTools skemma útlit síðu eftir endurhleðslu. Útgáfa"
+  },
+  "appearance": {
+    "title": "Útlit",
+    "help": "Litir, birtuskil, hreyfing og texti, svo þú sjáir og lesir sem best. Hver síða viðbótarinnar fylgir þessum valkostum.",
+    "themeLabel": "Þema",
+    "theme": {
+      "auto": "Fylgja kerfinu",
+      "light": "Ljóst",
+      "dark": "Dökkt"
+    },
+    "visionLabel": "Litasjón",
+    "vision": {
+      "standard": "Staðlað",
+      "red-green": "Rauðgræn litblinda",
+      "blue-yellow": "Blágul litblinda",
+      "monochrome": "Enginn litur"
+    },
+    "contrastLabel": "Birtuskil",
+    "contrast": {
+      "auto": "Fylgja kerfinu",
+      "standard": "Staðlað",
+      "high": "Mikið"
+    },
+    "motionLabel": "Hreyfing",
+    "motion": {
+      "auto": "Fylgja kerfinu",
+      "reduce": "Minnkuð"
+    },
+    "scaleLabel": "Textastærð",
+    "previewTitle": "Forskoðun",
+    "previewHelp": "Svona líta síðurnar út með þínum valkostum. Hver breyting birtist hér strax.",
+    "previewText": "Þetta er dæmi um efnisgrein til að meta textastærðina og bilið milli bókstafa, orða og lína.",
+    "previewLink": "Tengill",
+    "previewPrimary": "Aðalaðgerð",
+    "previewSecondary": "Önnur aðgerð",
+    "palette": "Litir",
+    "primary": "Aðal",
+    "success": "Tókst",
+    "warning": "Viðvörun",
+    "error": "Villa",
+    "info": "Upplýsingar",
+    "successText": "Stillingin var vistuð.",
+    "warningText": "Stærð gluggans verður breytt.",
+    "errorText": "Gildið er utan marka.",
+    "infoText": "Lagfæringin virkar þegar DevTools er opið.",
+    "spacingLabel": "Textabil",
+    "spacing": {
+      "default": "Venjulegt",
+      "wide": "Vítt",
+      "wcag": "Lágmark samkvæmt WCAG 1.4.12",
+      "widest": "Víðast"
+    }
+  },
+  "debug": {
+    "record": "Skrá annálinn",
+    "paused": "Slökkt er á annálnum. Ekkert er skráð.",
+    "title": "Villuleitarskrá",
+    "on": "Lagfæring virk",
+    "off": "Lagfæring óvirk",
+    "clear": "Hreinsa",
+    "empty": "Ekkert skráð enn. Opnaðu DevTools á síðu og endurhladdu hana."
+  },
+  "about": {
+    "source": "Frumkóði",
+    "issues": "Tilkynna vandamál",
+    "privacy": "Persónuverndarstefna",
+    "madeBy": "Gert af Stanislas Poisson (Zairakai)",
+    "support": "Styðja streymið",
+    "website": "Vefsvæði",
+    "links": "Verkefni",
+    "profiles": "Finndu mig",
+    "footerTitle": "Um höfundinn",
+    "footerText": "Stanislas Poisson, yfirforritari (fullstack), byggir Zairakai-vistkerfið opinberlega og forritar það í beinni á Twitch.",
+    "licence": "MIT-leyfi",
+    "group": "Zairakai-hópurinn"
+  }
+}

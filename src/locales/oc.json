@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Corregís lo bug de Chromium ont DevTools ancorat copa la mesa en pagina aprèp un recargament. Actiu sonque quand DevTools es dobèrt."
+  },
+  "options": {
+    "title": "Paramètres",
+    "enabled": "Activada",
+    "enabledHelp": "Desactiva completament la correccion sens levar l'extension.",
+    "language": "Lenga",
+    "languageAuto": "Seguir lo navegador",
+    "languageUnreviewed": "Aquesta traduccion es pas estada verificada per una persona que parla la lenga. Pòt contenir d'errors.",
+    "languageReport": "Senhalar una error",
+    "languageEdit": "La corregir dins lo fichièr",
+    "nudgePx": "Talha del desplaçament (px)",
+    "nudgePxHelp": "De quant de pixèls la largor de la fenèstra es reduita e restaurada. Tròp pichon e qualques sistèmas l'ignoran; tròp grand e se ve.",
+    "restoreDelayMs": "Retard de restauracion (ms)",
+    "restoreDelayMsHelp": "Temps entre la reduccion e la restauracion de la fenèstra. S'es tròp cort, lo navegador pòt fusionar las doas modificacions en una que fa pas res.",
+    "reset": "Restablir los valors per defaut",
+    "saved": "Enregistrat.",
+    "navigation": "Seccions dels paramètres",
+    "about": "A prepaus",
+    "aboutText": "Corregís l'error de Chromium per qual las DevTools ancoradas copan la mesa en pagina d'una pagina aprèp recargament. Version"
+  },
+  "appearance": {
+    "title": "Aparença",
+    "help": "Colors, contraste, movement e tèxt, per veire e legir lo melhor possible. Cada pagina de l'extension seguís aquestas causidas.",
+    "themeLabel": "Tèma",
+    "theme": {
+      "auto": "Seguir lo sistèma",
+      "light": "Clar",
+      "dark": "Fosc"
+    },
+    "visionLabel": "Vision de las colors",
+    "vision": {
+      "standard": "Estandard",
+      "red-green": "Daltonisme ròse-verd",
+      "blue-yellow": "Daltonisme blau-jaune",
+      "monochrome": "Sens color"
+    },
+    "contrastLabel": "Contraste",
+    "contrast": {
+      "auto": "Seguir lo sistèma",
+      "standard": "Estandard",
+      "high": "Naut"
+    },
+    "motionLabel": "Movement",
+    "motion": {
+      "auto": "Seguir lo sistèma",
+      "reduce": "Reduch"
+    },
+    "scaleLabel": "Talha del tèxt",
+    "previewTitle": "Previsualizacion",
+    "previewHelp": "Parièr se vesent las paginas amb vòstras causidas. Cada cambiament s'afichèt aquí a l'instant.",
+    "previewText": "Aquò es un paragraf d'exemple, per jutjar la talha del tèxt e l'espaci entre las letras, los mots e las linhas.",
+    "previewLink": "Un ligam",
+    "previewPrimary": "Accion principala",
+    "previewSecondary": "Autra accion",
+    "palette": "Colors",
+    "primary": "Principala",
+    "success": "Capitada",
+    "warning": "Avertiment",
+    "error": "Error",
+    "info": "Informacion",
+    "successText": "Lo paramètre es estat enregistrat.",
+    "warningText": "La fenèstra serà redimensionada.",
+    "errorText": "La valor es defòra de l'interval.",
+    "infoText": "La correccion agís quand las DevTools son dobèrtas.",
+    "spacingLabel": "Espaciament del tèxt",
+    "spacing": {
+      "default": "Usual",
+      "wide": "Larg",
+      "wcag": "Minimum de WCAG 1.4.12",
+      "widest": "Lo mai larg"
+    }
+  },
+  "debug": {
+    "record": "Enregistrar lo jornal",
+    "paused": "Lo jornal es desactivat. Cap de causa es pas enregistrada.",
+    "title": "Jornal de desbugatge",
+    "on": "Correccion activada",
+    "off": "Correccion desactivada",
+    "clear": "Escafar",
+    "empty": "Cap de res es pas encara estat enregistrat. Dobrissètz las DevTools suls una pagina e recargatz-la."
+  },
+  "about": {
+    "source": "Còdi font",
+    "issues": "Senhalar un problèma",
+    "privacy": "Politica de confidencialitat",
+    "madeBy": "Fach per Stanislas Poisson (Zairakai)",
+    "support": "Sostenir lo stream",
+    "website": "Site web",
+    "links": "Projècte",
+    "profiles": "Trobatz-me",
+    "footerTitle": "A prepaus de l'autor",
+    "footerText": "Stanislas Poisson, desvolopaire fullstack sènior, bastís l'ecosistèma Zairakai en dobèrt e lo programa en dirècte sus Twitch.",
+    "licence": "Licéncia MIT",
+    "group": "Lo grop Zairakai"
+  }
+}

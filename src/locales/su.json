@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Ngalereskeun bug Chromium nalika DevTools nu didok ngarusak tata letak kaca saatos dimuat ulang. Aktip ngan nalika DevTools muka."
+  },
+  "options": {
+    "title": "Setélan",
+    "enabled": "Diaktifkeun",
+    "enabledHelp": "Mareuman perbaikan sapinuhna tanpa ngahapus éksténsi.",
+    "language": "Basa",
+    "languageAuto": "Tuturkeun panyungsi",
+    "languageUnreviewed": "Tarjamahan ieu acan dipariksa ku jalma nu nyarita basa éta. Bisa jadi aya kasalahan.",
+    "languageReport": "Laporkeun kasalahan",
+    "languageEdit": "Pikeun dibenerkeun dina koropak",
+    "nudgePx": "Ukuran geseran (px)",
+    "nudgePxHelp": "Sabaraha piksel rubakna jandela dikurangan tuluy dipulihkeun. Lamun leutik teuing, sababaraha sistem teu merhatikeun; lamun badag teuing, katingali.",
+    "restoreDelayMs": "Reureuh pamulihan (md)",
+    "restoreDelayMsHelp": "Waktu antara ngurangan jeung mulangkeun jandela. Lamun pondok teuing, panyungsi bisa ngagabungkeun dua parobahan jadi hiji nu teu ngalakukeun nanaon.",
+    "reset": "Balikeun kana standar",
+    "saved": "Disimpen.",
+    "navigation": "Bagian setélan",
+    "about": "Ngeunaan",
+    "aboutText": "Ngabenerkeun bug Chromium nalika DevTools nu ditempelkeun ngarusak tata letak kaca saatos dimuat deui. Vérsi"
+  },
+  "appearance": {
+    "title": "Tampilan",
+    "help": "Warna, kontras, gerak, jeung téks, supaya anjeun bisa ningali jeung maca kalayan hadé. Unggal kaca éksténsi nurut kana pilihan ieu.",
+    "themeLabel": "Téma",
+    "theme": {
+      "auto": "Tuturkeun sistem",
+      "light": "Caang",
+      "dark": "Poék"
+    },
+    "visionLabel": "Panénjoan warna",
+    "vision": {
+      "standard": "Baku",
+      "red-green": "Buta warna beureum-héjo",
+      "blue-yellow": "Buta warna biru-koneng",
+      "monochrome": "Tanpa warna"
+    },
+    "contrastLabel": "Kontras",
+    "contrast": {
+      "auto": "Tuturkeun sistem",
+      "standard": "Baku",
+      "high": "Luhur"
+    },
+    "motionLabel": "Gerak",
+    "motion": {
+      "auto": "Tuturkeun sistem",
+      "reduce": "Dikurangan"
+    },
+    "scaleLabel": "Ukuran téks",
+    "previewTitle": "Pratayang",
+    "previewHelp": "Kieu tampilan kaca jeung pilihan anjeun. Unggal parobahan langsung katingali di dieu.",
+    "previewText": "Ieu paragraf conto, pikeun meunteun ukuran téks jeung jarak antara hurup, kecap, jeung baris.",
+    "previewLink": "Tumbu",
+    "previewPrimary": "Aksi utama",
+    "previewSecondary": "Aksi sejen",
+    "palette": "Warna",
+    "primary": "Utama",
+    "success": "Hasil",
+    "warning": "Peringatan",
+    "error": "Kasalahan",
+    "info": "Inpormasi",
+    "successText": "Setélan geus disimpen.",
+    "warningText": "Ukuran jandela bakal diganti.",
+    "errorText": "Nilaina aya di luar rentang.",
+    "infoText": "Perbaikan jalan nalika DevTools muka.",
+    "spacingLabel": "Jarak téks",
+    "spacing": {
+      "default": "Biasa",
+      "wide": "Lega",
+      "wcag": "Minimum WCAG 1.4.12",
+      "widest": "Pangleguna"
+    }
+  },
+  "debug": {
+    "record": "Rékam log",
+    "paused": "Log dipareuman. Teu aya anu direkam.",
+    "title": "Log debug",
+    "on": "Perbaikan diaktifkeun",
+    "off": "Perbaikan dipareuman",
+    "clear": "Hapus",
+    "empty": "Acan aya nu dicatet. Buka DevTools dina hiji kaca tuluy muat deui."
+  },
+  "about": {
+    "source": "Kode sumber",
+    "issues": "Laporkeun masalah",
+    "privacy": "Kawijakan privasi",
+    "madeBy": "Dijieun ku Stanislas Poisson (Zairakai)",
+    "support": "Rojong streaming",
+    "website": "Situs wéb",
+    "links": "Proyék",
+    "profiles": "Mendakan abdi",
+    "footerTitle": "Ngeunaan nu nyieun",
+    "footerText": "Stanislas Poisson, pamekar fullstack senior, ngawangun ékosistem Zairakai sacara kabuka tur ngoding langsung di Twitch.",
+    "licence": "Lisénsi MIT",
+    "group": "Grup Zairakai"
+  }
+}

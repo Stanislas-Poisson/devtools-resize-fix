@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Yana gyara kuskuren Chromium inda DevTools da aka liƙa ke lalata tsarin shafi bayan sake lodawa."
+  },
+  "options": {
+    "title": "Saituna",
+    "enabled": "An kunna",
+    "enabledHelp": "Yana kashe gyaran gaba ɗaya ba tare da cire ƙarin shirin ba.",
+    "language": "Harshe",
+    "languageAuto": "Bi mai bincike",
+    "languageUnreviewed": "Wanda ke jin harshen bai duba wannan fassarar ba. Tana iya ƙunsar kurakurai.",
+    "languageReport": "Bayar da rahoton kuskure",
+    "languageEdit": "Gyara a cikin fayil",
+    "nudgePx": "Girman gusawa (px)",
+    "nudgePxHelp": "Pixels nawa ake ƙuntata faɗin taga da maido da shi. Idan ƙanƙanta ne, wasu tsare-tsare suna watsi da shi; idan babba ne, ana ganinsa.",
+    "restoreDelayMs": "Jinkirin maidowa (ms)",
+    "restoreDelayMsHelp": "Lokacin da ke tsakanin ƙuntatawa da maido da taga. Idan ya yi gajeru, mai bincike na iya haɗa sauye-sauyen biyu zuwa ɗaya wanda ba ya yin komai.",
+    "reset": "Mayar da na asali",
+    "saved": "An adana.",
+    "navigation": "Sassan saituna",
+    "about": "Game da",
+    "aboutText": "Yana gyara kuskuren Chromium inda DevTools da aka manne ke lalata shimfidar shafi bayan sake lodawa. Sigar"
+  },
+  "appearance": {
+    "title": "Kamanni",
+    "help": "Launuka, bambancin haske, motsi da rubutu, domin ku gani kuma ku karanta sosai. Kowane shafi na ƙarin shirin yana bin waɗannan zaɓuɓɓuka.",
+    "themeLabel": "Jigo",
+    "theme": {
+      "auto": "Bi tsarin",
+      "light": "Mai haske",
+      "dark": "Mai duhu"
+    },
+    "visionLabel": "Ganin launuka",
+    "vision": {
+      "standard": "Daidaitacce",
+      "red-green": "Makantar launi ja-kore",
+      "blue-yellow": "Makantar launi shuɗi-rawaya",
+      "monochrome": "Babu launi"
+    },
+    "contrastLabel": "Bambancin haske",
+    "contrast": {
+      "auto": "Bi tsarin",
+      "standard": "Daidaitacce",
+      "high": "Mai girma"
+    },
+    "motionLabel": "Motsi",
+    "motion": {
+      "auto": "Bi tsarin",
+      "reduce": "An rage"
+    },
+    "scaleLabel": "Girman rubutu",
+    "previewTitle": "Samfoti",
+    "previewHelp": "Haka shafuka ke kama da zaɓuɓɓukanku. Kowane canji yana bayyana a nan nan take.",
+    "previewText": "Wannan misalin sakin layi ne don auna girman rubutu da tazarar da ke tsakanin haruffa, kalmomi da layuka.",
+    "previewLink": "Hanyar haɗi",
+    "previewPrimary": "Babban aiki",
+    "previewSecondary": "Wani aiki",
+    "palette": "Launuka",
+    "primary": "Na farko",
+    "success": "Nasara",
+    "warning": "Gargaɗi",
+    "error": "Kuskure",
+    "info": "Bayani",
+    "successText": "An adana saitin.",
+    "warningText": "Za a canza girman taga.",
+    "errorText": "Ƙimar tana wajen kewayon.",
+    "infoText": "Gyaran yana aiki lokacin da DevTools a buɗe yake.",
+    "spacingLabel": "Tazarar rubutu",
+    "spacing": {
+      "default": "Na yau da kullum",
+      "wide": "Mai faɗi",
+      "wcag": "Mafi ƙaranci na WCAG 1.4.12",
+      "widest": "Mafi faɗi"
+    }
+  },
+  "debug": {
+    "record": "Yi rikodin log",
+    "paused": "An kashe log. Ba a rikodin komai.",
+    "title": "Rajistar gyara kurakurai",
+    "on": "An kunna gyaran",
+    "off": "An kashe gyaran",
+    "clear": "Goge",
+    "empty": "Babu abin da aka rubuta tukuna. Buɗe DevTools a shafi kuma sake loda shi."
+  },
+  "about": {
+    "source": "Lambar tushe",
+    "issues": "Bayar da rahoton matsala",
+    "privacy": "Manufar sirri",
+    "madeBy": "Stanislas Poisson (Zairakai) ne ya yi",
+    "support": "Goyi bayan yawo",
+    "website": "Gidan yanar gizo",
+    "links": "Aiki",
+    "profiles": "Nemo ni",
+    "footerTitle": "Game da marubuci",
+    "footerText": "Stanislas Poisson, babban mai haɓaka fullstack, yana gina tsarin Zairakai a fili kuma yana rubuta shi kai tsaye a Twitch.",
+    "licence": "Lasisin MIT",
+    "group": "Ƙungiyar Zairakai"
+  }
+}

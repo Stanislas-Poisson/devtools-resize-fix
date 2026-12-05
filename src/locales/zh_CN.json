@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools: 调整大小修复",
+    "description": "修复停靠的 DevTools 在页面重新加载后破坏页面布局的 Chromium 缺陷。仅在 DevTools 打开时生效。"
+  },
+  "options": {
+    "title": "设置",
+    "enabled": "已启用",
+    "enabledHelp": "完全关闭修复，但不移除扩展。",
+    "language": "语言",
+    "languageAuto": "跟随浏览器",
+    "languageUnreviewed": "此翻译尚未经过母语人士审阅，可能存在错误。",
+    "languageReport": "报告错误",
+    "languageEdit": "在文件中修正",
+    "nudgePx": "偏移大小（像素）",
+    "nudgePxHelp": "窗口宽度缩小并还原的像素数。太小时，部分系统会忽略；太大时则会被察觉。",
+    "restoreDelayMs": "还原延迟（毫秒）",
+    "restoreDelayMsHelp": "缩小窗口与还原窗口之间的时间。如果太短，浏览器可能会把两次更改合并为一次无效的更改。",
+    "reset": "恢复默认值",
+    "saved": "已保存。",
+    "navigation": "设置分区",
+    "about": "关于",
+    "aboutText": "修复 Chromium 中的一个缺陷：停靠的 DevTools 在重新加载后会破坏页面布局。版本"
+  },
+  "appearance": {
+    "title": "外观",
+    "help": "颜色、对比度、动效和文字，让你看得更清楚、读得更舒适。扩展的每个页面都遵循这些选择。",
+    "themeLabel": "主题",
+    "theme": {
+      "auto": "跟随系统",
+      "light": "浅色",
+      "dark": "深色"
+    },
+    "visionLabel": "色彩感知",
+    "vision": {
+      "standard": "标准",
+      "red-green": "红绿色盲",
+      "blue-yellow": "蓝黄色盲",
+      "monochrome": "无色彩"
+    },
+    "contrastLabel": "对比度",
+    "contrast": {
+      "auto": "跟随系统",
+      "standard": "标准",
+      "high": "高"
+    },
+    "motionLabel": "动效",
+    "motion": {
+      "auto": "跟随系统",
+      "reduce": "减弱"
+    },
+    "scaleLabel": "文字大小",
+    "previewTitle": "预览",
+    "previewHelp": "页面在你的选择下就是这样。每次更改都会立即显示在这里。",
+    "previewText": "这是一段示例文字，用来评估文字大小以及字、词、行之间的间距。",
+    "previewLink": "链接",
+    "previewPrimary": "主要操作",
+    "previewSecondary": "其他操作",
+    "palette": "颜色",
+    "primary": "主色",
+    "success": "成功",
+    "warning": "警告",
+    "error": "错误",
+    "info": "信息",
+    "successText": "设置已保存。",
+    "warningText": "窗口大小将被更改。",
+    "errorText": "数值超出范围。",
+    "infoText": "修复在 DevTools 打开时生效。",
+    "spacingLabel": "文字间距",
+    "spacing": {
+      "default": "默认",
+      "wide": "宽松",
+      "wcag": "WCAG 1.4.12 最低值",
+      "widest": "最宽"
+    }
+  },
+  "debug": {
+    "record": "记录日志",
+    "paused": "日志已关闭。不会记录任何内容。",
+    "title": "调试日志",
+    "on": "修复已开启",
+    "off": "修复已关闭",
+    "clear": "清除",
+    "empty": "尚未记录任何内容。请在页面上打开 DevTools 并重新加载。"
+  },
+  "about": {
+    "source": "源代码",
+    "issues": "报告问题",
+    "privacy": "隐私政策",
+    "madeBy": "作者：Stanislas Poisson (Zairakai)",
+    "support": "支持直播",
+    "website": "网站",
+    "links": "项目",
+    "profiles": "找到我",
+    "footerTitle": "关于作者",
+    "footerText": "资深 fullstack 开发者 Stanislas Poisson 公开构建 Zairakai 生态系统，并在 Twitch 上直播编写其代码。",
+    "licence": "MIT 许可证",
+    "group": "Zairakai 小组"
+  }
+}

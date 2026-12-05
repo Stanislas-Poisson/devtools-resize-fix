@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Korjaa Chromiumin virheen, jossa kiinnitetty DevTools rikkoo sivun asettelun uudelleenlatauksen jälkeen."
+  },
+  "options": {
+    "title": "Asetukset",
+    "enabled": "Käytössä",
+    "enabledHelp": "Poistaa korjauksen kokonaan käytöstä poistamatta laajennusta.",
+    "language": "Kieli",
+    "languageAuto": "Seuraa selainta",
+    "languageUnreviewed": "Tätä käännöstä ei ole tarkistanut kieltä puhuva henkilö. Se voi sisältää virheitä.",
+    "languageReport": "Ilmoita virheestä",
+    "languageEdit": "Korjaa tiedostossa",
+    "nudgePx": "Siirron koko (px)",
+    "nudgePxHelp": "Kuinka monta pikseliä ikkunan leveyttä pienennetään ja palautetaan. Liian pieni, ja jotkin järjestelmät ohittavat sen; liian suuri, ja se näkyy.",
+    "restoreDelayMs": "Palautuksen viive (ms)",
+    "restoreDelayMsHelp": "Aika ikkunan pienentämisen ja palauttamisen välillä. Jos se on liian lyhyt, selain voi yhdistää molemmat muutokset yhdeksi, joka ei tee mitään.",
+    "reset": "Palauta oletusarvot",
+    "saved": "Tallennettu.",
+    "navigation": "Asetusten osiot",
+    "about": "Tietoja",
+    "aboutText": "Korjaa Chromiumin virheen, jossa kiinnitetyt DevTools rikkovat sivun ulkoasun uudelleenlatauksen jälkeen. Versio"
+  },
+  "appearance": {
+    "title": "Ulkoasu",
+    "help": "Värit, kontrasti, liike ja teksti, jotta näet ja luet mahdollisimman hyvin. Laajennuksen jokainen sivu noudattaa näitä valintoja.",
+    "themeLabel": "Teema",
+    "theme": {
+      "auto": "Seuraa järjestelmää",
+      "light": "Vaalea",
+      "dark": "Tumma"
+    },
+    "visionLabel": "Värinäkö",
+    "vision": {
+      "standard": "Vakio",
+      "red-green": "Punavihersokeus",
+      "blue-yellow": "Sinikeltasokeus",
+      "monochrome": "Ei väriä"
+    },
+    "contrastLabel": "Kontrasti",
+    "contrast": {
+      "auto": "Seuraa järjestelmää",
+      "standard": "Vakio",
+      "high": "Korkea"
+    },
+    "motionLabel": "Liike",
+    "motion": {
+      "auto": "Seuraa järjestelmää",
+      "reduce": "Vähennetty"
+    },
+    "scaleLabel": "Tekstin koko",
+    "previewTitle": "Esikatselu",
+    "previewHelp": "Tältä sivut näyttävät valinnoillasi. Jokainen muutos näkyy tässä heti.",
+    "previewText": "Tämä on esimerkkikappale, jonka avulla voit arvioida tekstin kokoa sekä kirjainten, sanojen ja rivien välejä.",
+    "previewLink": "Linkki",
+    "previewPrimary": "Pääasiallinen toiminto",
+    "previewSecondary": "Toinen toiminto",
+    "palette": "Värit",
+    "primary": "Ensisijainen",
+    "success": "Onnistui",
+    "warning": "Varoitus",
+    "error": "Virhe",
+    "info": "Tieto",
+    "successText": "Asetus tallennettiin.",
+    "warningText": "Ikkunan kokoa muutetaan.",
+    "errorText": "Arvo on sallitun alueen ulkopuolella.",
+    "infoText": "Korjaus toimii, kun DevTools on auki.",
+    "spacingLabel": "Tekstin välit",
+    "spacing": {
+      "default": "Tavallinen",
+      "wide": "Leveä",
+      "wcag": "WCAG 1.4.12:n vähimmäisarvo",
+      "widest": "Leveimmät"
+    }
+  },
+  "debug": {
+    "record": "Tallenna loki",
+    "paused": "Loki on pois päältä. Mitään ei tallenneta.",
+    "title": "Vianmääritysloki",
+    "on": "Korjaus käytössä",
+    "off": "Korjaus pois käytöstä",
+    "clear": "Tyhjennä",
+    "empty": "Mitään ei ole vielä kirjattu. Avaa DevTools sivulla ja lataa se uudelleen."
+  },
+  "about": {
+    "source": "Lähdekoodi",
+    "issues": "Ilmoita ongelmasta",
+    "privacy": "Tietosuojakäytäntö",
+    "madeBy": "Tekijä: Stanislas Poisson (Zairakai)",
+    "support": "Tue striimiä",
+    "website": "Verkkosivusto",
+    "links": "Projekti",
+    "profiles": "Löydä minut",
+    "footerTitle": "Tekijästä",
+    "footerText": "Stanislas Poisson, senior fullstack-kehittäjä, rakentaa Zairakai-ekosysteemiä avoimesti ja koodaa sitä livenä Twitchissä.",
+    "licence": "MIT-lisenssi",
+    "group": "Zairakai-ryhmä"
+  }
+}

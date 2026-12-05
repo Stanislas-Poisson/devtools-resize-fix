@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Corrige o erro do Chromium em que o DevTools acoplado quebra o layout da página após recarregar. Ativo apenas com o DevTools aberto."
+  },
+  "options": {
+    "title": "Definições",
+    "enabled": "Ativada",
+    "enabledHelp": "Desativa por completo a correção sem remover a extensão.",
+    "language": "Idioma",
+    "languageAuto": "Seguir o navegador",
+    "languageUnreviewed": "Esta tradução não foi verificada por uma pessoa que fale o idioma. Pode conter erros.",
+    "languageReport": "Comunicar um erro",
+    "languageEdit": "Corrigir no ficheiro",
+    "nudgePx": "Tamanho do ajuste (px)",
+    "nudgePxHelp": "Quantos píxeis a largura da janela diminui e é restaurada. Demasiado pequeno e alguns sistemas ignoram-no; demasiado grande e nota-se.",
+    "restoreDelayMs": "Atraso de restauro (ms)",
+    "restoreDelayMsHelp": "Tempo entre a redução e o restauro da janela. Se for demasiado curto, o navegador pode juntar as duas alterações numa que não faz nada.",
+    "reset": "Repor os valores predefinidos",
+    "saved": "Guardado.",
+    "navigation": "Secções das definições",
+    "about": "Acerca de",
+    "aboutText": "Corrige o erro do Chromium em que as DevTools acopladas estragam o esquema de uma página depois de a recarregar. Versão"
+  },
+  "appearance": {
+    "title": "Aparência",
+    "help": "Cores, contraste, movimento e texto, para ver e ler o melhor possível. Cada página da extensão segue estas escolhas.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Seguir o sistema",
+      "light": "Claro",
+      "dark": "Escuro"
+    },
+    "visionLabel": "Visão das cores",
+    "vision": {
+      "standard": "Padrão",
+      "red-green": "Daltonismo vermelho-verde",
+      "blue-yellow": "Daltonismo azul-amarelo",
+      "monochrome": "Sem cor"
+    },
+    "contrastLabel": "Contraste",
+    "contrast": {
+      "auto": "Seguir o sistema",
+      "standard": "Padrão",
+      "high": "Alto"
+    },
+    "motionLabel": "Movimento",
+    "motion": {
+      "auto": "Seguir o sistema",
+      "reduce": "Reduzido"
+    },
+    "scaleLabel": "Tamanho do texto",
+    "previewTitle": "Pré-visualização",
+    "previewHelp": "Assim ficam as páginas com as suas escolhas. Cada alteração aparece aqui de imediato.",
+    "previewText": "Este é um parágrafo de exemplo, para avaliar o tamanho do texto e o espaço entre as letras, as palavras e as linhas.",
+    "previewLink": "Uma ligação",
+    "previewPrimary": "Ação principal",
+    "previewSecondary": "Outra ação",
+    "palette": "Cores",
+    "primary": "Principal",
+    "success": "Sucesso",
+    "warning": "Aviso",
+    "error": "Erro",
+    "info": "Informação",
+    "successText": "A definição foi guardada.",
+    "warningText": "A janela vai ser redimensionada.",
+    "errorText": "O valor está fora do intervalo.",
+    "infoText": "A correção atua quando as DevTools estão abertas.",
+    "spacingLabel": "Espaçamento do texto",
+    "spacing": {
+      "default": "Habitual",
+      "wide": "Largo",
+      "wcag": "Mínimo da WCAG 1.4.12",
+      "widest": "O mais largo"
+    }
+  },
+  "debug": {
+    "record": "Gravar o registo",
+    "paused": "O registo está desativado. Nada é gravado.",
+    "title": "Registo de depuração",
+    "on": "Correção ativada",
+    "off": "Correção desativada",
+    "clear": "Limpar",
+    "empty": "Ainda nada registado. Abra as DevTools numa página e recarregue-a."
+  },
+  "about": {
+    "source": "Código-fonte",
+    "issues": "Comunicar um problema",
+    "privacy": "Política de privacidade",
+    "madeBy": "Feito por Stanislas Poisson (Zairakai)",
+    "support": "Apoiar o stream",
+    "website": "Site",
+    "links": "Projeto",
+    "profiles": "Encontre-me",
+    "footerTitle": "Sobre o autor",
+    "footerText": "Stanislas Poisson, programador fullstack sénior, constrói o ecossistema Zairakai em aberto e programa-o em direto na Twitch.",
+    "licence": "Licença MIT",
+    "group": "O grupo Zairakai"
+  }
+}

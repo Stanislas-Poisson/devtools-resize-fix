@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Çewtiya Chromium rast dike ku DevToolsa girêdayî piştî nûkirinê sazkirina rûpelê xera dike. Tenê dema DevTools vekirî ye çalak e."
+  },
+  "options": {
+    "title": "Mîheng",
+    "enabled": "Çalak e",
+    "enabledHelp": "Serastkirinê bi tevahî asteng dike bêyî ku dirêjkirinê rake.",
+    "language": "Ziman",
+    "languageAuto": "Şopa geroka bike",
+    "languageUnreviewed": "Ev wergera ji aliyê kesek ku bi zimên diaxive nehatiye kontrolkirin. Dibe ku şaşî tê de hebin.",
+    "languageReport": "Şaşiyekê rapor bike",
+    "languageEdit": "Di dosyayê de rast bike",
+    "nudgePx": "Mezinahiya şûjinê (px)",
+    "nudgePxHelp": "Çend piksel firehiya pencereyê tê kêmkirin û vegerandin. Gelek piçûk be, hin pergal paşguh dikin; gelek mezin be, tê dîtin.",
+    "restoreDelayMs": "Dereng-xistina vegerandinê (ms)",
+    "restoreDelayMsHelp": "Dema di navbera kêmkirin û vegerandina pencereyê de. Ger gelek kurt be, geroker dikare her du guhertinan bike yek ku tiştek nake.",
+    "reset": "Vegerîne ya bingehîn",
+    "saved": "Tomar bû.",
+    "navigation": "Beşên mîhengan",
+    "about": "Derbarê",
+    "aboutText": "Çewtiya Chromium rast dike ku tê de DevTools yên girêdayî piştî barkirina nû sazkirina rûpelekê xera dikin. Guhertoya"
+  },
+  "appearance": {
+    "title": "Xuyang",
+    "help": "Reng, berevajîbûn, tevger û nivîs, da ku hûn çêtirîn bibînin û bixwînin. Her rûpelek dirêjkirinê van hilbijartinan dişopîne.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Pergalê bişopîne",
+      "light": "Ronî",
+      "dark": "Tarî"
+    },
+    "visionLabel": "Dîtina rengan",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Koravîtiya rengan sor-kesk",
+      "blue-yellow": "Koravîtiya rengan şîn-zer",
+      "monochrome": "Bê reng"
+    },
+    "contrastLabel": "Berevajîbûn",
+    "contrast": {
+      "auto": "Pergalê bişopîne",
+      "standard": "Standard",
+      "high": "Bilind"
+    },
+    "motionLabel": "Tevger",
+    "motion": {
+      "auto": "Pergalê bişopîne",
+      "reduce": "Kêmkirî"
+    },
+    "scaleLabel": "Mezinahiya nivîsê",
+    "previewTitle": "Pêşdîtin",
+    "previewHelp": "Rûpel bi hilbijartinên we wiha xuya dikin. Her guhertin li vir tavilê xuya dibe.",
+    "previewText": "Ev beşek nimûne ye, ji bo nirxandina mezinahiya nivîsê û valahiya di navbera tîp, peyv û rêzan de.",
+    "previewLink": "Girêdan",
+    "previewPrimary": "Çalakiya sereke",
+    "previewSecondary": "Çalakiyek din",
+    "palette": "Reng",
+    "primary": "Sereke",
+    "success": "Serkeftin",
+    "warning": "Hişyarî",
+    "error": "Çewtî",
+    "info": "Agahî",
+    "successText": "Mîheng hate tomarkirin.",
+    "warningText": "Mezinahiya pencereyê dê were guhertin.",
+    "errorText": "Nirx ji rêzê derveyî ye.",
+    "infoText": "Serastkirin dema DevTools vekirî be dixebite.",
+    "spacingLabel": "Valahiya nivîsê",
+    "spacing": {
+      "default": "Asayî",
+      "wide": "Fireh",
+      "wcag": "Kêmtirîna WCAG 1.4.12",
+      "widest": "Ya herî fireh"
+    }
+  },
+  "debug": {
+    "record": "Rojnivîkê tomar bike",
+    "paused": "Rojnivîk girtî ye. Tiştek nayê tomarkirin.",
+    "title": "Rojnivîsa çewtiyan",
+    "on": "Serastkirin çalak e",
+    "off": "Serastkirin neçalak e",
+    "clear": "Paqij bike",
+    "empty": "Hê tiştek nehatiye tomarkirin. DevTools li ser rûpelekê vekin û wê dîsa bar bikin."
+  },
+  "about": {
+    "source": "Koda çavkaniyê",
+    "issues": "Pirsgirêkekê rapor bike",
+    "privacy": "Siyaseta nepenîtiyê",
+    "madeBy": "Ji aliyê Stanislas Poisson (Zairakai) ve hatiye çêkirin",
+    "support": "Weşanê piştgirî bike",
+    "website": "Malper",
+    "links": "Proje",
+    "profiles": "Min bibînin",
+    "footerTitle": "Derbarê nivîskar de",
+    "footerText": "Stanislas Poisson, pêşdebirê fullstack yê payebilind, ekosîstema Zairakai bi vekirî ava dike û rasterast li Twitchê kod dike.",
+    "licence": "Lîsansa MIT",
+    "group": "Koma Zairakai"
+  }
+}

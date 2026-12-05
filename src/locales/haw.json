@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Hoʻoponopono i ka hewa Chromium ke hōʻino ka DevTools pili i ke ʻano o ka ʻaoʻao ma hope o ka hoʻouka hou."
+  },
+  "options": {
+    "title": "Nā hoʻonohonoho",
+    "enabled": "Hoʻā ʻia",
+    "enabledHelp": "Hoʻopau loa i ka hoʻoponopono me ka wehe ʻole i ka hoʻonui.",
+    "language": "ʻŌlelo",
+    "languageAuto": "Hahai i ka polokalamu kele",
+    "languageUnreviewed": "ʻAʻole i nānā ʻia kēia unuhi e ke kanaka ʻōlelo i ka ʻōlelo. Aia paha nā hewa.",
+    "languageReport": "Hōʻike i ka hewa",
+    "languageEdit": "E hoʻoponopono ma ka waihona",
+    "nudgePx": "Nui o ka neʻe (px)",
+    "nudgePxHelp": "Ehia mau pika e hoʻemi ʻia a hoʻihoʻi ʻia ka ākea o ka puka makani. Ināʻiʻi loa, hoʻopā ʻole kekahi mau ʻōnaehana; ināʻiʻi loa, ʻike ʻia.",
+    "restoreDelayMs": "Hoʻopaneʻe hoʻihoʻi (ms)",
+    "restoreDelayMsHelp": "ʻO ka manawa ma waena o ka hoʻemi ʻana a me ka hoʻihoʻi ʻana i ka puka makani. Inā pōkole loa, hiki i ka polokalamu kele ke hoʻohui i nā loli ʻelua i hoʻokahi hana ʻole.",
+    "reset": "Hoʻihoʻi i nā mea paʻamau",
+    "saved": "Mālama ʻia.",
+    "navigation": "Nā māhele o nā hoʻonohonoho",
+    "about": "E pili ana",
+    "aboutText": "Hoʻoponopono i ka hewa Chromium kahi e hōʻino ai nā DevTools i hoʻopaʻa ʻia i ke ʻano o ka ʻaoʻao ma hope o ka hoʻouka hou ʻana. Mana"
+  },
+  "appearance": {
+    "title": "Helehelena",
+    "help": "Nā waihoʻoluʻu, ka ʻokoʻa mālamalama, ka neʻe, a me ka kikokikona, i ʻike a heluhelu maikaʻi ʻoe. Hahai kēlā ʻaoʻao kēia ʻaoʻao o ka hoʻonui i kēia mau koho.",
+    "themeLabel": "Kumuhana",
+    "theme": {
+      "auto": "Hahai i ka ʻōnaehana",
+      "light": "Mālamalama",
+      "dark": "ʻOlu"
+    },
+    "visionLabel": "Ka ʻike waihoʻoluʻu",
+    "vision": {
+      "standard": "Maʻamau",
+      "red-green": "Makapō waihoʻoluʻu ʻulaʻula-ʻōmaʻomaʻo",
+      "blue-yellow": "Makapō waihoʻoluʻu polū-melemele",
+      "monochrome": "Me ka waihoʻoluʻu ʻole"
+    },
+    "contrastLabel": "ʻOkoʻa mālamalama",
+    "contrast": {
+      "auto": "Hahai i ka ʻōnaehana",
+      "standard": "Maʻamau",
+      "high": "Kiʻekiʻe"
+    },
+    "motionLabel": "Neʻe",
+    "motion": {
+      "auto": "Hahai i ka ʻōnaehana",
+      "reduce": "Hoʻēmi ʻia"
+    },
+    "scaleLabel": "Nui o ka kikokikona",
+    "previewTitle": "Nānā mua",
+    "previewHelp": "Penei ka helehelena o nā ʻaoʻao me kāu mau koho. Ikea kēlā loli ma ʻaneʻi me ke kāhāhā.",
+    "previewText": "He paukū hōʻikeʻike kēia, e loiloi ai i ka nui o ka kikokikona a me ka hakahaka ma waena o nā leka, nā huaʻōlelo a me nā laina.",
+    "previewLink": "He loulou",
+    "previewPrimary": "Hana nui",
+    "previewSecondary": "Hana ʻē aʻe",
+    "palette": "Nā waihoʻoluʻu",
+    "primary": "Kumu",
+    "success": "Kūleʻa",
+    "warning": "Ka ʻōlelo ao",
+    "error": "Hewa",
+    "info": "ʻIke",
+    "successText": "Mālama ʻia ka hoʻonohonoho.",
+    "warningText": "Hoʻololi ʻia ka nui o ka puka makani.",
+    "errorText": "Aia ka waiwai ma waho o ka laulā.",
+    "infoText": "Hana ka hoʻoponopono ke wehe ʻia ka DevTools.",
+    "spacingLabel": "Hakahaka kikokikona",
+    "spacing": {
+      "default": "Maʻamau",
+      "wide": "Ākea",
+      "wcag": "Palena haʻahaʻa o WCAG 1.4.12",
+      "widest": "Ākea loa"
+    }
+  },
+  "debug": {
+    "record": "E hoʻopaʻa i ka moʻolelo",
+    "paused": "Ua pio ka moʻolelo. ʻAʻohe mea i hoʻopaʻa ʻia.",
+    "title": "Moʻolelo hoʻoponopono hewa",
+    "on": "Hoʻā ʻia ka hoʻoponopono",
+    "off": "Hoʻopau ʻia ka hoʻoponopono",
+    "clear": "Holoi",
+    "empty": "ʻAʻohe mea i hoʻopaʻa ʻia. E wehe i ka DevTools ma kekahi ʻaoʻao a hoʻouka hou iā ia."
+  },
+  "about": {
+    "source": "Pūnaewele kumu",
+    "issues": "Hōʻike i ka pilikia",
+    "privacy": "Kulekele pilikino",
+    "madeBy": "Na Stanislas Poisson (Zairakai) i hana",
+    "support": "Kākoʻo i ke kahe",
+    "website": "Pūnaewele",
+    "links": "Papahana",
+    "profiles": "Huli iaʻu",
+    "footerTitle": "E pili ana i ka mea kākau",
+    "footerText": "Ke kūkulu nei ʻo Stanislas Poisson, he mea hoʻomohala fullstack kiʻekiʻe, i ka ʻōnaehana Zairakai me ka ākea a ke hana nei ma Twitch i kēlā manawa ponoʻī.",
+    "licence": "Laikini MIT",
+    "group": "Ka hui Zairakai"
+  }
+}

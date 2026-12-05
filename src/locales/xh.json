@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Ilungisa impazamo ye-Chromium apho i-DevTools ebotshelelweyo ityhalela ubume bephepha emva kokulayisha kwakhona."
+  },
+  "options": {
+    "title": "Imimiselo",
+    "enabled": "Kuvuliwe",
+    "enabledHelp": "Icima ngokupheleleyo ukulungiswa ngaphandle kokususa isandiso.",
+    "language": "Ulwimi",
+    "languageAuto": "Landela isikhangeli",
+    "languageUnreviewed": "Olu guqulelo aluzange lujongwe ngumntu othetha ulwimi. Lunokuba nezihlandlo zempazamo.",
+    "languageReport": "Xela impazamo",
+    "languageEdit": "Yilungise kwifayile",
+    "nudgePx": "Ubungakanani bokutshintsha (px)",
+    "nudgePxHelp": "Zingaphi iipixel ububanzi befestile obuncitshiswa kwaye bubuyiselwe. Incinci kakhulu kwaye ezinye iinkqubo ziyayiphosa; enkulu kakhulu kwaye iyabonakala.",
+    "restoreDelayMs": "Ukulibaziseka kokubuyisela (ms)",
+    "restoreDelayMsHelp": "Ixesha phakathi kokuncitshiswa nokubuyiselwa kwefestile. Ukuba lifutshane kakhulu, isikhangeli sinokudibanisa utshintsho olubini lube lunye olungenzi nto.",
+    "reset": "Buyisela kwiziqhelo",
+    "saved": "Igcinwe.",
+    "navigation": "Iinxalenye zemimiselo",
+    "about": "Malunga",
+    "aboutText": "Ilungisa impazamo ye-Chromium apho i-DevTools exhonyiweyo yonakalisa uyilo lwephepha emva kokulilayisha kwakhona. Uhlobo"
+  },
+  "appearance": {
+    "title": "Ukubonakala",
+    "help": "Imibala, umahluko wokukhanya, intshukumo kunye nombhalo, ukuze ubone kwaye ufunde kakuhle. Iphepha ngalinye lesandiso lilandela ezi zikhetho.",
+    "themeLabel": "Umxholo",
+    "theme": {
+      "auto": "Landela inkqubo",
+      "light": "Kukhanya",
+      "dark": "Kumnyama"
+    },
+    "visionLabel": "Ukubona imibala",
+    "vision": {
+      "standard": "Okuqhelekileyo",
+      "red-green": "Ubumfama bemibala obubomvu-oluhlaza",
+      "blue-yellow": "Ubumfama bemibala obuluhlaza okwesibhakabhaka-mthubi",
+      "monochrome": "Akukho mbala"
+    },
+    "contrastLabel": "Umahluko wokukhanya",
+    "contrast": {
+      "auto": "Landela inkqubo",
+      "standard": "Okuqhelekileyo",
+      "high": "Phezulu"
+    },
+    "motionLabel": "Intshukumo",
+    "motion": {
+      "auto": "Landela inkqubo",
+      "reduce": "Incitshisiwe"
+    },
+    "scaleLabel": "Ubungakanani bombhalo",
+    "previewTitle": "Ukujonga kuqala",
+    "previewHelp": "Ngoku amaphepha abonakala ngezikhetho zakho. Utshintsho ngalunye luvela apha kwangoko.",
+    "previewText": "Esi sisiqendu somzekelo, sokuvavanya ubungakanani bombhalo kunye nesithuba phakathi kwezonka, amagama kunye nemigca.",
+    "previewLink": "Ikhonkco",
+    "previewPrimary": "Isenzo esiphambili",
+    "previewSecondary": "Esinye isenzo",
+    "palette": "Imibala",
+    "primary": "Eyintloko",
+    "success": "Impumelelo",
+    "warning": "Isilumkiso",
+    "error": "Impazamo",
+    "info": "Ulwazi",
+    "successText": "Umiselo lugcinwe.",
+    "warningText": "Ubungakanani befestile buya kutshintshwa.",
+    "errorText": "Ixabiso lingaphandle kobubanzi.",
+    "infoText": "Ukulungiswa kusebenza xa i-DevTools ivuliwe.",
+    "spacingLabel": "Isithuba sombhalo",
+    "spacing": {
+      "default": "Esiqhelekileyo",
+      "wide": "Banzi",
+      "wcag": "Ubuncinane be-WCAG 1.4.12",
+      "widest": "Banzi kakhulu"
+    }
+  },
+  "debug": {
+    "record": "Rekhoda ilogi",
+    "paused": "Ilogi icinyiwe. Akukho nto irekhodwayo.",
+    "title": "Irekhodi lokulungisa iimpazamo",
+    "on": "Ukulungiswa kuvuliwe",
+    "off": "Ukulungiswa kuvaliwe",
+    "clear": "Cima",
+    "empty": "Akukho nto irekhodiweyo okwangoku. Vula i-DevTools kwiphepha uzeulilayishe kwakhona."
+  },
+  "about": {
+    "source": "Ikhowudi yomthombo",
+    "issues": "Xela ingxaki",
+    "privacy": "Umgaqo-nkqubo wobumfihlo",
+    "madeBy": "Kwenziwe nguStanislas Poisson (Zairakai)",
+    "support": "Xhasa ukusasazwa",
+    "website": "Iwebhusayithi",
+    "links": "Iprojekthi",
+    "profiles": "Ndifumane",
+    "footerTitle": "Malunga nombhali",
+    "footerText": "UStanislas Poisson, umphuhlisi we-fullstack ophezulu, wakha indawo yeZairakai ngokuvulekileyo kwaye uyikhowuda ngqo kwi-Twitch.",
+    "licence": "Ilayisenisi ye-MIT",
+    "group": "Iqela leZairakai"
+  }
+}

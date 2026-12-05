@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Corregeix l'error de Chromium que trenca el disseny de la pàgina en recarregar amb DevTools acoblat."
+  },
+  "options": {
+    "title": "Paràmetres",
+    "enabled": "Activada",
+    "enabledHelp": "Desactiva del tot la correcció sense treure l'extensió.",
+    "language": "Llengua",
+    "languageAuto": "Segueix el navegador",
+    "languageUnreviewed": "Aquesta traducció no l'ha revisada una persona que parli la llengua. Pot contenir errors.",
+    "languageReport": "Informa d'un error",
+    "languageEdit": "Corregeix-ho al fitxer",
+    "nudgePx": "Mida del desplaçament (px)",
+    "nudgePxHelp": "Quants píxels es redueix i es restaura l'amplada de la finestra. Si és massa petit, alguns sistemes l'ignoren; si és massa gran, es nota.",
+    "restoreDelayMs": "Retard de restauració (ms)",
+    "restoreDelayMsHelp": "Temps entre la reducció i la restauració de la finestra. Si és massa curt, el navegador pot fusionar els dos canvis en un que no fa res.",
+    "reset": "Restableix els valors per defecte",
+    "saved": "Desat.",
+    "navigation": "Seccions dels paràmetres",
+    "about": "Quant a",
+    "aboutText": "Corregeix l'error de Chromium pel qual les DevTools acoblades trenquen el disseny d'una pàgina en tornar-la a carregar. Versió"
+  },
+  "appearance": {
+    "title": "Aparença",
+    "help": "Colors, contrast, moviment i text, per veure i llegir millor. Cada pàgina de l'extensió segueix aquestes opcions.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Segueix el sistema",
+      "light": "Clar",
+      "dark": "Fosc"
+    },
+    "visionLabel": "Visió dels colors",
+    "vision": {
+      "standard": "Estàndard",
+      "red-green": "Daltonisme vermell-verd",
+      "blue-yellow": "Daltonisme blau-groc",
+      "monochrome": "Sense color"
+    },
+    "contrastLabel": "Contrast",
+    "contrast": {
+      "auto": "Segueix el sistema",
+      "standard": "Estàndard",
+      "high": "Alt"
+    },
+    "motionLabel": "Moviment",
+    "motion": {
+      "auto": "Segueix el sistema",
+      "reduce": "Reduït"
+    },
+    "scaleLabel": "Mida del text",
+    "previewTitle": "Vista prèvia",
+    "previewHelp": "Així es veuen les pàgines amb les teves opcions. Cada canvi es mostra aquí a l'instant.",
+    "previewText": "Aquest és un paràgraf d'exemple, per jutjar la mida del text i l'espai entre les lletres, les paraules i les línies.",
+    "previewLink": "Un enllaç",
+    "previewPrimary": "Acció principal",
+    "previewSecondary": "Una altra acció",
+    "palette": "Colors",
+    "primary": "Principal",
+    "success": "Èxit",
+    "warning": "Advertència",
+    "error": "Error",
+    "info": "Informació",
+    "successText": "El paràmetre s'ha desat.",
+    "warningText": "La finestra es redimensionarà.",
+    "errorText": "El valor és fora de l'interval.",
+    "infoText": "La correcció actua quan les DevTools són obertes.",
+    "spacingLabel": "Espaiat del text",
+    "spacing": {
+      "default": "Habitual",
+      "wide": "Ampli",
+      "wcag": "Mínim de WCAG 1.4.12",
+      "widest": "El més ampli"
+    }
+  },
+  "debug": {
+    "record": "Registra el diari",
+    "paused": "El diari està desactivat. No es registra res.",
+    "title": "Registre de depuració",
+    "on": "Correcció activada",
+    "off": "Correcció desactivada",
+    "clear": "Esborra",
+    "empty": "Encara no s'ha registrat res. Obre les DevTools en una pàgina i torna-la a carregar."
+  },
+  "about": {
+    "source": "Codi font",
+    "issues": "Informa d'un problema",
+    "privacy": "Política de privadesa",
+    "madeBy": "Fet per Stanislas Poisson (Zairakai)",
+    "support": "Dona suport al stream",
+    "website": "Lloc web",
+    "links": "Projecte",
+    "profiles": "Trobeu-me",
+    "footerTitle": "Sobre l'autor",
+    "footerText": "Stanislas Poisson, desenvolupador fullstack sènior, construeix l'ecosistema Zairakai en obert i el programa en directe a Twitch.",
+    "licence": "Llicència MIT",
+    "group": "El grup Zairakai"
+  }
+}

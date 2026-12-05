@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Li korije bug Chromium kote DevTools ki ankre kraze aranjman paj la apre rechajman. Aktif sèlman lè DevTools louvri."
+  },
+  "options": {
+    "title": "Paramèt",
+    "enabled": "Aktive",
+    "enabledHelp": "Li dezaktive koreksyon an nèt san li pa retire ekstansyon an.",
+    "language": "Lang",
+    "languageAuto": "Swiv navigatè a",
+    "languageUnreviewed": "Okenn moun ki pale lang nan pa verifye tradiksyon sa a. Li ka genyen erè.",
+    "languageReport": "Rapòte yon erè",
+    "languageEdit": "Korije l nan fichye a",
+    "nudgePx": "Gwosè deplasman an (px)",
+    "nudgePxHelp": "Konbyen piksèl lajè fenèt la diminye epi retounen. Si l two piti, gen sistèm ki inyore l; si l two gwo, yo wè l.",
+    "restoreDelayMs": "Reta restorasyon an (ms)",
+    "restoreDelayMsHelp": "Tan ant diminisyon an ak restorasyon fenèt la. Si l two kout, navigatè a ka fonn de chanjman yo nan yon sèl ki pa fè anyen.",
+    "reset": "Retabli valè default yo",
+    "saved": "Anrejistre.",
+    "navigation": "Seksyon paramèt yo",
+    "about": "Sou",
+    "aboutText": "Li korije erè Chromium kote DevTools ki aranje yo kraze mizanpaj yon paj apre rechajman. Vèsyon"
+  },
+  "appearance": {
+    "title": "Aparans",
+    "help": "Koulè, kontras, mouvman ak tèks, pou ou wè epi li pi byen. Chak paj ekstansyon an swiv chwa sa yo.",
+    "themeLabel": "Tèm",
+    "theme": {
+      "auto": "Swiv sistèm nan",
+      "light": "Klè",
+      "dark": "Fonse"
+    },
+    "visionLabel": "Vizyon koulè",
+    "vision": {
+      "standard": "Estanda",
+      "red-green": "Daltonis wouj-vèt",
+      "blue-yellow": "Daltonis ble-jòn",
+      "monochrome": "San koulè"
+    },
+    "contrastLabel": "Kontras",
+    "contrast": {
+      "auto": "Swiv sistèm nan",
+      "standard": "Estanda",
+      "high": "Wo"
+    },
+    "motionLabel": "Mouvman",
+    "motion": {
+      "auto": "Swiv sistèm nan",
+      "reduce": "Redui"
+    },
+    "scaleLabel": "Gwosè tèks",
+    "previewTitle": "Apèsi",
+    "previewHelp": "Se konsa paj yo parèt ak chwa ou yo. Chak chanjman parèt isit la touswit.",
+    "previewText": "Sa a se yon paragraf egzanp, pou jije gwosè tèks la ak espas ant lèt, mo ak liy yo.",
+    "previewLink": "Yon lyen",
+    "previewPrimary": "Aksyon prensipal",
+    "previewSecondary": "Lòt aksyon",
+    "palette": "Koulè",
+    "primary": "Prensipal",
+    "success": "Siksè",
+    "warning": "Avètisman",
+    "error": "Erè",
+    "info": "Enfòmasyon",
+    "successText": "Paramèt la anrejistre.",
+    "warningText": "Yo pral chanje gwosè fenèt la.",
+    "errorText": "Valè a deyò limit yo.",
+    "infoText": "Koreksyon an travay lè DevTools louvri.",
+    "spacingLabel": "Espasman tèks",
+    "spacing": {
+      "default": "Òdinè",
+      "wide": "Laj",
+      "wcag": "Minimòm WCAG 1.4.12",
+      "widest": "Pi laj"
+    }
+  },
+  "debug": {
+    "record": "Anrejistre jounal la",
+    "paused": "Jounal la fèmen. Pa gen anyen ki anrejistre.",
+    "title": "Jounal debogaj",
+    "on": "Koreksyon aktive",
+    "off": "Koreksyon dezaktive",
+    "clear": "Efase",
+    "empty": "Poko gen anyen ki anrejistre. Louvri DevTools sou yon paj epi rechaje l."
+  },
+  "about": {
+    "source": "Kòd sous",
+    "issues": "Rapòte yon pwoblèm",
+    "privacy": "Politik konfidansyalite",
+    "madeBy": "Fè pa Stanislas Poisson (Zairakai)",
+    "support": "Sipòte difizyon an",
+    "website": "Sit wèb",
+    "links": "Pwojè",
+    "profiles": "Jwenn mwen",
+    "footerTitle": "Sou otè a",
+    "footerText": "Stanislas Poisson, devlopè fullstack sènyè, bati ekosistèm Zairakai a an piblik epi li pwograme l an dirèk sou Twitch.",
+    "licence": "Lisans MIT",
+    "group": "Gwoup Zairakai"
+  }
+}

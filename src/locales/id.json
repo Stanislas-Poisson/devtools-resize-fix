@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Memperbaiki bug Chromium saat DevTools yang didok merusak tata letak halaman setelah dimuat ulang."
+  },
+  "options": {
+    "title": "Pengaturan",
+    "enabled": "Diaktifkan",
+    "enabledHelp": "Menonaktifkan perbaikan sepenuhnya tanpa menghapus ekstensi.",
+    "language": "Bahasa",
+    "languageAuto": "Ikuti browser",
+    "languageUnreviewed": "Terjemahan ini belum diperiksa oleh orang yang menguasai bahasanya. Mungkin ada kesalahan.",
+    "languageReport": "Laporkan kesalahan",
+    "languageEdit": "Perbaiki di file",
+    "nudgePx": "Ukuran pergeseran (px)",
+    "nudgePxHelp": "Berapa piksel lebar jendela dikecilkan lalu dipulihkan. Terlalu kecil dan beberapa sistem mengabaikannya; terlalu besar dan terlihat.",
+    "restoreDelayMs": "Jeda pemulihan (md)",
+    "restoreDelayMsHelp": "Waktu antara pengecilan dan pemulihan jendela. Jika terlalu singkat, browser dapat menggabungkan kedua perubahan menjadi satu yang tidak melakukan apa-apa.",
+    "reset": "Setel ulang ke bawaan",
+    "saved": "Tersimpan.",
+    "navigation": "Bagian pengaturan",
+    "about": "Tentang",
+    "aboutText": "Memperbaiki bug Chromium ketika DevTools yang disematkan merusak tata letak halaman setelah dimuat ulang. Versi"
+  },
+  "appearance": {
+    "title": "Tampilan",
+    "help": "Warna, kontras, gerakan, dan teks, agar Anda dapat melihat dan membaca dengan baik. Setiap halaman ekstensi mengikuti pilihan ini.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Ikuti sistem",
+      "light": "Terang",
+      "dark": "Gelap"
+    },
+    "visionLabel": "Penglihatan warna",
+    "vision": {
+      "standard": "Standar",
+      "red-green": "Buta warna merah-hijau",
+      "blue-yellow": "Buta warna biru-kuning",
+      "monochrome": "Tanpa warna"
+    },
+    "contrastLabel": "Kontras",
+    "contrast": {
+      "auto": "Ikuti sistem",
+      "standard": "Standar",
+      "high": "Tinggi"
+    },
+    "motionLabel": "Gerakan",
+    "motion": {
+      "auto": "Ikuti sistem",
+      "reduce": "Dikurangi"
+    },
+    "scaleLabel": "Ukuran teks",
+    "previewTitle": "Pratinjau",
+    "previewHelp": "Begini tampilan halaman dengan pilihan Anda. Setiap perubahan langsung terlihat di sini.",
+    "previewText": "Ini adalah paragraf contoh untuk menilai ukuran teks dan jarak antarhuruf, antarkata, dan antarbaris.",
+    "previewLink": "Sebuah tautan",
+    "previewPrimary": "Tindakan utama",
+    "previewSecondary": "Tindakan lain",
+    "palette": "Warna",
+    "primary": "Utama",
+    "success": "Berhasil",
+    "warning": "Peringatan",
+    "error": "Kesalahan",
+    "info": "Informasi",
+    "successText": "Pengaturan telah disimpan.",
+    "warningText": "Ukuran jendela akan diubah.",
+    "errorText": "Nilai berada di luar rentang.",
+    "infoText": "Perbaikan bekerja saat DevTools terbuka.",
+    "spacingLabel": "Jarak teks",
+    "spacing": {
+      "default": "Biasa",
+      "wide": "Lebar",
+      "wcag": "Minimum WCAG 1.4.12",
+      "widest": "Terlebar"
+    }
+  },
+  "debug": {
+    "record": "Rekam log",
+    "paused": "Log dimatikan. Tidak ada yang direkam.",
+    "title": "Log debug",
+    "on": "Perbaikan diaktifkan",
+    "off": "Perbaikan dinonaktifkan",
+    "clear": "Hapus",
+    "empty": "Belum ada yang dicatat. Buka DevTools di sebuah halaman lalu muat ulang."
+  },
+  "about": {
+    "source": "Kode sumber",
+    "issues": "Laporkan masalah",
+    "privacy": "Kebijakan privasi",
+    "madeBy": "Dibuat oleh Stanislas Poisson (Zairakai)",
+    "support": "Dukung streaming",
+    "website": "Situs web",
+    "links": "Proyek",
+    "profiles": "Temukan saya",
+    "footerTitle": "Tentang pembuat",
+    "footerText": "Stanislas Poisson, pengembang fullstack senior, membangun ekosistem Zairakai secara terbuka dan memprogramnya langsung di Twitch.",
+    "licence": "Lisensi MIT",
+    "group": "Grup Zairakai"
+  }
+}
