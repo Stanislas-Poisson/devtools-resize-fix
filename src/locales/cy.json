@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Yn trwsio'r nam Chromium lle mae DevTools wedi'i gysylltu yn torri cynllun y dudalen ar ôl ail-lwytho."
+  },
+  "options": {
+    "title": "Gosodiadau",
+    "enabled": "Wedi'i alluogi",
+    "enabledHelp": "Yn diffodd y cywiriad yn llwyr heb dynnu'r estyniad.",
+    "language": "Iaith",
+    "languageAuto": "Dilyn y porwr",
+    "languageUnreviewed": "Nid yw person sy'n siarad yr iaith wedi gwirio'r cyfieithiad hwn. Gall gynnwys camgymeriadau.",
+    "languageReport": "Adrodd am gamgymeriad",
+    "languageEdit": "Ei gywiro yn y ffeil",
+    "nudgePx": "Maint y symudiad (px)",
+    "nudgePxHelp": "Faint o bicseli y caiff lled y ffenestr ei leihau a'i adfer. Rhy fach ac mae rhai systemau'n ei anwybyddu; rhy fawr ac mae i'w weld.",
+    "restoreDelayMs": "Oedi adfer (ms)",
+    "restoreDelayMsHelp": "Yr amser rhwng lleihau ac adfer y ffenestr. Os yw'n rhy fyr, gall y porwr uno'r ddau newid yn un nad yw'n gwneud dim.",
+    "reset": "Ailosod i'r rhagosodiadau",
+    "saved": "Wedi'i gadw.",
+    "navigation": "Adrannau'r gosodiadau",
+    "about": "Ynghylch",
+    "aboutText": "Yn trwsio nam Chromium lle mae DevTools wedi'u hangori yn torri cynllun tudalen ar ôl ei hail-lwytho. Fersiwn"
+  },
+  "appearance": {
+    "title": "Golwg",
+    "help": "Lliwiau, cyferbyniad, symudiad a thestun, i weld a darllen orau. Mae pob tudalen o'r estyniad yn dilyn y dewisiadau hyn.",
+    "themeLabel": "Thema",
+    "theme": {
+      "auto": "Dilyn y system",
+      "light": "Golau",
+      "dark": "Tywyll"
+    },
+    "visionLabel": "Golwg lliw",
+    "vision": {
+      "standard": "Safonol",
+      "red-green": "Dallineb lliw coch-gwyrdd",
+      "blue-yellow": "Dallineb lliw glas-melyn",
+      "monochrome": "Dim lliw"
+    },
+    "contrastLabel": "Cyferbyniad",
+    "contrast": {
+      "auto": "Dilyn y system",
+      "standard": "Safonol",
+      "high": "Uchel"
+    },
+    "motionLabel": "Symudiad",
+    "motion": {
+      "auto": "Dilyn y system",
+      "reduce": "Wedi'i leihau"
+    },
+    "scaleLabel": "Maint y testun",
+    "previewTitle": "Rhagolwg",
+    "previewHelp": "Dyma sut mae'r tudalennau'n edrych gyda'ch dewisiadau. Mae pob newid i'w weld yma ar unwaith.",
+    "previewText": "Dyma baragraff enghreifftiol, i farnu maint y testun a'r bwlch rhwng llythrennau, geiriau a llinellau.",
+    "previewLink": "Dolen",
+    "previewPrimary": "Prif weithred",
+    "previewSecondary": "Gweithred arall",
+    "palette": "Lliwiau",
+    "primary": "Cynradd",
+    "success": "Llwyddiant",
+    "warning": "Rhybudd",
+    "error": "Gwall",
+    "info": "Gwybodaeth",
+    "successText": "Cadwyd y gosodiad.",
+    "warningText": "Bydd maint y ffenestr yn cael ei newid.",
+    "errorText": "Mae'r gwerth y tu allan i'r ystod.",
+    "infoText": "Mae'r cywiriad yn gweithio pan fydd DevTools ar agor.",
+    "spacingLabel": "Bylchu'r testun",
+    "spacing": {
+      "default": "Arferol",
+      "wide": "Llydan",
+      "wcag": "Isafswm WCAG 1.4.12",
+      "widest": "Y lletaf"
+    }
+  },
+  "debug": {
+    "record": "Cofnodi'r log",
+    "paused": "Mae'r log wedi'i ddiffodd. Ni chaiff dim ei gofnodi.",
+    "title": "Log dadfygio",
+    "on": "Cywiriad wedi'i alluogi",
+    "off": "Cywiriad wedi'i analluogi",
+    "clear": "Clirio",
+    "empty": "Dim wedi'i logio eto. Agorwch DevTools ar dudalen a'i hail-lwytho."
+  },
+  "about": {
+    "source": "Cod ffynhonnell",
+    "issues": "Adrodd am broblem",
+    "privacy": "Polisi preifatrwydd",
+    "madeBy": "Gwnaed gan Stanislas Poisson (Zairakai)",
+    "support": "Cefnogi'r ffrwd",
+    "website": "Gwefan",
+    "links": "Prosiect",
+    "profiles": "Dewch o hyd i mi",
+    "footerTitle": "Ynghylch yr awdur",
+    "footerText": "Mae Stanislas Poisson, datblygwr fullstack hŷn, yn adeiladu ecosystem Zairakai yn agored ac yn ei raglennu'n fyw ar Twitch.",
+    "licence": "Trwydded MIT",
+    "group": "Grŵp Zairakai"
+  }
+}

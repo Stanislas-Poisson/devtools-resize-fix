@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Wuxuu hagaajiyaa cilladda Chromium ee DevTools la dhejiyay ay ku burburiso qaabka bogga ka dib dib-u-soo-gelinta."
+  },
+  "options": {
+    "title": "Dejinta",
+    "enabled": "La shaqeeyay",
+    "enabledHelp": "Gabi ahaanba wuu damiyaa hagaajinta isagoo aan ka saarin kordhinta.",
+    "language": "Luqad",
+    "languageAuto": "Raac browserka",
+    "languageUnreviewed": "Tarjumaadan ma hubin qof luqadda ku hadla. Waxaa laga yaabaa inay ka mid noqoto khaladaad.",
+    "languageReport": "Sheeg khalad",
+    "languageEdit": "Ku saxo faylka",
+    "nudgePx": "Cabbirka u dhaqaajinta (px)",
+    "nudgePxHelp": "Imisa pixel ayaa balaca daaqadda lagu yareeyaa oo dib loogu soo celiyaa. Hadduu aad u yaryahay, nidaamyada qaar way iska indho tiraan; hadduu aad u weyn yahay, waa la arkaa.",
+    "restoreDelayMs": "Dib-u-dhigga soo celinta (ms)",
+    "restoreDelayMsHelp": "Waqtiga u dhexeeya yaraynta iyo soo celinta daaqadda. Hadduu aad u gaaban yahay, browserku wuxuu isku daraa labada isbeddel mid aan waxba qaban.",
+    "reset": "Dib u deji kuwa caadiga ah",
+    "saved": "La keydiyay.",
+    "navigation": "Qaybaha dejinta",
+    "about": "Ku saabsan",
+    "aboutText": "Waxay hagaajisaa cilladda Chromium marka DevTools-ka la dhejiyay uu burburiyo qaabka bogga ka dib markii dib loo shubo. Nooca"
+  },
+  "appearance": {
+    "title": "Muuqaalka",
+    "help": "Midabada, kala duwanaanshaha iftiinka, dhaqdhaqaaqa iyo qoraalka, si aad si fiican ugu aragto oo aad u akhrido. Bog kasta oo kordhinta ah wuxuu raacaa doorashooyinkan.",
+    "themeLabel": "Muuqaal",
+    "theme": {
+      "auto": "Raac nidaamka",
+      "light": "Iftiin",
+      "dark": "Mugdi"
+    },
+    "visionLabel": "Aragga midabada",
+    "vision": {
+      "standard": "Caadi",
+      "red-green": "Indhosarcaad cas-cagaar",
+      "blue-yellow": "Indhosarcaad buluug-jaalle",
+      "monochrome": "Midab la'aan"
+    },
+    "contrastLabel": "Kala duwanaanshaha iftiinka",
+    "contrast": {
+      "auto": "Raac nidaamka",
+      "standard": "Caadi",
+      "high": "Sare"
+    },
+    "motionLabel": "Dhaqdhaqaaq",
+    "motion": {
+      "auto": "Raac nidaamka",
+      "reduce": "La yareeyay"
+    },
+    "scaleLabel": "Cabbirka qoraalka",
+    "previewTitle": "Hordhac",
+    "previewHelp": "Sidaas ayay boggagu u muuqdaan doorashooyinkaaga. Isbeddel kasta halkan ayuu ka muuqdaa isla markiiba.",
+    "previewText": "Kani waa tuduc tusaale ah, si loo qiimeeyo cabbirka qoraalka iyo meesha u dhaxaysa xarfaha, ereyada iyo sadarrada.",
+    "previewLink": "Xiriiriye",
+    "previewPrimary": "Tallaabada ugu muhiimsan",
+    "previewSecondary": "Tallaabo kale",
+    "palette": "Midabada",
+    "primary": "Aasaasi",
+    "success": "Guul",
+    "warning": "Digniin",
+    "error": "Khalad",
+    "info": "Macluumaad",
+    "successText": "Dejinta waa la keydiyay.",
+    "warningText": "Cabbirka daaqadda waa la beddelayaa.",
+    "errorText": "Qiimuhu wuu ka baxsan yahay xadka.",
+    "infoText": "Hagaajintu waxay shaqaysaa marka DevTools furan yahay.",
+    "spacingLabel": "Meelaynta qoraalka",
+    "spacing": {
+      "default": "Caadi",
+      "wide": "Ballaaran",
+      "wcag": "Ugu yaraan WCAG 1.4.12",
+      "widest": "Ugu ballaaran"
+    }
+  },
+  "debug": {
+    "record": "Diiwaan geli diiwaanka",
+    "paused": "Diiwaanka waa damaysan yahay. Waxba lama diiwaan gelin.",
+    "title": "Diiwaanka hagaajinta khaladaadka",
+    "on": "Hagaajinta waa la shaqeeyay",
+    "off": "Hagaajinta waa la damiyay",
+    "clear": "Nadiifi",
+    "empty": "Wax lama diiwaangelin weli. Fur DevTools bog oo dib u shub."
+  },
+  "about": {
+    "source": "Koodhka isha",
+    "issues": "Sheeg dhibaato",
+    "privacy": "Siyaasadda sirta",
+    "madeBy": "Waxaa sameeyay Stanislas Poisson (Zairakai)",
+    "support": "Taageer stream-ka",
+    "website": "Boggga internetka",
+    "links": "Mashruuc",
+    "profiles": "I hel",
+    "footerTitle": "Ku saabsan qoraaga",
+    "footerText": "Stanislas Poisson, horumariye fullstack sare, wuxuu dhisaa nidaamka Zairakai si furan wuxuuna ku barnaamajiyaa si toos ah Twitch.",
+    "licence": "Shatiga MIT",
+    "group": "Kooxda Zairakai"
+  }
+}

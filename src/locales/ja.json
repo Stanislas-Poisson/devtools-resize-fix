@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools: サイズ変更の修正",
+    "description": "ドッキングした DevTools がリロード後にページのレイアウトを崩す Chromium の不具合を修正します。DevTools を開いている間だけ動作します。"
+  },
+  "options": {
+    "title": "設定",
+    "enabled": "有効",
+    "enabledHelp": "拡張機能を削除せずに、修正を完全に無効にします。",
+    "language": "言語",
+    "languageAuto": "ブラウザに合わせる",
+    "languageUnreviewed": "この翻訳は、その言語を話す人による確認を受けていません。誤りが含まれている可能性があります。",
+    "languageReport": "誤りを報告",
+    "languageEdit": "ファイルで修正",
+    "nudgePx": "ずらす幅 (px)",
+    "nudgePxHelp": "ウィンドウの幅を何ピクセル縮めて元に戻すか。小さすぎると一部のシステムでは無視され、大きすぎると目に見えてしまいます。",
+    "restoreDelayMs": "復元までの遅延 (ms)",
+    "restoreDelayMsHelp": "ウィンドウを縮めてから元に戻すまでの時間。短すぎると、ブラウザが2つの変更をまとめて何もしない1つの変更にしてしまうことがあります。",
+    "reset": "初期値に戻す",
+    "saved": "保存しました。",
+    "navigation": "設定のセクション",
+    "about": "概要",
+    "aboutText": "ドッキングした DevTools が再読み込み後にページのレイアウトを崩す Chromium の不具合を修正します。バージョン"
+  },
+  "appearance": {
+    "title": "外観",
+    "help": "色、コントラスト、動き、文字を調整して、見やすく読みやすくします。拡張機能のすべてのページがこの選択に従います。",
+    "themeLabel": "テーマ",
+    "theme": {
+      "auto": "システムに合わせる",
+      "light": "ライト",
+      "dark": "ダーク"
+    },
+    "visionLabel": "色の見え方",
+    "vision": {
+      "standard": "標準",
+      "red-green": "赤緑色覚異常",
+      "blue-yellow": "青黄色覚異常",
+      "monochrome": "色なし"
+    },
+    "contrastLabel": "コントラスト",
+    "contrast": {
+      "auto": "システムに合わせる",
+      "standard": "標準",
+      "high": "高"
+    },
+    "motionLabel": "動き",
+    "motion": {
+      "auto": "システムに合わせる",
+      "reduce": "軽減"
+    },
+    "scaleLabel": "文字サイズ",
+    "previewTitle": "プレビュー",
+    "previewHelp": "選択した設定でのページの見え方です。変更はすぐにここへ反映されます。",
+    "previewText": "これは見本の段落です。文字の大きさと、文字・単語・行の間隔を確かめるためのものです。",
+    "previewLink": "リンク",
+    "previewPrimary": "主な操作",
+    "previewSecondary": "その他の操作",
+    "palette": "色",
+    "primary": "プライマリ",
+    "success": "成功",
+    "warning": "警告",
+    "error": "エラー",
+    "info": "情報",
+    "successText": "設定を保存しました。",
+    "warningText": "ウィンドウのサイズが変更されます。",
+    "errorText": "値が範囲外です。",
+    "infoText": "修正は DevTools を開いている間に動作します。",
+    "spacingLabel": "文字の間隔",
+    "spacing": {
+      "default": "標準",
+      "wide": "広め",
+      "wcag": "WCAG 1.4.12 の最小値",
+      "widest": "最も広い"
+    }
+  },
+  "debug": {
+    "record": "ログを記録する",
+    "paused": "ログはオフです。何も記録されません。",
+    "title": "デバッグログ",
+    "on": "修正は有効です",
+    "off": "修正は無効です",
+    "clear": "クリア",
+    "empty": "まだ何も記録されていません。ページで DevTools を開き、再読み込みしてください。"
+  },
+  "about": {
+    "source": "ソースコード",
+    "issues": "問題を報告",
+    "privacy": "プライバシーポリシー",
+    "madeBy": "制作: Stanislas Poisson (Zairakai)",
+    "support": "配信を応援する",
+    "website": "ウェブサイト",
+    "links": "プロジェクト",
+    "profiles": "見つける",
+    "footerTitle": "作者について",
+    "footerText": "シニア fullstack 開発者の Stanislas Poisson は、Zairakai のエコシステムをオープンに構築し、そのコードを Twitch でライブ配信しながら書いています。",
+    "licence": "MIT ライセンス",
+    "group": "Zairakai グループ"
+  }
+}

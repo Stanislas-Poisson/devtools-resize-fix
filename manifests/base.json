@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_ext_name__",
+  "short_name": "__MSG_ext_name__",
+  "version": "0.0.0",
+  "description": "__MSG_ext_description__",
+  "default_locale": "en",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["tabs", "windows", "storage"],
+  "devtools_page": "devtools/index.html",
+  "options_ui": {
+    "page": "options/index.html",
+    "open_in_tab": true
+  }
+}

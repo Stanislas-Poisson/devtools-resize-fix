@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "A bɛ Chromium fili suguya min bɛ DevTools lakolon ka yɔrɔ dilan tiɲɛ ka sɛbɛn kura kɛ. A bɛ baara kɛ DevTools da da kɔrɔ dɔrɔn."
+  },
+  "options": {
+    "title": "Sigidaw",
+    "enabled": "A bɛn",
+    "enabledHelp": "A b'a la banni bɛɛ la, ka kɛ daɔɔ dɔ nɛ.",
+    "language": "Kan",
+    "languageAuto": "Brawuzɛri sɔrɔ",
+    "languageUnreviewed": "Kan kɔrɔfɔ tɛ ni kunnafoni kan nɔ. A b'a la fɛ.",
+    "languageReport": "Fili fɔ",
+    "languageEdit": "A sɛgɛn fayili la",
+    "nudgePx": "Yɛrɛ yɛrɛ ɲɛfɛ (px)",
+    "nudgePxHelp": "Pikseli joli bɛ fɛnɛtiri bolofara dɔgɔya ani k'a segin. Ni a dɔgɔyara kojugu, sisɛmu dɔw t'a laban; ni a bonyara kojugu, a bɛ ye.",
+    "restoreDelayMs": "Segin kɔrɔ ta (ms)",
+    "restoreDelayMsHelp": "Waati min bɛ fɛnɛtiri dɔgɔyali ni a segin ni cɛ. Ni a surunyara kojugu, brawuzɛri bɛ se ka yɛrɛ yɛrɛ fila bɛɛ ɲɔgɔn na.",
+    "reset": "Kuntilenna segin",
+    "saved": "A mara.",
+    "navigation": "Sigida fɛn tɔnɔ",
+    "about": "A kan",
+    "aboutText": "Chromium fili ɲɛnɛ, DevTools minnu bɛ sɛbɛnnin na, olu bɛ jɛlɛ dilan, a bɛ segin ka bɔ."
+  },
+  "appearance": {
+    "title": "Dilan",
+    "help": "Ɲɛ, ɲɛfɛ, taa ni sɛbɛn, i ka ye ka kalan ɲuman. Dɔnni fɛn bɛɛ ye ni sugandili in ye.",
+    "themeLabel": "Hakili",
+    "theme": {
+      "auto": "Sisɛmu sɔrɔ",
+      "light": "Yeelen",
+      "dark": "Dibi"
+    },
+    "visionLabel": "Ɲɛ ye",
+    "vision": {
+      "standard": "Dɔrɔn",
+      "red-green": "Ɲɛ cɛmancɛ-binyɛ",
+      "blue-yellow": "Ɲɛ bilen-binyɛ",
+      "monochrome": "Ɲɛ si t'a la"
+    },
+    "contrastLabel": "Ɲɛfɛ",
+    "contrast": {
+      "auto": "Sisɛmu sɔrɔ",
+      "standard": "Dɔrɔn",
+      "high": "Sanga"
+    },
+    "motionLabel": "Taa",
+    "motion": {
+      "auto": "Sisɛmu sɔrɔ",
+      "reduce": "A dɔgɔyara"
+    },
+    "scaleLabel": "Sɛbɛn bonya",
+    "previewTitle": "Dɔɔni ye",
+    "previewHelp": "Ni i ka sugandiliw ye, paji bɛ ye nin cogo la. Yɛlɛma o yɛlɛma bɛ ye yan o yɔrɔ kelen.",
+    "previewText": "Nin ye pɔrɔgrafi misali ye, ka sɛbɛn bonya ni sɛbɛnnin cɛ jateminɛ.",
+    "previewLink": "Jɛ-bɔ",
+    "previewPrimary": "Baara kuntigi",
+    "previewSecondary": "Baara wɛrɛ",
+    "palette": "Ɲɛw",
+    "primary": "Fɔlɔ",
+    "success": "Ɲɛtaa",
+    "warning": "Lasɔmini",
+    "error": "Fili",
+    "info": "Kunnafoni",
+    "successText": "Sigida in mara.",
+    "warningText": "Fɛnɛtiri bonya bɛ yɛlɛma.",
+    "errorText": "Sɔrɔ ye ka tɛmɛ.",
+    "infoText": "Dilan bɛ baara kɛ ni DevTools bɛ da.",
+    "spacingLabel": "Sɛbɛn ntam",
+    "spacing": {
+      "default": "Kɛlɛ",
+      "wide": "Ka bon",
+      "wcag": "WCAG 1.4.12 ka dɔgɔ",
+      "widest": "Ka bon bɛɛ ye"
+    }
+  },
+  "debug": {
+    "record": "Jɔnali sɛbɛn",
+    "paused": "Jɔnali bɛ cɛ. Foyi tɛ sɛbɛn.",
+    "title": "Fili ɲini sɛbɛn",
+    "on": "Dilan bɛnna",
+    "off": "Dilan banna",
+    "clear": "Nɛgɛ",
+    "empty": "Foyi sɛbɛnna fɔlɔ. DevTools da bɔ paji la ka a segin ka da."
+  },
+  "about": {
+    "source": "Sɔrɔ kɔdi",
+    "issues": "Gɛlɛya fɔ",
+    "privacy": "Dogo sariya",
+    "madeBy": "Stanislas Poisson (Zairakai) ye a dilan",
+    "support": "Stream dɛmɛ",
+    "website": "Sɛbɛn-ka-fan",
+    "links": "Baara",
+    "profiles": "Ne ɲini",
+    "footerTitle": "Sɛbɛnnikɛla ko",
+    "footerText": "Stanislas Poisson, fullstack baarakɛla kuntigi, bɛ Zairakai sigida jɔ kɛnɛ kan, a bɛ kɔdi sɛbɛn ni ɲɛ ye Twitch kan.",
+    "licence": "MIT sariya",
+    "group": "Zairakai kulu"
+  }
+}

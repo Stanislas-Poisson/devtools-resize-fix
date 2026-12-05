@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Ikosora ikosa rya Chromium aho DevTools ihambiriye yangiza imiterere y'urupapuro nyuma yo kongera gukoresha."
+  },
+  "options": {
+    "title": "Igenamiterere",
+    "enabled": "Byafunguwe",
+    "enabledHelp": "Bizimya burundu gukosora nta kuvanaho umugereka.",
+    "language": "Ururimi",
+    "languageAuto": "Kurikira mushakisha",
+    "languageUnreviewed": "Uru ruhinduzi ntirwagenzuwe n'umuntu uvuga ururimi. Rushobora kuba rurimo amakosa.",
+    "languageReport": "Menyesha ikosa",
+    "languageEdit": "Rikosore muri dosiye",
+    "nudgePx": "Ingano y'ikwirakwira (px)",
+    "nudgePxHelp": "Pikiseli zingahe ubugari bw'idirishya bugabanywa hanyuma bugasubizwa. Iyo ari nto cyane, sisitemu zimwe ntizirabyitaho; iyo ari nini cyane, birigaragaza.",
+    "restoreDelayMs": "Gutinda gusubiza (ms)",
+    "restoreDelayMsHelp": "Igihe kiri hagati yo kugabanya no gusubiza idirishya. Iyo ari kigufi cyane, mushakisha ishobora guhuza impinduka zombi zikaba imwe idakora ikintu.",
+    "reset": "Subiza ibisanzwe",
+    "saved": "Byabitswe.",
+    "navigation": "Ibice by'igenamiterere",
+    "about": "Ibyerekeye",
+    "aboutText": "Ikosora ikosa rya Chromium aho DevTools zifatanye zangiza imiterere y'urupapuro nyuma yo kongera gutangiza. Verisiyo"
+  },
+  "appearance": {
+    "title": "Isura",
+    "help": "Amabara, itandukaniro ry'urumuri, imigendere n'inyandiko, kugira ngo ubone kandi usome neza. Buri rupapuro rw'umugereka rukurikiza ayo mahitamo.",
+    "themeLabel": "Insanganyamatsiko",
+    "theme": {
+      "auto": "Kurikira sisitemu",
+      "light": "Itanga urumuri",
+      "dark": "Yijimye"
+    },
+    "visionLabel": "Kubona amabara",
+    "vision": {
+      "standard": "Bisanzwe",
+      "red-green": "Ubuhumyi bw'amabara atukura-icyatsi",
+      "blue-yellow": "Ubuhumyi bw'amabara ubururu-umuhondo",
+      "monochrome": "Nta bara"
+    },
+    "contrastLabel": "Itandukaniro ry'urumuri",
+    "contrast": {
+      "auto": "Kurikira sisitemu",
+      "standard": "Bisanzwe",
+      "high": "Hejuru"
+    },
+    "motionLabel": "Imigendere",
+    "motion": {
+      "auto": "Kurikira sisitemu",
+      "reduce": "Yagabanyijwe"
+    },
+    "scaleLabel": "Ingano y'inyandiko",
+    "previewTitle": "Kureba mbere",
+    "previewHelp": "Dore uko impapuro zisa n'amahitamo yawe. Buri mpinduka igaragara hano ako kanya.",
+    "previewText": "Iki ni igika cy'urugero, cyo gupima ingano y'inyandiko n'umwanya uri hagati y'inyuguti, amagambo n'imirongo.",
+    "previewLink": "Umurongo",
+    "previewPrimary": "Igikorwa nyamukuru",
+    "previewSecondary": "Ikindi gikorwa",
+    "palette": "Amabara",
+    "primary": "Ibanze",
+    "success": "Intsinzi",
+    "warning": "Imenyesha",
+    "error": "Ikosa",
+    "info": "Amakuru",
+    "successText": "Igenamiterere ryabitswe.",
+    "warningText": "Ingano y'idirishya izahinduka.",
+    "errorText": "Agaciro kari hanze y'urugero.",
+    "infoText": "Gukosora bikora iyo DevTools ifunguye.",
+    "spacingLabel": "Umwanya w'inyandiko",
+    "spacing": {
+      "default": "Bisanzwe",
+      "wide": "Bunini",
+      "wcag": "Hasi cyane ya WCAG 1.4.12",
+      "widest": "Bunini cyane"
+    }
+  },
+  "debug": {
+    "record": "Bika inyandiko",
+    "paused": "Inyandiko yazimijwe. Nta kintu cyandikwa.",
+    "title": "Inyandiko y'ikosorwa ry'amakosa",
+    "on": "Gukosora bifunguye",
+    "off": "Gukosora bifunze",
+    "clear": "Siba",
+    "empty": "Nta kintu cyandikwa kugeza ubu. Fungura DevTools ku rupapuro hanyuma wongere uruhindure."
+  },
+  "about": {
+    "source": "Kode y'inkomoko",
+    "issues": "Menyesha ikibazo",
+    "privacy": "Politiki y'ubuzima bwite",
+    "madeBy": "Byakozwe na Stanislas Poisson (Zairakai)",
+    "support": "Shyigikira stream",
+    "website": "Urubuga",
+    "links": "Umushinga",
+    "profiles": "Nshakisha",
+    "footerTitle": "Ku mwanditsi",
+    "footerText": "Stanislas Poisson, umushinga wa fullstack w'inararibonye, yubaka ibidukikije bya Zairakai mu mucyo kandi akandika kode yabyo imbonankubone kuri Twitch.",
+    "licence": "Uruhushya rwa MIT",
+    "group": "Itsinda rya Zairakai"
+  }
+}

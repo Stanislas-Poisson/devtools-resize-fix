@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Ń ṣàtúnṣe àṣìṣe Chromium nínú èyí tí DevTools tí a so mọ́ ń ba ìṣètò ojú-ewé jẹ́ lẹ́yìn àtúnkọ."
+  },
+  "options": {
+    "title": "Àwọn ètò",
+    "enabled": "A ti tan án",
+    "enabledHelp": "Ó ń pa àtúnṣe náà pátápátá láìyọ àfikún náà kúrò.",
+    "language": "Èdè",
+    "languageAuto": "Tẹ̀lé aṣàwákiri",
+    "languageUnreviewed": "Ẹni tó ń sọ èdè náà kò tíì yẹ ìtúmọ̀ yìí wò. Ó lè ní àṣìṣe.",
+    "languageReport": "Fi àṣìṣe ránṣẹ́",
+    "languageEdit": "Tún un ṣe nínú fáìlì",
+    "nudgePx": "Ìwọ̀n ìṣípòpadà (px)",
+    "nudgePxHelp": "Mélòó ni píksẹ́lì tí fífẹ̀ fèrèsé fi ń dín tí a sì ń dá padà. Bí ó bá kéré jù, àwọn ètò kan kì í kà á; bí ó bá tóbi jù, a máa rí i.",
+    "restoreDelayMs": "Ìdádúró ìmúpadàbọ̀sípò (ms)",
+    "restoreDelayMsHelp": "Àkókò láàrin dídín àti dídá fèrèsé padà. Bí ó bá kúrú jù, aṣàwákiri lè dá àwọn àyípadà méjèèjì pọ̀ di ọ̀kan tí kò ṣe nǹkankan.",
+    "reset": "Dá àwọn ìtòlẹ́sẹẹsẹ àkọ́kọ́ padà",
+    "saved": "A ti fi pamọ́.",
+    "navigation": "Àwọn apá àwọn ètò",
+    "about": "Nípa",
+    "aboutText": "Ó ń tún àṣìṣe Chromium ṣe nígbà tí DevTools tí a so mọ́ bá ba ìṣètò ojú-ìwé jẹ́ lẹ́yìn títúnṣe. Ẹ̀dà"
+  },
+  "appearance": {
+    "title": "Ìrísí",
+    "help": "Àwọn àwọ̀, ìyàtọ̀ ìmọ́lẹ̀, ìṣípòpadà àti ọ̀rọ̀, kí o lè rí kí o sì kà dáadáa. Gbogbo ojú-ìwé àfikún náà ń tẹ̀lé àwọn yíyàn wọ̀nyí.",
+    "themeLabel": "Àkòrí",
+    "theme": {
+      "auto": "Tẹ̀lé ètò",
+      "light": "Ìmọ́lẹ̀",
+      "dark": "Dúdú"
+    },
+    "visionLabel": "Ìríran àwọ̀",
+    "vision": {
+      "standard": "Déédé",
+      "red-green": "Àìríran àwọ̀ pupa-ewé",
+      "blue-yellow": "Àìríran àwọ̀ búlúù-ofeefee",
+      "monochrome": "Kò sí àwọ̀"
+    },
+    "contrastLabel": "Ìyàtọ̀ ìmọ́lẹ̀",
+    "contrast": {
+      "auto": "Tẹ̀lé ètò",
+      "standard": "Déédé",
+      "high": "Gíga"
+    },
+    "motionLabel": "Ìṣípòpadà",
+    "motion": {
+      "auto": "Tẹ̀lé ètò",
+      "reduce": "A ti dín kù"
+    },
+    "scaleLabel": "Ìwọ̀n ọ̀rọ̀",
+    "previewTitle": "Àgbéyẹ̀wò",
+    "previewHelp": "Báyìí ni àwọn ojú-ìwé ṣe rí pẹ̀lú àwọn yíyàn rẹ. Gbogbo àyípadà ń hàn níbí lẹ́sẹ̀kẹsẹ̀.",
+    "previewText": "Èyí ni ìpínrọ̀ àpẹẹrẹ láti díwọ̀n ìwọ̀n ọ̀rọ̀ àti àlàfo láàrin àwọn lẹ́tà, ọ̀rọ̀ àti ìlà.",
+    "previewLink": "Ìjápọ̀",
+    "previewPrimary": "Iṣẹ́ pàtàkì",
+    "previewSecondary": "Iṣẹ́ mìíràn",
+    "palette": "Àwọn àwọ̀",
+    "primary": "Àkọ́kọ́",
+    "success": "Àṣeyọrí",
+    "warning": "Ìkìlọ̀",
+    "error": "Àṣìṣe",
+    "info": "Ìròyìn",
+    "successText": "A ti fi ètò náà pamọ́.",
+    "warningText": "A ó yí ìwọ̀n fèrèsé padà.",
+    "errorText": "Iye náà wà lẹ́yìn ààlà.",
+    "infoText": "Àtúnṣe náà ń ṣiṣẹ́ nígbà tí DevTools bá ṣí.",
+    "spacingLabel": "Àlàfo ọ̀rọ̀",
+    "spacing": {
+      "default": "Àìléwu",
+      "wide": "Fífẹ̀",
+      "wcag": "Ìwọ̀n kéré jù ti WCAG 1.4.12",
+      "widest": "Fífẹ̀ jù lọ"
+    }
+  },
+  "debug": {
+    "record": "Gbà àkọsílẹ̀ náà sílẹ̀",
+    "paused": "A ti pa àkọsílẹ̀ náà. A kò gbà nǹkan kankan sílẹ̀.",
+    "title": "Àkọsílẹ̀ àtúnṣe àṣìṣe",
+    "on": "A ti tan àtúnṣe",
+    "off": "A ti pa àtúnṣe",
+    "clear": "Parẹ́",
+    "empty": "Kò tíì sí ohun tí a kọ sílẹ̀. Ṣí DevTools lórí ojú-ìwé kí o sì tún un gbé."
+  },
+  "about": {
+    "source": "Kóòdù orísun",
+    "issues": "Fi ìṣòro ránṣẹ́",
+    "privacy": "Ìlànà ìpamọ́",
+    "madeBy": "Stanislas Poisson (Zairakai) ló ṣe é",
+    "support": "Ṣe àtìlẹ́yìn fún ìgbékalẹ̀",
+    "website": "Ojú-òpó wẹ́ẹ̀bù",
+    "links": "Iṣẹ́ àkànṣe",
+    "profiles": "Wá mi",
+    "footerTitle": "Nípa òǹkọ̀wé",
+    "footerText": "Stanislas Poisson, olùdàgbàsókè fullstack àgbà, ń kọ́ ètò Zairakai ní gbangba, ó sì ń kọ kóòdù rẹ̀ láàyè lórí Twitch.",
+    "licence": "Ìwé àṣẹ MIT",
+    "group": "Ẹgbẹ́ Zairakai"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Inaayos ang Chromium bug kung saan sinisira ng docked DevTools ang layout ng page pagkatapos mag-reload."
+  },
+  "options": {
+    "title": "Mga setting",
+    "enabled": "Naka-on",
+    "enabledHelp": "Ganap na pinapatay ang pagkukumpuni nang hindi inaalis ang extension.",
+    "language": "Wika",
+    "languageAuto": "Sundin ang browser",
+    "languageUnreviewed": "Hindi pa nasusuri ng taong nagsasalita ng wika ang pagsasaling ito. Maaaring may mga pagkakamali.",
+    "languageReport": "Mag-ulat ng pagkakamali",
+    "languageEdit": "Itama sa file",
+    "nudgePx": "Laki ng paglipat (px)",
+    "nudgePxHelp": "Ilang pixel ang liliit at ibabalik sa lapad ng window. Kapag masyadong maliit, binabalewala ito ng ilang system; kapag masyadong malaki, mapapansin ito.",
+    "restoreDelayMs": "Pagkaantala ng pagbabalik (ms)",
+    "restoreDelayMsHelp": "Oras sa pagitan ng pagliit at pagbabalik ng window. Kung masyadong maikli, maaaring pagsamahin ng browser ang dalawang pagbabago sa isang walang epekto.",
+    "reset": "I-reset sa mga default",
+    "saved": "Na-save.",
+    "navigation": "Mga seksyon ng mga setting",
+    "about": "Tungkol",
+    "aboutText": "Inaayos ang bug ng Chromium kung saan sinisira ng naka-dock na DevTools ang layout ng pahina pagkatapos mag-reload. Bersyon"
+  },
+  "appearance": {
+    "title": "Hitsura",
+    "help": "Mga kulay, contrast, galaw, at teksto, para makakita at makabasa nang pinakamahusay. Sinusunod ng bawat pahina ng extension ang mga pagpiling ito.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Sundin ang system",
+      "light": "Maliwanag",
+      "dark": "Madilim"
+    },
+    "visionLabel": "Paningin ng kulay",
+    "vision": {
+      "standard": "Karaniwan",
+      "red-green": "Pula-berdeng pagkabulag sa kulay",
+      "blue-yellow": "Asul-dilaw na pagkabulag sa kulay",
+      "monochrome": "Walang kulay"
+    },
+    "contrastLabel": "Contrast",
+    "contrast": {
+      "auto": "Sundin ang system",
+      "standard": "Karaniwan",
+      "high": "Mataas"
+    },
+    "motionLabel": "Galaw",
+    "motion": {
+      "auto": "Sundin ang system",
+      "reduce": "Binawasan"
+    },
+    "scaleLabel": "Laki ng teksto",
+    "previewTitle": "Preview",
+    "previewHelp": "Ganito ang hitsura ng mga pahina sa mga pinili mo. Lumalabas dito agad ang bawat pagbabago.",
+    "previewText": "Ito ay halimbawang talata para masukat ang laki ng teksto at ang espasyo sa pagitan ng mga titik, salita, at linya.",
+    "previewLink": "Isang link",
+    "previewPrimary": "Pangunahing aksyon",
+    "previewSecondary": "Ibang aksyon",
+    "palette": "Mga kulay",
+    "primary": "Pangunahin",
+    "success": "Tagumpay",
+    "warning": "Babala",
+    "error": "Error",
+    "info": "Impormasyon",
+    "successText": "Na-save ang setting.",
+    "warningText": "Babaguhin ang laki ng window.",
+    "errorText": "Wala sa saklaw ang halaga.",
+    "infoText": "Gumagana ang pagkukumpuni kapag bukas ang DevTools.",
+    "spacingLabel": "Espasyo ng teksto",
+    "spacing": {
+      "default": "Karaniwan",
+      "wide": "Malapad",
+      "wcag": "Minimum ng WCAG 1.4.12",
+      "widest": "Pinakamalapad"
+    }
+  },
+  "debug": {
+    "record": "I-record ang log",
+    "paused": "Naka-off ang log. Walang nire-record.",
+    "title": "Log ng debug",
+    "on": "Naka-on ang pagkukumpuni",
+    "off": "Naka-off ang pagkukumpuni",
+    "clear": "Burahin",
+    "empty": "Wala pang naitala. Buksan ang DevTools sa isang pahina at i-reload ito."
+  },
+  "about": {
+    "source": "Source code",
+    "issues": "Mag-ulat ng problema",
+    "privacy": "Patakaran sa privacy",
+    "madeBy": "Ginawa ni Stanislas Poisson (Zairakai)",
+    "support": "Suportahan ang stream",
+    "website": "Website",
+    "links": "Proyekto",
+    "profiles": "Hanapin ako",
+    "footerTitle": "Tungkol sa may-akda",
+    "footerText": "Si Stanislas Poisson, senior fullstack developer, ay hayagang binubuo ang ecosystem ng Zairakai at live niya itong ini-code sa Twitch.",
+    "licence": "Lisensya ng MIT",
+    "group": "Ang grupong Zairakai"
+  }
+}

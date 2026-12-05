@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Membetulkan pepijat Chromium di mana DevTools yang dilabuhkan merosakkan reka letak halaman selepas muat semula."
+  },
+  "options": {
+    "title": "Tetapan",
+    "enabled": "Dihidupkan",
+    "enabledHelp": "Mematikan pembetulan sepenuhnya tanpa membuang sambungan.",
+    "language": "Bahasa",
+    "languageAuto": "Ikut pelayar",
+    "languageUnreviewed": "Terjemahan ini belum disemak oleh orang yang bertutur dalam bahasa itu. Ia mungkin mengandungi kesilapan.",
+    "languageReport": "Laporkan kesilapan",
+    "languageEdit": "Betulkan dalam fail",
+    "nudgePx": "Saiz anjakan (px)",
+    "nudgePxHelp": "Berapa piksel lebar tetingkap dikecilkan dan dipulihkan. Terlalu kecil dan sesetengah sistem mengabaikannya; terlalu besar dan ia kelihatan.",
+    "restoreDelayMs": "Kelewatan pemulihan (ms)",
+    "restoreDelayMsHelp": "Masa antara pengecilan dan pemulihan tetingkap. Jika terlalu singkat, pelayar boleh menggabungkan kedua-dua perubahan menjadi satu yang tidak melakukan apa-apa.",
+    "reset": "Tetap semula kepada lalai",
+    "saved": "Disimpan.",
+    "navigation": "Bahagian tetapan",
+    "about": "Perihal",
+    "aboutText": "Membetulkan pepijat Chromium apabila DevTools yang dilabuhkan merosakkan reka letak halaman selepas dimuat semula. Versi"
+  },
+  "appearance": {
+    "title": "Rupa",
+    "help": "Warna, kontras, gerakan dan teks, supaya anda dapat melihat dan membaca dengan sebaik mungkin. Setiap halaman sambungan mengikut pilihan ini.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Ikut sistem",
+      "light": "Cerah",
+      "dark": "Gelap"
+    },
+    "visionLabel": "Penglihatan warna",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Buta warna merah-hijau",
+      "blue-yellow": "Buta warna biru-kuning",
+      "monochrome": "Tanpa warna"
+    },
+    "contrastLabel": "Kontras",
+    "contrast": {
+      "auto": "Ikut sistem",
+      "standard": "Standard",
+      "high": "Tinggi"
+    },
+    "motionLabel": "Gerakan",
+    "motion": {
+      "auto": "Ikut sistem",
+      "reduce": "Dikurangkan"
+    },
+    "scaleLabel": "Saiz teks",
+    "previewTitle": "Pratonton",
+    "previewHelp": "Beginilah rupa halaman dengan pilihan anda. Setiap perubahan dipaparkan di sini serta-merta.",
+    "previewText": "Ini ialah perenggan contoh untuk menilai saiz teks dan jarak antara huruf, perkataan dan baris.",
+    "previewLink": "Pautan",
+    "previewPrimary": "Tindakan utama",
+    "previewSecondary": "Tindakan lain",
+    "palette": "Warna",
+    "primary": "Utama",
+    "success": "Berjaya",
+    "warning": "Amaran",
+    "error": "Ralat",
+    "info": "Maklumat",
+    "successText": "Tetapan telah disimpan.",
+    "warningText": "Saiz tetingkap akan diubah.",
+    "errorText": "Nilai berada di luar julat.",
+    "infoText": "Pembetulan berfungsi apabila DevTools dibuka.",
+    "spacingLabel": "Jarak teks",
+    "spacing": {
+      "default": "Biasa",
+      "wide": "Lebar",
+      "wcag": "Minimum WCAG 1.4.12",
+      "widest": "Paling lebar"
+    }
+  },
+  "debug": {
+    "record": "Rakam log",
+    "paused": "Log dimatikan. Tiada apa yang dirakam.",
+    "title": "Log nyahpepijat",
+    "on": "Pembetulan dihidupkan",
+    "off": "Pembetulan dimatikan",
+    "clear": "Kosongkan",
+    "empty": "Belum ada apa-apa yang direkodkan. Buka DevTools pada halaman dan muat semula."
+  },
+  "about": {
+    "source": "Kod sumber",
+    "issues": "Laporkan masalah",
+    "privacy": "Dasar privasi",
+    "madeBy": "Dibuat oleh Stanislas Poisson (Zairakai)",
+    "support": "Sokong strim",
+    "website": "Laman web",
+    "links": "Projek",
+    "profiles": "Cari saya",
+    "footerTitle": "Tentang pembuat",
+    "footerText": "Stanislas Poisson, pembangun fullstack kanan, membina ekosistem Zairakai secara terbuka dan memprogramnya secara langsung di Twitch.",
+    "licence": "Lesen MIT",
+    "group": "Kumpulan Zairakai"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Rregullon gabimin e Chromium ku DevTools i ankoruar prish paraqitjen e faqes pas ringarkimit."
+  },
+  "options": {
+    "title": "Cilësimet",
+    "enabled": "Aktivizuar",
+    "enabledHelp": "Çaktivizon plotësisht korrigjimin pa hequr shtesën.",
+    "language": "Gjuha",
+    "languageAuto": "Ndiq shfletuesin",
+    "languageUnreviewed": "Ky përkthim nuk është kontrolluar nga një person që flet gjuhën. Mund të përmbajë gabime.",
+    "languageReport": "Raporto një gabim",
+    "languageEdit": "Korrigjo në skedar",
+    "nudgePx": "Madhësia e zhvendosjes (px)",
+    "nudgePxHelp": "Sa piksela zvogëlohet dhe rikthehet gjerësia e dritares. Shumë e vogël dhe disa sisteme e injorojnë; shumë e madhe dhe duket.",
+    "restoreDelayMs": "Vonesa e rikthimit (ms)",
+    "restoreDelayMsHelp": "Koha midis zvogëlimit dhe rikthimit të dritares. Nëse është shumë e shkurtër, shfletuesi mund t'i bashkojë dy ndryshimet në një që nuk bën asgjë.",
+    "reset": "Rivendos vlerat e parazgjedhura",
+    "saved": "U ruajt.",
+    "navigation": "Seksionet e cilësimeve",
+    "about": "Rreth",
+    "aboutText": "Korrigjon gabimin e Chromium ku DevTools të ankoruar prishin paraqitjen e një faqeje pas ringarkimit. Versioni"
+  },
+  "appearance": {
+    "title": "Pamja",
+    "help": "Ngjyra, kontrast, lëvizje dhe tekst, që të shihni e të lexoni sa më mirë. Çdo faqe e shtesës ndjek këto zgjedhje.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Ndiq sistemin",
+      "light": "E çelët",
+      "dark": "E errët"
+    },
+    "visionLabel": "Shikimi i ngjyrave",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Daltonizëm i kuq-gjelbër",
+      "blue-yellow": "Daltonizëm i kaltër-verdhë",
+      "monochrome": "Pa ngjyrë"
+    },
+    "contrastLabel": "Kontrasti",
+    "contrast": {
+      "auto": "Ndiq sistemin",
+      "standard": "Standard",
+      "high": "I lartë"
+    },
+    "motionLabel": "Lëvizja",
+    "motion": {
+      "auto": "Ndiq sistemin",
+      "reduce": "E reduktuar"
+    },
+    "scaleLabel": "Madhësia e tekstit",
+    "previewTitle": "Pamja paraprake",
+    "previewHelp": "Kështu duken faqet me zgjedhjet tuaja. Çdo ndryshim shfaqet këtu menjëherë.",
+    "previewText": "Ky është një paragraf shembull, për të gjykuar madhësinë e tekstit dhe hapësirën midis shkronjave, fjalëve dhe rreshtave.",
+    "previewLink": "Një lidhje",
+    "previewPrimary": "Veprimi kryesor",
+    "previewSecondary": "Veprim tjetër",
+    "palette": "Ngjyrat",
+    "primary": "Parësore",
+    "success": "Sukses",
+    "warning": "Paralajmërim",
+    "error": "Gabim",
+    "info": "Informacion",
+    "successText": "Cilësimi u ruajt.",
+    "warningText": "Dritarja do të ndryshojë përmasat.",
+    "errorText": "Vlera është jashtë kufijve.",
+    "infoText": "Korrigjimi vepron kur DevTools është i hapur.",
+    "spacingLabel": "Hapësira e tekstit",
+    "spacing": {
+      "default": "E zakonshme",
+      "wide": "E gjerë",
+      "wcag": "Minimumi i WCAG 1.4.12",
+      "widest": "Më e gjerë"
+    }
+  },
+  "debug": {
+    "record": "Regjistro ditarin",
+    "paused": "Ditari është i çaktivizuar. Asgjë nuk regjistrohet.",
+    "title": "Regjistri i korrigjimit",
+    "on": "Korrigjimi aktiv",
+    "off": "Korrigjimi joaktiv",
+    "clear": "Pastro",
+    "empty": "Ende nuk është regjistruar asgjë. Hapni DevTools në një faqe dhe ringarkojeni."
+  },
+  "about": {
+    "source": "Kodi burimor",
+    "issues": "Raporto një problem",
+    "privacy": "Politika e privatësisë",
+    "madeBy": "Krijuar nga Stanislas Poisson (Zairakai)",
+    "support": "Mbështet transmetimin",
+    "website": "Faqja e internetit",
+    "links": "Projekti",
+    "profiles": "Më gjeni",
+    "footerTitle": "Rreth autorit",
+    "footerText": "Stanislas Poisson, zhvillues fullstack i lartë, ndërton ekosistemin Zairakai hapur dhe e programon drejtpërdrejt në Twitch.",
+    "licence": "Licenca MIT",
+    "group": "Grupi Zairakai"
+  }
+}

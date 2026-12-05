@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "DevTools bağlı olduqda səhifə yenilənəndən sonra tərtibatı pozan Chromium xətasını düzəldir. Yalnız DevTools açıq olanda işləyir."
+  },
+  "options": {
+    "title": "Parametrlər",
+    "enabled": "Aktivdir",
+    "enabledHelp": "Genişləndirməni silmədən düzəlişi tamamilə söndürür.",
+    "language": "Dil",
+    "languageAuto": "Brauzeri izlə",
+    "languageUnreviewed": "Bu tərcüməni dildə danışan şəxs yoxlamayıb. Səhvlər ola bilər.",
+    "languageReport": "Səhv barədə məlumat ver",
+    "languageEdit": "Faylda düzəlt",
+    "nudgePx": "Sürüşmə ölçüsü (px)",
+    "nudgePxHelp": "Pəncərənin eninin neçə piksel kiçildilib bərpa edildiyi. Çox kiçik olarsa bəzi sistemlər onu nəzərə almır; çox böyük olarsa görünür.",
+    "restoreDelayMs": "Bərpa gecikməsi (ms)",
+    "restoreDelayMsHelp": "Pəncərənin kiçildilməsi ilə bərpası arasındakı vaxt. Çox qısa olarsa, brauzer iki dəyişikliyi heç nə etməyən bir dəyişikliyə birləşdirə bilər.",
+    "reset": "Standart dəyərləri bərpa et",
+    "saved": "Yadda saxlanıldı.",
+    "navigation": "Parametr bölmələri",
+    "about": "Haqqında",
+    "aboutText": "Bərkidilmiş DevTools-un təkrar yükləmədən sonra səhifənin düzülüşünü pozduğu Chromium xətasını düzəldir. Versiya"
+  },
+  "appearance": {
+    "title": "Görünüş",
+    "help": "Rənglər, kontrast, hərəkət və mətn; ən yaxşı görmək və oxumaq üçün. Genişləndirmənin hər səhifəsi bu seçimlərə əməl edir.",
+    "themeLabel": "Mövzu",
+    "theme": {
+      "auto": "Sistemi izlə",
+      "light": "İşıqlı",
+      "dark": "Tünd"
+    },
+    "visionLabel": "Rəng görmə",
+    "vision": {
+      "standard": "Standart",
+      "red-green": "Qırmızı-yaşıl rəng korluğu",
+      "blue-yellow": "Mavi-sarı rəng korluğu",
+      "monochrome": "Rəngsiz"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Sistemi izlə",
+      "standard": "Standart",
+      "high": "Yüksək"
+    },
+    "motionLabel": "Hərəkət",
+    "motion": {
+      "auto": "Sistemi izlə",
+      "reduce": "Azaldılmış"
+    },
+    "scaleLabel": "Mətnin ölçüsü",
+    "previewTitle": "Öncədən baxış",
+    "previewHelp": "Səhifələr seçimlərinizlə belə görünür. Hər dəyişiklik burada dərhal görünür.",
+    "previewText": "Bu, mətnin ölçüsünü və hərflər, sözlər və sətirlər arasındakı məsafəni qiymətləndirmək üçün nümunə abzasdır.",
+    "previewLink": "Bir keçid",
+    "previewPrimary": "Əsas əməliyyat",
+    "previewSecondary": "Digər əməliyyat",
+    "palette": "Rənglər",
+    "primary": "Əsas",
+    "success": "Uğurlu",
+    "warning": "Xəbərdarlıq",
+    "error": "Xəta",
+    "info": "Məlumat",
+    "successText": "Parametr yadda saxlanıldı.",
+    "warningText": "Pəncərənin ölçüsü dəyişdiriləcək.",
+    "errorText": "Dəyər diapazondan kənardadır.",
+    "infoText": "Düzəliş DevTools açıq olanda işləyir.",
+    "spacingLabel": "Mətn aralığı",
+    "spacing": {
+      "default": "Adi",
+      "wide": "Geniş",
+      "wcag": "WCAG 1.4.12 minimumu",
+      "widest": "Ən geniş"
+    }
+  },
+  "debug": {
+    "record": "Jurnalı qeyd et",
+    "paused": "Jurnal söndürülüb. Heç nə qeydə alınmır.",
+    "title": "Sazlama jurnalı",
+    "on": "Düzəliş aktivdir",
+    "off": "Düzəliş deaktivdir",
+    "clear": "Təmizlə",
+    "empty": "Hələ heç nə qeydə alınmayıb. Səhifədə DevTools-u açın və səhifəni yenidən yükləyin."
+  },
+  "about": {
+    "source": "Mənbə kodu",
+    "issues": "Problem barədə məlumat ver",
+    "privacy": "Məxfilik siyasəti",
+    "madeBy": "Müəllif: Stanislas Poisson (Zairakai)",
+    "support": "Yayımı dəstəklə",
+    "website": "Vebsayt",
+    "links": "Layihə",
+    "profiles": "Məni tapın",
+    "footerTitle": "Müəllif haqqında",
+    "footerText": "Baş fullstack developer Stanislas Poisson Zairakai ekosistemini açıq şəkildə qurur və Twitch-də canlı kodlaşdırır.",
+    "licence": "MIT lisenziyası",
+    "group": "Zairakai qrupu"
+  }
+}

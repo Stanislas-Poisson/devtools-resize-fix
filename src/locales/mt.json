@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Ittejjeb il-bug ta' Chromium fejn id-DevTools mwaħħla jkisser it-tqassim tal-paġna wara t-tgħabbija mill-ġdid."
+  },
+  "options": {
+    "title": "Issettings",
+    "enabled": "Attivat",
+    "enabledHelp": "Itfi għal kollox il-korrezzjoni mingħajr ma tneħħi l-estensjoni.",
+    "language": "Lingwa",
+    "languageAuto": "Segwi l-browser",
+    "languageUnreviewed": "Din it-traduzzjoni ma ġietx ivvalutata minn persuna li titkellem il-lingwa. Jista' jkun fiha żbalji.",
+    "languageReport": "Irrapporta żball",
+    "languageEdit": "Ikkoreġi fil-fajl",
+    "nudgePx": "Daqs tal-ispostament (px)",
+    "nudgePxHelp": "B'kemm-il pixel il-wisa' tat-tieqa titnaqqas u terġa' tiġi restawrata. Żgħir wisq u xi sistemi jinjorawh; kbir wisq u jidher.",
+    "restoreDelayMs": "Dewmien tar-restawr (ms)",
+    "restoreDelayMsHelp": "Il-ħin bejn it-tnaqqis u r-restawr tat-tieqa. Jekk ikun qasir wisq, il-browser jista' jgħaqqad iż-żewġ bidliet f'waħda li ma tagħmel xejn.",
+    "reset": "Irrisettja għall-valuri default",
+    "saved": "Salvat.",
+    "navigation": "Taqsimiet tal-issettings",
+    "about": "Dwar",
+    "aboutText": "Jirranġa l-bug ta' Chromium fejn id-DevTools mwaħħlin jifsdu t-tqassim ta' paġna wara li terġa' tinbeda. Verżjoni"
+  },
+  "appearance": {
+    "title": "Dehra",
+    "help": "Kuluri, kuntrast, moviment u test, biex tara u taqra l-aħjar possibbli. Kull paġna tal-estensjoni ssegwi dawn l-għażliet.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Segwi s-sistema",
+      "light": "Ċar",
+      "dark": "Skur"
+    },
+    "visionLabel": "Vista tal-kuluri",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Daltonizmu aħmar-aħdar",
+      "blue-yellow": "Daltonizmu blu-isfar",
+      "monochrome": "Mingħajr kulur"
+    },
+    "contrastLabel": "Kuntrast",
+    "contrast": {
+      "auto": "Segwi s-sistema",
+      "standard": "Standard",
+      "high": "Għoli"
+    },
+    "motionLabel": "Moviment",
+    "motion": {
+      "auto": "Segwi s-sistema",
+      "reduce": "Imnaqqas"
+    },
+    "scaleLabel": "Daqs tat-test",
+    "previewTitle": "Previżjoni",
+    "previewHelp": "Hekk jidhru l-paġni bl-għażliet tiegħek. Kull bidla tidher hawn immedjatament.",
+    "previewText": "Dan huwa paragrafu ta' eżempju, biex tiġġudika d-daqs tat-test u l-ispazju bejn l-ittri, il-kliem u r-ringieli.",
+    "previewLink": "Link",
+    "previewPrimary": "Azzjoni prinċipali",
+    "previewSecondary": "Azzjoni oħra",
+    "palette": "Kuluri",
+    "primary": "Primarju",
+    "success": "Suċċess",
+    "warning": "Twissija",
+    "error": "Żball",
+    "info": "Informazzjoni",
+    "successText": "L-issettjar ġie salvat.",
+    "warningText": "It-tieqa se tinbidel fid-daqs.",
+    "errorText": "Il-valur huwa barra mill-medda.",
+    "infoText": "Il-korrezzjoni taħdem meta d-DevTools ikun miftuħ.",
+    "spacingLabel": "Spazjar tat-test",
+    "spacing": {
+      "default": "Tas-soltu",
+      "wide": "Wiesa'",
+      "wcag": "Minimu tal-WCAG 1.4.12",
+      "widest": "L-aktar wiesa'"
+    }
+  },
+  "debug": {
+    "record": "Irreġistra l-log",
+    "paused": "Il-log huwa mitfi. Xejn ma jiġi rreġistrat.",
+    "title": "Reġistru tad-debug",
+    "on": "Korrezzjoni attivata",
+    "off": "Korrezzjoni diżattivata",
+    "clear": "Ċara",
+    "empty": "Għadu ma ġie rreġistrat xejn. Iftaħ id-DevTools fuq paġna u erġa' tella' l-paġna."
+  },
+  "about": {
+    "source": "Kodiċi sors",
+    "issues": "Irrapporta problema",
+    "privacy": "Politika tal-privatezza",
+    "madeBy": "Magħmul minn Stanislas Poisson (Zairakai)",
+    "support": "Appoġġja l-istream",
+    "website": "Websajt",
+    "links": "Proġett",
+    "profiles": "Sibni",
+    "footerTitle": "Dwar l-awtur",
+    "footerText": "Stanislas Poisson, żviluppatur fullstack anzjan, jibni l-ekosistema Zairakai b'mod miftuħ u jipprogrammaha live fuq Twitch.",
+    "licence": "Liċenzja MIT",
+    "group": "Il-grupp Zairakai"
+  }
+}

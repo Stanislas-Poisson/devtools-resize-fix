@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Behieft de Chromium-Feeler, wou ugedockte DevTools no dem Nei lueden d'Säitelayout futti mécht. Nëmmen aktiv, wann DevTools op ass."
+  },
+  "options": {
+    "title": "Astellungen",
+    "enabled": "Aktivéiert",
+    "enabledHelp": "Schaltet d'Korrektur ganz of, ouni d'Erweiderung ze läschen.",
+    "language": "Sprooch",
+    "languageAuto": "Dem Browser follegen",
+    "languageUnreviewed": "Dës Iwwersetzung gouf net vun enger Persoun gepréift, déi d'Sprooch schwätzt. Si ka Feeler enthalen.",
+    "languageReport": "E Feeler mellen",
+    "languageEdit": "An der Datei korrigéieren",
+    "nudgePx": "Gréisst vun der Verréckung (px)",
+    "nudgePxHelp": "Em wéivill Pixel d'Breet vum Fënster verkleenert a widderhiergestallt gëtt. Ze kleng an e puer Systemer ignoréieren et; ze grouss an et gesäit een et.",
+    "restoreDelayMs": "Verzögerung bei der Widderhierstellung (ms)",
+    "restoreDelayMsHelp": "Zäit tëscht dem Verkleeneren an dem Widderhierstellen vum Fënster. Ass si ze kuerz, kann de Browser déi zwou Ännerungen zu enger zesummefaassen, déi näischt mécht.",
+    "reset": "Op d'Standardwäerter zrécksetzen",
+    "saved": "Gespäichert.",
+    "navigation": "Beräicher vun den Astellungen",
+    "about": "Iwwer",
+    "aboutText": "Behëlt de Chromium-Feeler, wou ugedockte DevTools no engem Neilueden d'Layout vun enger Säit futtermaachen. Versioun"
+  },
+  "appearance": {
+    "title": "Aussoen",
+    "help": "Faarwen, Kontrast, Beweegung an Text, fir esou gutt wéi méiglech ze gesinn an ze liesen. All Säit vun der Erweiderung follegt dës Choixen.",
+    "themeLabel": "Thema",
+    "theme": {
+      "auto": "Dem System follegen",
+      "light": "Hell",
+      "dark": "Däischter"
+    },
+    "visionLabel": "Faarfsinn",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Rout-gréng Faarfblannheet",
+      "blue-yellow": "Blo-giel Faarfblannheet",
+      "monochrome": "Keng Faarf"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Dem System follegen",
+      "standard": "Standard",
+      "high": "Héich"
+    },
+    "motionLabel": "Beweegung",
+    "motion": {
+      "auto": "Dem System follegen",
+      "reduce": "Reduzéiert"
+    },
+    "scaleLabel": "Textgréisst",
+    "previewTitle": "Virschau",
+    "previewHelp": "Esou gesinn d'Säite mat Ären Choixen aus. All Ännerung gëtt hei direkt ugewisen.",
+    "previewText": "Dat ass en Beispillabschnitt, fir d'Textgréisst an den Ofstand tëscht de Bustawen, de Wierder an de Zeilen ze beuerteelen.",
+    "previewLink": "E Link",
+    "previewPrimary": "Haaptaktioun",
+    "previewSecondary": "Aner Aktioun",
+    "palette": "Faarwen",
+    "primary": "Primär",
+    "success": "Erfolleg",
+    "warning": "Warnung",
+    "error": "Feeler",
+    "info": "Informatioun",
+    "successText": "D'Astellung gouf gespäichert.",
+    "warningText": "D'Gréisst vum Fënster gëtt geännert.",
+    "errorText": "De Wäert ass ausserhalb vum Beräich.",
+    "infoText": "D'Korrektur wierkt, wann d'DevTools op sinn.",
+    "spacingLabel": "Textofstand",
+    "spacing": {
+      "default": "Üblech",
+      "wide": "Breet",
+      "wcag": "Minimum vum WCAG 1.4.12",
+      "widest": "Am breetsten"
+    }
+  },
+  "debug": {
+    "record": "De Logbuch opzeechnen",
+    "paused": "De Logbuch ass aus. Et gëtt näischt opgeholl.",
+    "title": "Debug-Protokoll",
+    "on": "Korrektur aktivéiert",
+    "off": "Korrektur desaktivéiert",
+    "clear": "Eidel maachen",
+    "empty": "Nach näischt protokolléiert. Maacht d'DevTools op enger Säit op a luet se nei."
+  },
+  "about": {
+    "source": "Quellcode",
+    "issues": "E Problem mellen",
+    "privacy": "Dateschutzrichtlinn",
+    "madeBy": "Gemaach vum Stanislas Poisson (Zairakai)",
+    "support": "De Stream ënnerstëtzen",
+    "website": "Websäit",
+    "links": "Projet",
+    "profiles": "Fënnt mech",
+    "footerTitle": "Iwwer den Auteur",
+    "footerText": "De Stanislas Poisson, Senior-Fullstack-Entwéckler, baut d'Zairakai-Ökosystem oppen op a programméiert et live op Twitch.",
+    "licence": "MIT-Lizenz",
+    "group": "D'Zairakai-Grupp"
+  }
+}

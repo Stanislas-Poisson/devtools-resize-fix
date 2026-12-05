@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Rettar Chromium-feilen der festa DevTools øydelegg oppsettet på sida etter omlasting. Berre aktiv medan DevTools er open."
+  },
+  "options": {
+    "title": "Innstillingar",
+    "enabled": "Aktivert",
+    "enabledHelp": "Slår av rettinga heilt utan å fjerne utvidinga.",
+    "language": "Språk",
+    "languageAuto": "Følg nettlesaren",
+    "languageUnreviewed": "Denne omsetjinga er ikkje kontrollert av ein person som snakkar språket. Ho kan innehalde feil.",
+    "languageReport": "Rapporter ein feil",
+    "languageEdit": "Rett i fila",
+    "nudgePx": "Storleik på forskyvinga (px)",
+    "nudgePxHelp": "Kor mange pikslar breidda på vindauget blir redusert og gjenoppretta med. For lite og nokre system ignorerer det; for mykje og det synest.",
+    "restoreDelayMs": "Gjenopprettingsforseinking (ms)",
+    "restoreDelayMsHelp": "Tida mellom reduksjonen og gjenopprettinga av vindauget. Er ho for kort, kan nettlesaren slå saman dei to endringane til éin som ikkje gjer noko.",
+    "reset": "Tilbakestill til standard",
+    "saved": "Lagra.",
+    "navigation": "Delar av innstillingane",
+    "about": "Om",
+    "aboutText": "Rettar Chromium-feilen der festa DevTools øydelegg oppsettet på ei side etter ei ny innlasting. Versjon"
+  },
+  "appearance": {
+    "title": "Utsjånad",
+    "help": "Fargar, kontrast, rørsle og tekst, slik at du ser og les best mogleg. Kvar side i utvidinga følgjer desse vala.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Følg systemet",
+      "light": "Lyst",
+      "dark": "Mørkt"
+    },
+    "visionLabel": "Fargesyn",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Raud-grøn fargeblindleik",
+      "blue-yellow": "Blå-gul fargeblindleik",
+      "monochrome": "Ingen farge"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Følg systemet",
+      "standard": "Standard",
+      "high": "Høg"
+    },
+    "motionLabel": "Rørsle",
+    "motion": {
+      "auto": "Følg systemet",
+      "reduce": "Redusert"
+    },
+    "scaleLabel": "Tekststorleik",
+    "previewTitle": "Førehandsvising",
+    "previewHelp": "Slik ser sidene ut med vala dine. Kvar endring blir vist her med ein gong.",
+    "previewText": "Dette er eit døme på eit avsnitt, slik at du kan vurdere tekststorleiken og avstanden mellom bokstavar, ord og liner.",
+    "previewLink": "Ei lenkje",
+    "previewPrimary": "Hovudhandling",
+    "previewSecondary": "Anna handling",
+    "palette": "Fargar",
+    "primary": "Primær",
+    "success": "Vellukka",
+    "warning": "Åtvaring",
+    "error": "Feil",
+    "info": "Informasjon",
+    "successText": "Innstillinga vart lagra.",
+    "warningText": "Storleiken på vindauget blir endra.",
+    "errorText": "Verdien er utanfor området.",
+    "infoText": "Rettinga verkar når DevTools er opne.",
+    "spacingLabel": "Tekstavstand",
+    "spacing": {
+      "default": "Vanleg",
+      "wide": "Brei",
+      "wcag": "Minimum etter WCAG 1.4.12",
+      "widest": "Breiast"
+    }
+  },
+  "debug": {
+    "record": "Ta opp loggen",
+    "paused": "Loggen er slått av. Ingenting blir teke opp.",
+    "title": "Feilsøkingslogg",
+    "on": "Retting aktivert",
+    "off": "Retting deaktivert",
+    "clear": "Tøm",
+    "empty": "Ingenting er logga enno. Opne DevTools på ei side og last ho inn på nytt."
+  },
+  "about": {
+    "source": "Kjeldekode",
+    "issues": "Rapporter eit problem",
+    "privacy": "Personvernerklæring",
+    "madeBy": "Laga av Stanislas Poisson (Zairakai)",
+    "support": "Støtt streamen",
+    "website": "Nettstad",
+    "links": "Prosjekt",
+    "profiles": "Finn meg",
+    "footerTitle": "Om skaparen",
+    "footerText": "Stanislas Poisson, senior fullstack-utviklar, byggjer Zairakai-økosystemet ope og kodar det direkte på Twitch.",
+    "licence": "MIT-lisens",
+    "group": "Zairakai-gruppa"
+  }
+}

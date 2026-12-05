@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Corrige le bug de Chromium où DevTools ancré casse la mise en page après un rechargement."
+  },
+  "options": {
+    "title": "Réglages",
+    "enabled": "Activée",
+    "enabledHelp": "Désactive entièrement le correctif sans supprimer l'extension.",
+    "language": "Langue",
+    "languageAuto": "Suivre le navigateur",
+    "languageUnreviewed": "Cette traduction n'a pas été relue par une personne qui parle la langue. Elle peut contenir des erreurs.",
+    "languageReport": "Signaler une erreur",
+    "languageEdit": "Corriger dans le fichier",
+    "nudgePx": "Taille du décalage (px)",
+    "nudgePxHelp": "De combien de pixels la largeur de la fenêtre se réduit puis revient. Trop petit, certains systèmes l'ignorent ; trop grand, il se voit.",
+    "restoreDelayMs": "Délai de retour (ms)",
+    "restoreDelayMsHelp": "Temps entre la réduction et le retour de la fenêtre. Trop court, le navigateur peut fusionner les deux changements en un seul qui ne fait rien.",
+    "reset": "Rétablir les valeurs par défaut",
+    "saved": "Enregistré.",
+    "navigation": "Sections des réglages",
+    "about": "À propos",
+    "aboutText": "Corrige le bug de Chromium où les DevTools ancrés cassent la mise en page après un rechargement. Version"
+  },
+  "appearance": {
+    "title": "Apparence",
+    "help": "Couleurs, contraste, mouvement et texte, pour la façon dont vous voyez et lisez le mieux. Chaque page de l'extension suit ces choix.",
+    "themeLabel": "Thème",
+    "theme": {
+      "auto": "Suivre le système",
+      "light": "Clair",
+      "dark": "Sombre"
+    },
+    "visionLabel": "Vision des couleurs",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Daltonisme rouge-vert",
+      "blue-yellow": "Daltonisme bleu-jaune",
+      "monochrome": "Sans couleur"
+    },
+    "contrastLabel": "Contraste",
+    "contrast": {
+      "auto": "Suivre le système",
+      "standard": "Standard",
+      "high": "Élevé"
+    },
+    "motionLabel": "Mouvement",
+    "motion": {
+      "auto": "Suivre le système",
+      "reduce": "Réduit"
+    },
+    "scaleLabel": "Taille du texte",
+    "previewTitle": "Aperçu",
+    "previewHelp": "Ce que donnent les pages avec vos choix. Chaque changement se voit ici tout de suite.",
+    "previewText": "Ceci est un paragraphe d'exemple, pour juger la taille du texte et l'espace entre les lettres, les mots et les lignes.",
+    "previewLink": "Un lien",
+    "previewPrimary": "Action principale",
+    "previewSecondary": "Autre action",
+    "palette": "Couleurs",
+    "primary": "Principale",
+    "success": "Réussite",
+    "warning": "Avertissement",
+    "error": "Erreur",
+    "info": "Information",
+    "successText": "Le réglage est enregistré.",
+    "warningText": "La fenêtre va être redimensionnée.",
+    "errorText": "La valeur est hors limites.",
+    "infoText": "Le correctif agit quand les DevTools sont ouverts.",
+    "spacingLabel": "Espacement du texte",
+    "spacing": {
+      "default": "Habituel",
+      "wide": "Large",
+      "wcag": "Minimum de WCAG 1.4.12",
+      "widest": "Très large"
+    }
+  },
+  "debug": {
+    "record": "Enregistrer le journal",
+    "paused": "Le journal est désactivé. Rien n'est enregistré.",
+    "title": "Journal de débogage",
+    "on": "Correctif activé",
+    "off": "Correctif désactivé",
+    "clear": "Effacer",
+    "empty": "Rien de journalisé pour l'instant. Ouvrez les DevTools sur une page et rechargez-la."
+  },
+  "about": {
+    "source": "Code source",
+    "issues": "Signaler un problème",
+    "privacy": "Politique de confidentialité",
+    "madeBy": "Fait par Stanislas Poisson (Zairakai)",
+    "support": "Soutenir le stream",
+    "website": "Site web",
+    "links": "Projet",
+    "profiles": "Me retrouver",
+    "footerTitle": "À propos de l'auteur",
+    "footerText": "Stanislas Poisson, développeur fullstack senior, construit l'écosystème Zairakai en public et le code en direct sur Twitch.",
+    "licence": "Licence MIT",
+    "group": "Le groupe Zairakai"
+  }
+}

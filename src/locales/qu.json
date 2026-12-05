@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Chromium pantayta allichan, DevTools tinkisqa kaptin p'anqa sayayninta p'akin musuqmanta apaykachasqa qhipata."
+  },
+  "options": {
+    "title": "Ajustekuna",
+    "enabled": "Rikurichisqa",
+    "enabledHelp": "Allichayta tukuyninpi hark'an, mana yapa llank'ayta ch'usaqchaspa.",
+    "language": "Simi",
+    "languageAuto": "Wamaq kamachiq qatiy",
+    "languageUnreviewed": "Kay t'ikrayta mana runa chay simita rimaq qhawarqachu. Pantasqakuna kanman.",
+    "languageReport": "Pantayta willay",
+    "languageEdit": "Willakuypi allichay",
+    "nudgePx": "Ch'ullanchay sayaynin (px)",
+    "nudgePxHelp": "Mayna pixelpitaq ventana anchuranta pisiyachispa kutichin. Sinchi huch'uyñiqmi chayqa wakin sistemakuna mana qhawarinkuchu; sinchi hatunmi chayqa rikukun.",
+    "restoreDelayMs": "Kutichiy tupuy (ms)",
+    "restoreDelayMsHelp": "Ventanata pisiyachiymanta kutichiykama tiempo. Sinchi pisi kaptinqa navegadorqa iskay t'ikrayta huk mana imatapas ruwaqman huñuyta atin.",
+    "reset": "Ñawpaqtaqa kutichiy",
+    "saved": "Waqaychasqa.",
+    "navigation": "Ajustekunaq t'aqankuna",
+    "about": "Kaymanta",
+    "aboutText": "Chromium pantayta allichan, DevTools tarkasqa kaptin p'anqaq kayninta thuninan kutimpi apaykachaymanta. Rikch'aq"
+  },
+  "appearance": {
+    "title": "Rikch'ay",
+    "help": "Llimp'ikuna, chiqapchay, kuyuy, qillqa ima, allin rikunaykipaq, allin ñawinchanaykipaq. Mayqen p'anqa extensionmanta kay akllaykunata qatin.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Sistemata qatiy",
+      "light": "Q'ala",
+      "dark": "Yana"
+    },
+    "visionLabel": "Llimp'i rikuy",
+    "vision": {
+      "standard": "Kawsay",
+      "red-green": "Puka-q'omer awqa rikuy",
+      "blue-yellow": "Anqas-q'ello awqa rikuy",
+      "monochrome": "Mana llimp'iyuq"
+    },
+    "contrastLabel": "Chiqapchay",
+    "contrast": {
+      "auto": "Sistemata qatiy",
+      "standard": "Kawsay",
+      "high": "Hatun"
+    },
+    "motionLabel": "Kuyuy",
+    "motion": {
+      "auto": "Sistemata qatiy",
+      "reduce": "Pisiyachisqa"
+    },
+    "scaleLabel": "Qillqa sayay",
+    "previewTitle": "Ñawpaqta qhaway",
+    "previewHelp": "Kaynata p'anqakuna rikukun akllasqaykiwan. Sapa t'ikray kaypi hinallan rikukun.",
+    "previewText": "Kayqa willakuy ejemplo, qillqa sayayta tupunapaq, hinallataq simi, rimay, siq'i ima chawpinta.",
+    "previewLink": "Hap'ina",
+    "previewPrimary": "Ñawpaq ruway",
+    "previewSecondary": "Huk ruway",
+    "palette": "Llimp'ikuna",
+    "primary": "Ñawpaq",
+    "success": "Atipay",
+    "warning": "Willakuy",
+    "error": "Pantay",
+    "info": "Yachay",
+    "successText": "Ajuste waqaychasqa.",
+    "warningText": "Ventana sayayninqa t'ikrasqa kanqa.",
+    "errorText": "Chaninqa chiqanmanta lluqsisqa.",
+    "infoText": "Allichayqa DevTools kicharisqa kaptin llank'an.",
+    "spacingLabel": "Qillqa chawpin",
+    "spacing": {
+      "default": "Kawsay",
+      "wide": "Mast'arisqa",
+      "wcag": "WCAG 1.4.12 aswan pisi",
+      "widest": "Aswan mast'arisqa"
+    }
+  },
+  "debug": {
+    "record": "Willakuy qillqayta waqaychay",
+    "paused": "Willakuy wañusqa kachkan. Mana imapas qillqasqachu.",
+    "title": "Pantay maskay willakuna",
+    "on": "Allichay rikurichisqa",
+    "off": "Allichay wichq'asqa",
+    "clear": "Pichay",
+    "empty": "Manaraqmi imapas qillqasqachu. DevTools kichay huk p'anqapi, chaymanta yapamanta apaykachay."
+  },
+  "about": {
+    "source": "Pukyu kamachi",
+    "issues": "Sasachakuyta willay",
+    "privacy": "Sasi willaypa kamachinin",
+    "madeBy": "Stanislas Poisson (Zairakai) rurasqan",
+    "support": "Stream yanapay",
+    "website": "Web p'anqa",
+    "links": "Ruway",
+    "profiles": "Maskhawayway",
+    "footerTitle": "Qillqaqmanta",
+    "footerText": "Stanislas Poisson, fullstack paqarichiq hatun, Zairakai ruwayta kichasqa ruwan, Twitchpitaq kamachinta hinalla qillqan.",
+    "licence": "MIT lisencia",
+    "group": "Zairakai huñu"
+  }
+}

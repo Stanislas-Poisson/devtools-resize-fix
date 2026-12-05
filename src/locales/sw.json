@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Hurekebisha hitilafu ya Chromium ambapo DevTools iliyoambatishwa huharibu mpangilio wa ukurasa baada ya kupakia upya."
+  },
+  "options": {
+    "title": "Mipangilio",
+    "enabled": "Imewashwa",
+    "enabledHelp": "Huzima kabisa marekebisho bila kuondoa kiendelezi.",
+    "language": "Lugha",
+    "languageAuto": "Fuata kivinjari",
+    "languageUnreviewed": "Tafsiri hii haijakaguliwa na mtu anayezungumza lugha hii. Inaweza kuwa na makosa.",
+    "languageReport": "Ripoti kosa",
+    "languageEdit": "Irekebishe kwenye faili",
+    "nudgePx": "Ukubwa wa uhamishaji (px)",
+    "nudgePxHelp": "Pikseli ngapi upana wa dirisha hupunguzwa kisha hurejeshwa. Ndogo mno na baadhi ya mifumo huipuuza; kubwa mno na huonekana.",
+    "restoreDelayMs": "Ucheleweshaji wa kurejesha (ms)",
+    "restoreDelayMsHelp": "Muda kati ya kupunguza na kurejesha dirisha. Ukiwa mfupi mno, kivinjari kinaweza kuunganisha mabadiliko hayo mawili kuwa moja lisilofanya lolote.",
+    "reset": "Rejesha chaguo-msingi",
+    "saved": "Imehifadhiwa.",
+    "navigation": "Sehemu za mipangilio",
+    "about": "Kuhusu",
+    "aboutText": "Hurekebisha hitilafu ya Chromium ambapo DevTools zilizoambatishwa huharibu mpangilio wa ukurasa baada ya kuupakia upya. Toleo"
+  },
+  "appearance": {
+    "title": "Mwonekano",
+    "help": "Rangi, utofautishaji, mwendo na maandishi, ili uone na usome vizuri zaidi. Kila ukurasa wa kiendelezi hufuata chaguo hizi.",
+    "themeLabel": "Mandhari",
+    "theme": {
+      "auto": "Fuata mfumo",
+      "light": "Angavu",
+      "dark": "Giza"
+    },
+    "visionLabel": "Uonaji wa rangi",
+    "vision": {
+      "standard": "Kawaida",
+      "red-green": "Upofu wa rangi nyekundu-kijani",
+      "blue-yellow": "Upofu wa rangi samawati-njano",
+      "monochrome": "Bila rangi"
+    },
+    "contrastLabel": "Utofautishaji",
+    "contrast": {
+      "auto": "Fuata mfumo",
+      "standard": "Kawaida",
+      "high": "Juu"
+    },
+    "motionLabel": "Mwendo",
+    "motion": {
+      "auto": "Fuata mfumo",
+      "reduce": "Umepunguzwa"
+    },
+    "scaleLabel": "Ukubwa wa maandishi",
+    "previewTitle": "Onyesho la awali",
+    "previewHelp": "Hivi ndivyo kurasa zinavyoonekana kwa chaguo zako. Kila badiliko huonekana hapa mara moja.",
+    "previewText": "Hii ni aya ya mfano, ya kutathmini ukubwa wa maandishi na nafasi kati ya herufi, maneno na mistari.",
+    "previewLink": "Kiungo",
+    "previewPrimary": "Kitendo kikuu",
+    "previewSecondary": "Kitendo kingine",
+    "palette": "Rangi",
+    "primary": "Msingi",
+    "success": "Mafanikio",
+    "warning": "Onyo",
+    "error": "Kosa",
+    "info": "Taarifa",
+    "successText": "Mpangilio umehifadhiwa.",
+    "warningText": "Ukubwa wa dirisha utabadilishwa.",
+    "errorText": "Thamani iko nje ya masafa.",
+    "infoText": "Marekebisho hufanya kazi DevTools zikiwa wazi.",
+    "spacingLabel": "Nafasi ya maandishi",
+    "spacing": {
+      "default": "Kawaida",
+      "wide": "Pana",
+      "wcag": "Kiwango cha chini cha WCAG 1.4.12",
+      "widest": "Pana zaidi"
+    }
+  },
+  "debug": {
+    "record": "Rekodi kumbukumbu",
+    "paused": "Kumbukumbu imezimwa. Hakuna kinachorekodiwa.",
+    "title": "Kumbukumbu ya utatuzi",
+    "on": "Marekebisho yamewashwa",
+    "off": "Marekebisho yamezimwa",
+    "clear": "Futa",
+    "empty": "Hakuna kilichorekodiwa bado. Fungua DevTools kwenye ukurasa kisha uupakie upya."
+  },
+  "about": {
+    "source": "Msimbo chanzo",
+    "issues": "Ripoti tatizo",
+    "privacy": "Sera ya faragha",
+    "madeBy": "Imetengenezwa na Stanislas Poisson (Zairakai)",
+    "support": "Unga mkono mtiririko",
+    "website": "Tovuti",
+    "links": "Mradi",
+    "profiles": "Nipate",
+    "footerTitle": "Kuhusu mwandishi",
+    "footerText": "Stanislas Poisson, msanidi programu mkuu wa fullstack, anajenga mfumo wa Zairakai kwa uwazi na kuuandikia msimbo moja kwa moja kwenye Twitch.",
+    "licence": "Leseni ya MIT",
+    "group": "Kikundi cha Zairakai"
+  }
+}

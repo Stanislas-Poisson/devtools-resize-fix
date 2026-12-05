@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Remediază eroarea Chromium în care DevTools ancorat strică aspectul paginii după reîncărcare."
+  },
+  "options": {
+    "title": "Setări",
+    "enabled": "Activată",
+    "enabledHelp": "Dezactivează complet corecția fără a elimina extensia.",
+    "language": "Limbă",
+    "languageAuto": "Urmărește browserul",
+    "languageUnreviewed": "Această traducere nu a fost verificată de o persoană care vorbește limba. Poate conține greșeli.",
+    "languageReport": "Raportează o greșeală",
+    "languageEdit": "Corectează în fișier",
+    "nudgePx": "Mărimea deplasării (px)",
+    "nudgePxHelp": "Cu câți pixeli se micșorează și se restabilește lățimea ferestrei. Prea mică și unele sisteme o ignoră; prea mare și se observă.",
+    "restoreDelayMs": "Întârziere de restabilire (ms)",
+    "restoreDelayMsHelp": "Timpul dintre micșorarea și restabilirea ferestrei. Dacă e prea scurt, browserul poate îmbina cele două modificări într-una care nu face nimic.",
+    "reset": "Resetează la valorile implicite",
+    "saved": "Salvat.",
+    "navigation": "Secțiunile setărilor",
+    "about": "Despre",
+    "aboutText": "Remediază eroarea din Chromium prin care DevTools andocate strică aspectul unei pagini după reîncărcare. Versiunea"
+  },
+  "appearance": {
+    "title": "Aspect",
+    "help": "Culori, contrast, mișcare și text, ca să vezi și să citești cât mai bine. Fiecare pagină a extensiei urmează aceste alegeri.",
+    "themeLabel": "Temă",
+    "theme": {
+      "auto": "Urmărește sistemul",
+      "light": "Luminoasă",
+      "dark": "Întunecată"
+    },
+    "visionLabel": "Vederea culorilor",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Daltonism roșu-verde",
+      "blue-yellow": "Daltonism albastru-galben",
+      "monochrome": "Fără culoare"
+    },
+    "contrastLabel": "Contrast",
+    "contrast": {
+      "auto": "Urmărește sistemul",
+      "standard": "Standard",
+      "high": "Ridicat"
+    },
+    "motionLabel": "Mișcare",
+    "motion": {
+      "auto": "Urmărește sistemul",
+      "reduce": "Redusă"
+    },
+    "scaleLabel": "Mărimea textului",
+    "previewTitle": "Previzualizare",
+    "previewHelp": "Așa arată paginile cu alegerile tale. Fiecare modificare apare aici imediat.",
+    "previewText": "Acesta este un paragraf de exemplu, pentru a judeca mărimea textului și spațiul dintre litere, cuvinte și rânduri.",
+    "previewLink": "Un link",
+    "previewPrimary": "Acțiune principală",
+    "previewSecondary": "Altă acțiune",
+    "palette": "Culori",
+    "primary": "Principal",
+    "success": "Succes",
+    "warning": "Avertisment",
+    "error": "Eroare",
+    "info": "Informație",
+    "successText": "Setarea a fost salvată.",
+    "warningText": "Fereastra va fi redimensionată.",
+    "errorText": "Valoarea este în afara intervalului.",
+    "infoText": "Corecția acționează când DevTools este deschis.",
+    "spacingLabel": "Spațierea textului",
+    "spacing": {
+      "default": "Obișnuită",
+      "wide": "Largă",
+      "wcag": "Minimul din WCAG 1.4.12",
+      "widest": "Cea mai largă"
+    }
+  },
+  "debug": {
+    "record": "Înregistrează jurnalul",
+    "paused": "Jurnalul este oprit. Nimic nu este înregistrat.",
+    "title": "Jurnal de depanare",
+    "on": "Corecție activată",
+    "off": "Corecție dezactivată",
+    "clear": "Șterge",
+    "empty": "Nimic înregistrat încă. Deschide DevTools pe o pagină și reîncarc-o."
+  },
+  "about": {
+    "source": "Cod sursă",
+    "issues": "Raportează o problemă",
+    "privacy": "Politica de confidențialitate",
+    "madeBy": "Realizat de Stanislas Poisson (Zairakai)",
+    "support": "Susține stream-ul",
+    "website": "Site web",
+    "links": "Proiect",
+    "profiles": "Găsește-mă",
+    "footerTitle": "Despre autor",
+    "footerText": "Stanislas Poisson, dezvoltator fullstack senior, construiește ecosistemul Zairakai în mod deschis și îl programează live pe Twitch.",
+    "licence": "Licență MIT",
+    "group": "Grupul Zairakai"
+  }
+}

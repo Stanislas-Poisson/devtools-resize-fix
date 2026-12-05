@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Corregge il bug di Chromium per cui DevTools agganciato rompe il layout della pagina dopo il ricaricamento."
+  },
+  "options": {
+    "title": "Impostazioni",
+    "enabled": "Attivata",
+    "enabledHelp": "Disattiva del tutto la correzione senza rimuovere l'estensione.",
+    "language": "Lingua",
+    "languageAuto": "Segui il browser",
+    "languageUnreviewed": "Questa traduzione non è stata controllata da una persona che parla la lingua. Può contenere errori.",
+    "languageReport": "Segnala un errore",
+    "languageEdit": "Correggi nel file",
+    "nudgePx": "Entità dello spostamento (px)",
+    "nudgePxHelp": "Di quanti pixel la larghezza della finestra si riduce e viene ripristinata. Troppo piccola e alcuni sistemi la ignorano; troppo grande e si nota.",
+    "restoreDelayMs": "Ritardo di ripristino (ms)",
+    "restoreDelayMsHelp": "Tempo tra la riduzione e il ripristino della finestra. Se è troppo breve, il browser può unire le due modifiche in una che non fa nulla.",
+    "reset": "Ripristina i valori predefiniti",
+    "saved": "Salvato.",
+    "navigation": "Sezioni delle impostazioni",
+    "about": "Informazioni",
+    "aboutText": "Corregge il bug di Chromium per cui le DevTools agganciate rompono il layout di una pagina dopo un ricaricamento. Versione"
+  },
+  "appearance": {
+    "title": "Aspetto",
+    "help": "Colori, contrasto, movimento e testo, per vedere e leggere al meglio. Ogni pagina dell'estensione segue queste scelte.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Segui il sistema",
+      "light": "Chiaro",
+      "dark": "Scuro"
+    },
+    "visionLabel": "Visione dei colori",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Daltonismo rosso-verde",
+      "blue-yellow": "Daltonismo blu-giallo",
+      "monochrome": "Senza colore"
+    },
+    "contrastLabel": "Contrasto",
+    "contrast": {
+      "auto": "Segui il sistema",
+      "standard": "Standard",
+      "high": "Alto"
+    },
+    "motionLabel": "Movimento",
+    "motion": {
+      "auto": "Segui il sistema",
+      "reduce": "Ridotto"
+    },
+    "scaleLabel": "Dimensione del testo",
+    "previewTitle": "Anteprima",
+    "previewHelp": "Come appaiono le pagine con le tue scelte. Ogni modifica si vede qui subito.",
+    "previewText": "Questo è un paragrafo di esempio, per valutare la dimensione del testo e lo spazio tra lettere, parole e righe.",
+    "previewLink": "Un link",
+    "previewPrimary": "Azione principale",
+    "previewSecondary": "Altra azione",
+    "palette": "Colori",
+    "primary": "Primario",
+    "success": "Successo",
+    "warning": "Avviso",
+    "error": "Errore",
+    "info": "Informazione",
+    "successText": "L'impostazione è stata salvata.",
+    "warningText": "La finestra verrà ridimensionata.",
+    "errorText": "Il valore è fuori intervallo.",
+    "infoText": "La correzione agisce quando le DevTools sono aperte.",
+    "spacingLabel": "Spaziatura del testo",
+    "spacing": {
+      "default": "Abituale",
+      "wide": "Ampia",
+      "wcag": "Minimo di WCAG 1.4.12",
+      "widest": "La più ampia"
+    }
+  },
+  "debug": {
+    "record": "Registra il log",
+    "paused": "Il log è disattivato. Non viene registrato nulla.",
+    "title": "Registro di debug",
+    "on": "Correzione attivata",
+    "off": "Correzione disattivata",
+    "clear": "Svuota",
+    "empty": "Ancora nulla di registrato. Apri le DevTools in una pagina e ricaricala."
+  },
+  "about": {
+    "source": "Codice sorgente",
+    "issues": "Segnala un problema",
+    "privacy": "Informativa sulla privacy",
+    "madeBy": "Realizzato da Stanislas Poisson (Zairakai)",
+    "support": "Sostieni lo stream",
+    "website": "Sito web",
+    "links": "Progetto",
+    "profiles": "Trovami",
+    "footerTitle": "Sull'autore",
+    "footerText": "Stanislas Poisson, sviluppatore fullstack senior, costruisce l'ecosistema Zairakai in pubblico e lo programma in diretta su Twitch.",
+    "licence": "Licenza MIT",
+    "group": "Il gruppo Zairakai"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "Dealbhan-sgrìn: ceartachadh atharrachadh meud",
+    "description": "Ceartaichidh e am bug Chromium far a bheil DevTools air a dhocadh a' briseadh co-dhealbhadh na duilleige às dèidh ath-luchdadh."
+  },
+  "options": {
+    "title": "Roghainnean",
+    "enabled": "Air a chur an gnìomh",
+    "enabledHelp": "Cuiridh seo an ceartachadh dheth gu tur gun an leudachan a thoirt air falbh.",
+    "language": "Cànan",
+    "languageAuto": "Lean am brabhsair",
+    "languageUnreviewed": "Cha do rinn neach a bhruidhneas a' chànan sgrùdadh air an eadar-theangachadh seo. Dh'fhaodadh mearachdan a bhith ann.",
+    "languageReport": "Dèan aithris air mearachd",
+    "languageEdit": "Ceartaich sa chraoladh e",
+    "nudgePx": "Meud an gluasaid (px)",
+    "nudgePxHelp": "Cia mheud piogsail a thèid leud na h-uinneige a lùghdachadh agus a thilleadh. Ma tha e ro bheag, cha toir cuid de shiostaman feairt air; ma tha e ro mhòr, chithear e.",
+    "restoreDelayMs": "Dàil air an aiseag (ms)",
+    "restoreDelayMsHelp": "An ùine eadar lùghdachadh agus aiseag na h-uinneige. Ma tha i ro ghoirid, faodaidh am brabhsair an dà atharrachadh a chur còmhla ann an aon nach dèan dad.",
+    "reset": "Ath-shuidhich gu na bun-roghainnean",
+    "saved": "Air a shàbhaladh.",
+    "navigation": "Earrannan nan roghainnean",
+    "about": "Mu dheidhinn",
+    "aboutText": "Ceartaichidh e buga Chromium far a bheil DevTools ceangailte a' milleadh co-dhealbhadh duilleig às dèidh ath-luchdadh. Tionndadh"
+  },
+  "appearance": {
+    "title": "Coltas",
+    "help": "Dathan, iomsgaradh, gluasad agus teacsa, airson 's gum faic is leugh thu as fheàrr. Bidh gach duilleag den leudachan a' leantainn nan roghainnean seo.",
+    "themeLabel": "Ùrlar",
+    "theme": {
+      "auto": "Lean an siostam",
+      "light": "Aotrom",
+      "dark": "Dorcha"
+    },
+    "visionLabel": "Lèirsinn dhathan",
+    "vision": {
+      "standard": "Àbhaisteach",
+      "red-green": "Dall-dhathan dearg-uaine",
+      "blue-yellow": "Dall-dhathan gorm-buidhe",
+      "monochrome": "Gun dath"
+    },
+    "contrastLabel": "Iomsgaradh",
+    "contrast": {
+      "auto": "Lean an siostam",
+      "standard": "Àbhaisteach",
+      "high": "Àrd"
+    },
+    "motionLabel": "Gluasad",
+    "motion": {
+      "auto": "Lean an siostam",
+      "reduce": "Lùghdaichte"
+    },
+    "scaleLabel": "Meud an teacsa",
+    "previewTitle": "Ro-shealladh",
+    "previewHelp": "Seo mar a tha na duilleagan a' coimhead leis na roghainnean agad. Chithear gach atharrachadh an seo sa bhad.",
+    "previewText": "Seo paragraf eisimpleir, airson meud an teacsa agus am beàrn eadar litrichean, faclan agus loidhnichean a mheasadh.",
+    "previewLink": "Ceangal",
+    "previewPrimary": "Prìomh ghnìomh",
+    "previewSecondary": "Gnìomh eile",
+    "palette": "Dathan",
+    "primary": "Prìomh",
+    "success": "Soirbheachadh",
+    "warning": "Rabhadh",
+    "error": "Mearachd",
+    "info": "Fiosrachadh",
+    "successText": "Chaidh an roghainn a shàbhaladh.",
+    "warningText": "Thèid meud na h-uinneige atharrachadh.",
+    "errorText": "Tha an luach taobh a-muigh na raon.",
+    "infoText": "Bidh an ceartachadh ag obair nuair a tha DevTools fosgailte.",
+    "spacingLabel": "Beàrn teacsa",
+    "spacing": {
+      "default": "Àbhaisteach",
+      "wide": "Farsaing",
+      "wcag": "As ìsle WCAG 1.4.12",
+      "widest": "As farsainge"
+    }
+  },
+  "debug": {
+    "record": "Clàraich an loga",
+    "paused": "Tha an loga dheth. Cha tèid dad a chlàradh.",
+    "title": "Loga dì-bhugachaidh",
+    "on": "Ceartachadh air",
+    "off": "Ceartachadh dheth",
+    "clear": "Falamhaich",
+    "empty": "Cha deach dad a chlàradh fhathast. Fosgail DevTools air duilleag agus ath-luchdaich i."
+  },
+  "about": {
+    "source": "Còd tùis",
+    "issues": "Dèan aithris air duilgheadas",
+    "privacy": "Poileasaidh prìobhaideachd",
+    "madeBy": "Air a dhèanamh le Stanislas Poisson (Zairakai)",
+    "support": "Cuir taic ris an t-sruth",
+    "website": "Làrach-lìn",
+    "links": "Pròiseact",
+    "profiles": "Lorg mi",
+    "footerTitle": "Mun ùghdar",
+    "footerText": "Tha Stanislas Poisson, leasaiche fullstack àrd-ìre, a' togail eag-shiostam Zairakai gu fosgailte agus a' sgrìobhadh a chòd beò air Twitch.",
+    "licence": "Cead-cleachdaidh MIT",
+    "group": "Buidheann Zairakai"
+  }
+}

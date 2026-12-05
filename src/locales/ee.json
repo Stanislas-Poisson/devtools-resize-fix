@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Eɖoa Chromium vodada si DevTools si le ɖe eme na wɔa ɖe tsɔ nu ɖe ƒomevi nu ɖe nɔnɔme siwo yi megbe la ɖe te ɖe go."
+  },
+  "options": {
+    "title": "Ɖoɖowo",
+    "enabled": "Woɖo dɔ ɖe edzi",
+    "enabledHelp": "Etua eɖoɖo ɖeka la keŋkeŋ evɔ mekpɔa dzesi o.",
+    "language": "Gbe",
+    "languageAuto": "Dze brauza dzi",
+    "languageUnreviewed": "Ame si nya gbea mekpɔ gbegɔmeɖeɖe sia me o. Ate ŋu ahe vodada.",
+    "languageReport": "Ɖe vodada ŋu nya",
+    "languageEdit": "Ɖɔe le faɛl la me",
+    "nudgePx": "Ɖeɖe ɖe go ƒe lolome (px)",
+    "nudgePxHelp": "Pikseli nenie woɖea fɛnɛtri ƒe ɖedzesi ɖe kpɔtɔ eye wotsɔa gbugbɔ gaɖo anyi. Ne wòsue akpa la, dɔwɔɖoɖo aɖewo meɖea ŋu ɖo o; ne wòlolo akpa la, woakpɔe.",
+    "restoreDelayMs": "Dzidzɔ ŋutɔ gbugbɔgaɖo (ms)",
+    "restoreDelayMsHelp": "Ɣeyiɣi si le fɛnɛtri ɖeɖe ɖe kpɔtɔ kple gbugbɔgaɖoanyi dome. Ne wòkpuia akpa la, brauza ate ŋu atsɔ tɔtrɔ eveawo ƒo ƒu wòanye ɖeka si mewɔa naneke o.",
+    "reset": "Gbugbɔ gaɖo nusi ɖo gbã",
+    "saved": "Woɖoe.",
+    "navigation": "Ɖoɖowo ƒe akpa",
+    "about": "Ŋuti",
+    "aboutText": "Etua Chromium ƒe vodada si ɖo DevTools si woŋlɔ ɖe dzi la ɖea nu gbã le axa ƒe ɖoɖo ŋu le gbugbɔtsɔtsɔ megbe. Ŋuɖoɖo"
+  },
+  "appearance": {
+    "title": "Nɔnɔme",
+    "help": "Amadede, vovototo, ʋuʋu kple nuŋɔŋlɔ, be nàkpɔ eye nàxlẽ nyuie. Eƒe axa ɖesiaɖe tsɔa nuŋlɔ siawo.",
+    "themeLabel": "Nukpɔkpɔ",
+    "theme": {
+      "auto": "Dze dɔwɔɖoɖo dzi",
+      "light": "Kekeme",
+      "dark": "Wuiwui"
+    },
+    "visionLabel": "Amadede kpɔkpɔ",
+    "vision": {
+      "standard": "Gbãtɔ",
+      "red-green": "Amadede dzĩ-gbɔ ƒe nukpɔmaɖi",
+      "blue-yellow": "Amadede blɔ-fiafia ƒe nukpɔmaɖi",
+      "monochrome": "Amadede aɖeke meli o"
+    },
+    "contrastLabel": "Vovototo",
+    "contrast": {
+      "auto": "Dze dɔwɔɖoɖo dzi",
+      "standard": "Gbãtɔ",
+      "high": "Dziƒo"
+    },
+    "motionLabel": "Ʋuʋu",
+    "motion": {
+      "auto": "Dze dɔwɔɖoɖo dzi",
+      "reduce": "Woɖe ɖe kpɔtɔ"
+    },
+    "scaleLabel": "Nuŋɔŋlɔ ƒe lolome",
+    "previewTitle": "Kpɔkpɔ gbã",
+    "previewHelp": "Ale axawo dzena kple wò nuŋlɔwo. Tɔtrɔ ɖesiaɖe dona afi sia enumake.",
+    "previewText": "Esia nye nuŋɔŋlɔ ƒe akpa nɔnɔmetata, be woanya nuŋɔŋlɔ ƒe lolome kple teƒe si le nuɖaŋlɔwo, nyawo kple sɛlawo dome.",
+    "previewLink": "Kakɔdzo",
+    "previewPrimary": "Dɔdzi vevi",
+    "previewSecondary": "Dɔdzi bubu",
+    "palette": "Amadedewo",
+    "primary": "Gbãtɔ",
+    "success": "Dzidzedzekpɔkpɔ",
+    "warning": "Nuxlɔ̃ame",
+    "error": "Vodada",
+    "info": "Nyatakaka",
+    "successText": "Woɖo eɖoɖo la.",
+    "warningText": "Woatrɔ fɛnɛtri ƒe lolome.",
+    "errorText": "Asixɔxɔ la le ƒuƒoƒo la godo.",
+    "infoText": "Ɖɔɖɔɖo la wɔa dɔ ne DevTools le ʋuʋu me.",
+    "spacingLabel": "Nuŋɔŋlɔ ƒe teƒe",
+    "spacing": {
+      "default": "Eƒe dzɔdzɔme",
+      "wide": "Ega",
+      "wcag": "WCAG 1.4.12 ƒe suetɔ",
+      "widest": "Ɖe ga wu"
+    }
+  },
+  "debug": {
+    "record": "Ŋlɔ ŋutinya la ɖe nɔnɔme me",
+    "paused": "Wotu ŋutinya la ɖa. Womeŋlɔ naneke o.",
+    "title": "Vodada ɖeɖeɖe ƒe agbalẽ",
+    "on": "Woɖo ɖɔɖɔɖo la ɖe edzi",
+    "off": "Woɖe ɖɔɖɔɖo la ɖa",
+    "clear": "Ɖee ɖa",
+    "empty": "Naneke meŋlɔ ɖi haɖe o. Ʋu DevTools le axa aɖe dzi eye nàtsɔe ɖo azɔ."
+  },
+  "about": {
+    "source": "Nuŋɔŋlɔ ƒe ɖoɖo",
+    "issues": "Ɖe nyaʋiʋli ŋu nya",
+    "privacy": "Ɣaɣla ƒe sewo",
+    "madeBy": "Stanislas Poisson (Zairakai) wɔe",
+    "support": "Kpe ɖe stream la ŋu",
+    "website": "Ɖeɖekpɔ",
+    "links": "Dɔwɔwɔ",
+    "profiles": "Di nye",
+    "footerTitle": "Ŋuti nuŋlɔla",
+    "footerText": "Stanislas Poisson, fullstack dɔwɔla ɖe ame gãtɔ, tua Zairakai ƒe dɔwɔɖoɖo le ƒuƒoƒo me eye wòŋlɔa eƒe nuŋɔŋlɔ ƒe ɖoɖowo ɖe Twitch dzi.",
+    "licence": "MIT ŋlɔ",
+    "group": "Zairakai ƒuƒoƒo"
+  }
+}

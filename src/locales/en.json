@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Fixes the Chromium bug where docked DevTools breaks page layout after reload. Active only while DevTools is open."
+  },
+  "options": {
+    "title": "Settings",
+    "enabled": "Enabled",
+    "enabledHelp": "Turn the fix off entirely without removing the extension.",
+    "language": "Language",
+    "languageAuto": "Follow the browser",
+    "languageUnreviewed": "This translation was not checked by a person who speaks the language. It may contain mistakes.",
+    "languageReport": "Report a mistake",
+    "languageEdit": "Fix it in the file",
+    "nudgePx": "Nudge size (px)",
+    "nudgePxHelp": "How many pixels the window width shrinks and restores by. Too small and some systems ignore it; too large and it becomes visible.",
+    "restoreDelayMs": "Restore delay (ms)",
+    "restoreDelayMsHelp": "Time between shrinking and restoring the window. Too short and the two changes can get coalesced into a no-op by the browser.",
+    "reset": "Reset to defaults",
+    "saved": "Saved.",
+    "navigation": "Settings sections",
+    "about": "About",
+    "aboutText": "Fixes the Chromium bug where docked DevTools breaks the layout of a page after a reload. Version"
+  },
+  "appearance": {
+    "title": "Appearance",
+    "help": "Colours, contrast, movement and text, for the way you see and read best. Each page of the extension follows these choices.",
+    "themeLabel": "Theme",
+    "theme": {
+      "auto": "Follow the system",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "visionLabel": "Colour vision",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Red-green colour blindness",
+      "blue-yellow": "Blue-yellow colour blindness",
+      "monochrome": "No colour"
+    },
+    "contrastLabel": "Contrast",
+    "contrast": {
+      "auto": "Follow the system",
+      "standard": "Standard",
+      "high": "High"
+    },
+    "motionLabel": "Movement",
+    "motion": {
+      "auto": "Follow the system",
+      "reduce": "Reduced"
+    },
+    "scaleLabel": "Text size",
+    "previewTitle": "Preview",
+    "previewHelp": "What the pages look like with your choices. Every change shows here at once.",
+    "previewText": "This is a sample paragraph, to judge the size of the text and the space between the letters, the words and the lines.",
+    "previewLink": "A link",
+    "previewPrimary": "Main action",
+    "previewSecondary": "Other action",
+    "palette": "Colours",
+    "primary": "Primary",
+    "success": "Success",
+    "warning": "Warning",
+    "error": "Error",
+    "info": "Information",
+    "successText": "The setting was saved.",
+    "warningText": "The window will be resized.",
+    "errorText": "The value is out of range.",
+    "infoText": "The fix runs when DevTools is open.",
+    "spacingLabel": "Text spacing",
+    "spacing": {
+      "default": "Usual",
+      "wide": "Wide",
+      "wcag": "Minimum of WCAG 1.4.12",
+      "widest": "Widest"
+    }
+  },
+  "debug": {
+    "record": "Record the log",
+    "paused": "The log is off. Nothing is recorded.",
+    "title": "Debug log",
+    "on": "Fix enabled",
+    "off": "Fix disabled",
+    "clear": "Clear",
+    "empty": "Nothing logged yet. Open DevTools on a page and reload it."
+  },
+  "about": {
+    "source": "Source",
+    "issues": "Report an issue",
+    "privacy": "Privacy policy",
+    "madeBy": "Made by Stanislas Poisson (Zairakai)",
+    "support": "Support the stream",
+    "website": "Website",
+    "links": "Project",
+    "profiles": "Find me",
+    "footerTitle": "About the author",
+    "footerText": "Stanislas Poisson, a senior fullstack developer, builds the Zairakai ecosystem in the open and live-codes it on Twitch.",
+    "licence": "MIT licence",
+    "group": "The Zairakai group"
+  }
+}
