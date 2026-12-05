@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "DevTools berkidilende sahypanyň tertibini täzeden ýüklenenden soň bozýan Chromium säwligini düzedýär. Diňe DevTools açykka işleýär."
+  },
+  "options": {
+    "title": "Sazlamalar",
+    "enabled": "Işjeň",
+    "enabledHelp": "Giňeltmäni aýyrman düzedişi doly öçürýär.",
+    "language": "Dil",
+    "languageAuto": "Brauzeri yzarla",
+    "languageUnreviewed": "Bu terjimäni şol dilde gürleýän adam barlamady. Ýalňyşlyklar bolup biler.",
+    "languageReport": "Ýalňyşlyk barada habar ber",
+    "languageEdit": "Faýlda düzet",
+    "nudgePx": "Süýşme ölçegi (px)",
+    "nudgePxHelp": "Penjiräniň ini näçe piksele kiçeldilip dikeldilýär. Gaty kiçi bolsa käbir ulgamlar oňa üns bermeýär; gaty uly bolsa görünýär.",
+    "restoreDelayMs": "Dikeltme gijikdirmesi (ms)",
+    "restoreDelayMsHelp": "Penjiräni kiçeltmek bilen dikeltmegiň arasyndaky wagt. Gaty gysga bolsa, brauzer iki üýtgeşmäni hiç zat etmeýän birine birleşdirip biler.",
+    "reset": "Deslapky bahalary dikelt",
+    "saved": "Ýazdyryldy.",
+    "navigation": "Sazlamalaryň bölümleri",
+    "about": "Barada",
+    "aboutText": "Berkidilen DevTools gaýtadan ýüklenenden soň sahypanyň tertibini bozýan Chromium ýalňyşyny düzedýär. Wersiýa"
+  },
+  "appearance": {
+    "title": "Görnüş",
+    "help": "Reňkler, kontrast, hereket we tekst, iň gowy görmek we okamak üçin. Giňeltmäniň her sahypasy bu saýlawlara eýerýär.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Ulgamy yzarla",
+      "light": "Açyk",
+      "dark": "Gara"
+    },
+    "visionLabel": "Reňk görüşi",
+    "vision": {
+      "standard": "Standart",
+      "red-green": "Gyzyl-ýaşyl reňk körlügi",
+      "blue-yellow": "Gök-sary reňk körlügi",
+      "monochrome": "Reňksiz"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Ulgamy yzarla",
+      "standard": "Standart",
+      "high": "Ýokary"
+    },
+    "motionLabel": "Hereket",
+    "motion": {
+      "auto": "Ulgamy yzarla",
+      "reduce": "Azaldylan"
+    },
+    "scaleLabel": "Tekstiň ölçegi",
+    "previewTitle": "Öňünden görmek",
+    "previewHelp": "Sahypalar saýlawlaryňyz bilen şeýle görünýär. Her üýtgeşme şu ýerde derrew görünýär.",
+    "previewText": "Bu tekstiň ölçegini we harplaryň, sözleriň hem-de setirleriň arasyndaky aralygy bahalandyrmak üçin mysal abzas.",
+    "previewLink": "Salgy",
+    "previewPrimary": "Esasy amal",
+    "previewSecondary": "Başga amal",
+    "palette": "Reňkler",
+    "primary": "Esasy",
+    "success": "Üstünlik",
+    "warning": "Duýduryş",
+    "error": "Ýalňyşlyk",
+    "info": "Maglumat",
+    "successText": "Sazlama ýazdyryldy.",
+    "warningText": "Penjiräniň ölçegi üýtgediler.",
+    "errorText": "Baha aralykdan daşarda.",
+    "infoText": "Düzediş DevTools açykka işleýär.",
+    "spacingLabel": "Tekst aralygy",
+    "spacing": {
+      "default": "Adaty",
+      "wide": "Giň",
+      "wcag": "WCAG 1.4.12 iň pes derejesi",
+      "widest": "Iň giň"
+    }
+  },
+  "debug": {
+    "record": "Žurnaly ýazga al",
+    "paused": "Žurnal öçürilen. Hiç zat ýazylmaýar.",
+    "title": "Ýalňyşlyk düzediş žurnaly",
+    "on": "Düzediş işjeň",
+    "off": "Düzediş öçürilen",
+    "clear": "Arassala",
+    "empty": "Entek hiç zat ýazylmady. Sahypada DevTools-y açyp, sahypany gaýtadan ýükläň."
+  },
+  "about": {
+    "source": "Çeşme kody",
+    "issues": "Mesele barada habar ber",
+    "privacy": "Gizlinlik syýasaty",
+    "madeBy": "Awtory: Stanislas Poisson (Zairakai)",
+    "support": "Ýaýlymy goldaň",
+    "website": "Web sahypa",
+    "links": "Taslama",
+    "profiles": "Meni tapyň",
+    "footerTitle": "Awtor barada",
+    "footerText": "Uly fullstack işläp düzüji Stanislas Poisson Zairakai ekulgamyny açyk gurýar we Twitch-de göni kodlaýar.",
+    "licence": "MIT ygtyýarnamasy",
+    "group": "Zairakai topary"
+  }
+}

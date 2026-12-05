@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Mahkamlangan DevTools qayta yuklangandan keyin sahifa joylashuvini buzadigan Chromium xatosini tuzatadi."
+  },
+  "options": {
+    "title": "Sozlamalar",
+    "enabled": "Yoqilgan",
+    "enabledHelp": "Kengaytmani olib tashlamasdan tuzatishni butunlay o‘chiradi.",
+    "language": "Til",
+    "languageAuto": "Brauzerga ergashish",
+    "languageUnreviewed": "Bu tarjimani tilda so‘zlashuvchi shaxs tekshirmagan. Xatolar bo‘lishi mumkin.",
+    "languageReport": "Xato haqida xabar berish",
+    "languageEdit": "Faylda tuzatish",
+    "nudgePx": "Siljish o‘lchami (px)",
+    "nudgePxHelp": "Oyna kengligi necha pikselga kichraytirilib qayta tiklanadi. Juda kichik bo‘lsa, ba’zi tizimlar e’tibor bermaydi; juda katta bo‘lsa, seziladi.",
+    "restoreDelayMs": "Tiklash kechikishi (ms)",
+    "restoreDelayMsHelp": "Oynani kichraytirish va qayta tiklash orasidagi vaqt. Juda qisqa bo‘lsa, brauzer ikkala o‘zgarishni hech narsa qilmaydigan bittaga birlashtirishi mumkin.",
+    "reset": "Standart qiymatlarni tiklash",
+    "saved": "Saqlandi.",
+    "navigation": "Sozlamalar bo‘limlari",
+    "about": "Haqida",
+    "aboutText": "Biriktirilgan DevTools qayta yuklangandan so‘ng sahifa tuzilishini buzadigan Chromium xatosini tuzatadi. Versiya"
+  },
+  "appearance": {
+    "title": "Ko‘rinish",
+    "help": "Ranglar, kontrast, harakat va matn, eng yaxshi ko‘rish va o‘qish uchun. Kengaytmaning har bir sahifasi bu tanlovlarga amal qiladi.",
+    "themeLabel": "Mavzu",
+    "theme": {
+      "auto": "Tizimga ergashish",
+      "light": "Yorug‘",
+      "dark": "Qorong‘i"
+    },
+    "visionLabel": "Rang ko‘rish",
+    "vision": {
+      "standard": "Standart",
+      "red-green": "Qizil-yashil rang ko‘rligi",
+      "blue-yellow": "Ko‘k-sariq rang ko‘rligi",
+      "monochrome": "Rangsiz"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Tizimga ergashish",
+      "standard": "Standart",
+      "high": "Yuqori"
+    },
+    "motionLabel": "Harakat",
+    "motion": {
+      "auto": "Tizimga ergashish",
+      "reduce": "Kamaytirilgan"
+    },
+    "scaleLabel": "Matn o‘lchami",
+    "previewTitle": "Oldindan ko‘rish",
+    "previewHelp": "Sahifalar tanlovlaringiz bilan shunday ko‘rinadi. Har bir o‘zgarish shu yerda darhol ko‘rinadi.",
+    "previewText": "Bu matn o‘lchamini hamda harflar, so‘zlar va qatorlar orasidagi masofani baholash uchun namunaviy xatboshi.",
+    "previewLink": "Havola",
+    "previewPrimary": "Asosiy amal",
+    "previewSecondary": "Boshqa amal",
+    "palette": "Ranglar",
+    "primary": "Asosiy",
+    "success": "Muvaffaqiyat",
+    "warning": "Ogohlantirish",
+    "error": "Xato",
+    "info": "Ma’lumot",
+    "successText": "Sozlama saqlandi.",
+    "warningText": "Oyna o‘lchami o‘zgartiriladi.",
+    "errorText": "Qiymat oraliqdan tashqarida.",
+    "infoText": "Tuzatish DevTools ochiq bo‘lganda ishlaydi.",
+    "spacingLabel": "Matn oralig‘i",
+    "spacing": {
+      "default": "Odatiy",
+      "wide": "Keng",
+      "wcag": "WCAG 1.4.12 minimumi",
+      "widest": "Eng keng"
+    }
+  },
+  "debug": {
+    "record": "Jurnalni yozib borish",
+    "paused": "Jurnal o‘chirilgan. Hech narsa yozilmaydi.",
+    "title": "Nosozliklarni tuzatish jurnali",
+    "on": "Tuzatish yoqilgan",
+    "off": "Tuzatish o‘chirilgan",
+    "clear": "Tozalash",
+    "empty": "Hali hech narsa qayd etilmagan. Sahifada DevTools’ni oching va sahifani qayta yuklang."
+  },
+  "about": {
+    "source": "Manba kodi",
+    "issues": "Muammo haqida xabar berish",
+    "privacy": "Maxfiylik siyosati",
+    "madeBy": "Muallif: Stanislas Poisson (Zairakai)",
+    "support": "Translyatsiyani qo‘llab-quvvatlash",
+    "website": "Veb-sayt",
+    "links": "Loyiha",
+    "profiles": "Meni toping",
+    "footerTitle": "Muallif haqida",
+    "footerText": "Katta fullstack dasturchi Stanislas Poisson Zairakai ekotizimini ochiq qurmoqda va uni Twitch’da jonli dasturlamoqda.",
+    "licence": "MIT litsenziyasi",
+    "group": "Zairakai guruhi"
+  }
+}

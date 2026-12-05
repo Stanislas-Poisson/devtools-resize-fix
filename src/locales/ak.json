@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Ɛsiesie Chromium mfomsoɔ a DevTools a ɛbata ho no sɛe nkyekyɛmu wɔ nsɛm a wɔasan de aba akyi. Ɛyɛ adwuma bere a DevTools abue nkoaa."
+  },
+  "options": {
+    "title": "Nhyehyɛe",
+    "enabled": "Wɔasɔ so",
+    "enabledHelp": "Ɛsiw nteɛ no koraa a wɔnyi ɔkɔmɔhyɛ no mfi hɔ.",
+    "language": "Kasa",
+    "languageAuto": "Di brɔfo-nhwehwɛfoɔ no akyi",
+    "languageUnreviewed": "Obi a ɔka kasa no nhwehwɛɛ nkyerɛase yi. Ebia ɛwɔ mfomso.",
+    "languageReport": "Bɔ mfomso ho amanneɛ",
+    "languageEdit": "Yɛ no pɛ wɔ fael no mu",
+    "nudgePx": "Nsakraeɛ kɛseɛ (px)",
+    "nudgePxHelp": "Pixel dodoɔ a ɛkyɛn bere a wɔbɛtew ɔfa no mu na wɔasan de aba. Sɛ ɛyɛ ketewa dodo a, nhyehyɛeɛ binom mmu no; sɛ ɛyɛ kɛse dodo a, wohu no.",
+    "restoreDelayMs": "Sankɔ-bere akyi (ms)",
+    "restoreDelayMsHelp": "Bere a ɛda ɔfa no tetew ne ne sankɔ ntam. Sɛ ɛyɛ tiawa dodo a, brɔfo-nhwehwɛfoɔ no betumi de nsakraeɛ abien no ayɛ baako a ɛnyɛ hwee.",
+    "reset": "San de nea ɛkaa ho bɛba",
+    "saved": "Wɔakora so.",
+    "navigation": "Nhyehyɛe no mu nkyekyɛmu",
+    "about": "Ɛfa ho",
+    "aboutText": "Ɛtɔ mfomso a ɛwɔ Chromium mu a DevTools a wɔde bɔ mu sɛe nkrataa no nhyehyɛe wɔ san-kora akyi no. Nsɛso"
+  },
+  "appearance": {
+    "title": "Anim",
+    "help": "Ahosu, nsonsonoeɛ, nsɛso ne nsɛm, sɛ wobɛhunu na woakenkan yiye. Ɔfa biara a ɛwɔ ɔkɔmɔhyɛ no mu di nsɔano yi akyi.",
+    "themeLabel": "Nsɛm",
+    "theme": {
+      "auto": "Di nhyehyɛeɛ no akyi",
+      "light": "Hann",
+      "dark": "Esum"
+    },
+    "visionLabel": "Ahosu hunu",
+    "vision": {
+      "standard": "Pa",
+      "red-green": "Ahosu kɔkɔɔ-ahabammono ɛho tumi",
+      "blue-yellow": "Ahosu bruu-akokɔsradeɛ ɛho tumi",
+      "monochrome": "Ahosu biara nni hɔ"
+    },
+    "contrastLabel": "Nsonsonoeɛ",
+    "contrast": {
+      "auto": "Di nhyehyɛeɛ no akyi",
+      "standard": "Pa",
+      "high": "Soro"
+    },
+    "motionLabel": "Nsɛso",
+    "motion": {
+      "auto": "Di nhyehyɛeɛ no akyi",
+      "reduce": "Wɔatew so"
+    },
+    "scaleLabel": "Nsɛm no kɛseɛ",
+    "previewTitle": "Hwɛ kane",
+    "previewHelp": "Saa na nkrataa no te wɔ wo nhyɛsoɔ ho. Nsakraeɛ biara fi ha ntɛm ara.",
+    "previewText": "Eyi yɛ nkyekyɛmu nhwɛsoɔ, sɛ wobɛtumi atwe nsɛm no kɛseɛ ne mmeranteɛ a ɛda nkyerɛwee, nsɛmfua ne nsensanee ntam.",
+    "previewLink": "Nkitahodie",
+    "previewPrimary": "Dwumadie titiriw",
+    "previewSecondary": "Dwumadie foforɔ",
+    "palette": "Ahosu",
+    "primary": "Titiriw",
+    "success": "Nkonimdie",
+    "warning": "Kɔkɔbɔ",
+    "error": "Mfomso",
+    "info": "Nsɛm",
+    "successText": "Wɔakora nhyehyɛe no so.",
+    "warningText": "Wɔbɛsesa ɔfa no kɛseɛ.",
+    "errorText": "Boɔ no wɔ nsɛnkyerɛ no akyi.",
+    "infoText": "Nteɛ no yɛ adwuma bere a DevTools no bue.",
+    "spacingLabel": "Nsɛm no mu ntam",
+    "spacing": {
+      "default": "Daa",
+      "wide": "Trɛw",
+      "wcag": "WCAG 1.4.12 ɛ ketewa paa",
+      "widest": "Tɔtrɔtɔ paa"
+    }
+  },
+  "debug": {
+    "record": "Kyerɛw nsɛm no wɔ nwoma mu",
+    "paused": "Nwoma no mu nni biribi. Wɔnkyerɛw hwee.",
+    "title": "Mfomso nhwehwɛmu nkrataa",
+    "on": "Wɔasɔ nteɛ no so",
+    "off": "Wɔatwa nteɛ no",
+    "clear": "Pepa",
+    "empty": "Wɔnkyerɛɛ hwee ɛnnɛ. Bue DevTools wɔ nkrataa bi so na san kora so."
+  },
+  "about": {
+    "source": "Sɔhwɛ kodie",
+    "issues": "Bɔ ɔhaw ho amanneɛ",
+    "privacy": "Kokoamsɛm nhyehyɛe",
+    "madeBy": "Stanislas Poisson (Zairakai) na ɔyɛeɛ",
+    "support": "Boa stream no",
+    "website": "Ɔbosome",
+    "links": "Adwuma",
+    "profiles": "Hwehwɛ me",
+    "footerTitle": "Ɛfa kyerɛwfoɔ no ho",
+    "footerText": "Stanislas Poisson, fullstack dwumadifoɔ panin, si Zairakai nhyehyɛe no wɔ akyi na ɔkyerɛw ne kodie no tẽẽ wɔ Twitch so.",
+    "licence": "MIT kwan",
+    "group": "Zairakai kuw"
+  }
+}

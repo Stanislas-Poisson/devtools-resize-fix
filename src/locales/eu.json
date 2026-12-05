@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Chromium-en akatsa konpontzen du, DevTools ainguratuak orrialdearen diseinua hondatzen duena birkargatu ondoren."
+  },
+  "options": {
+    "title": "Ezarpenak",
+    "enabled": "Gaituta",
+    "enabledHelp": "Zuzenketa erabat desaktibatzen du, luzapena kendu gabe.",
+    "language": "Hizkuntza",
+    "languageAuto": "Jarraitu nabigatzaileari",
+    "languageUnreviewed": "Itzulpen hau ez du hizkuntza hitz egiten duen pertsona batek berrikusi. Akatsak izan ditzake.",
+    "languageReport": "Akats bat jakinarazi",
+    "languageEdit": "Zuzendu fitxategian",
+    "nudgePx": "Desplazamenduaren tamaina (px)",
+    "nudgePxHelp": "Leihoaren zabalera zenbat pixel murrizten eta berrezartzen den. Txikiegia bada, sistema batzuek ez diote kasurik egiten; handiegia bada, nabaritzen da.",
+    "restoreDelayMs": "Berrezartzeko atzerapena (ms)",
+    "restoreDelayMsHelp": "Leihoa murriztu eta berrezarri arteko denbora. Laburregia bada, nabigatzaileak bi aldaketak ezer egiten ez duen bakar batean batu ditzake.",
+    "reset": "Berrezarri balio lehenetsiak",
+    "saved": "Gordeta.",
+    "navigation": "Ezarpenen atalak",
+    "about": "Honi buruz",
+    "aboutText": "Chromiumen akats bat zuzentzen du: ainguratutako DevToolsek orri baten diseinua hausten dute birkargatu ondoren. Bertsioa"
+  },
+  "appearance": {
+    "title": "Itxura",
+    "help": "Koloreak, kontrastea, mugimendua eta testua, ahalik eta hobekien ikusi eta irakurtzeko. Luzapenaren orri guztiek aukera hauek jarraitzen dituzte.",
+    "themeLabel": "Gaia",
+    "theme": {
+      "auto": "Jarraitu sistemari",
+      "light": "Argia",
+      "dark": "Iluna"
+    },
+    "visionLabel": "Koloreen ikusmena",
+    "vision": {
+      "standard": "Estandarra",
+      "red-green": "Gorri-berde daltonismoa",
+      "blue-yellow": "Urdin-hori daltonismoa",
+      "monochrome": "Kolorerik gabe"
+    },
+    "contrastLabel": "Kontrastea",
+    "contrast": {
+      "auto": "Jarraitu sistemari",
+      "standard": "Estandarra",
+      "high": "Altua"
+    },
+    "motionLabel": "Mugimendua",
+    "motion": {
+      "auto": "Jarraitu sistemari",
+      "reduce": "Murriztua"
+    },
+    "scaleLabel": "Testuaren tamaina",
+    "previewTitle": "Aurrebista",
+    "previewHelp": "Horrela ikusten dira orriak zure aukerekin. Aldaketa guztiak hemen ikusten dira berehala.",
+    "previewText": "Hau adibide-paragrafo bat da, testuaren tamaina eta letren, hitzen eta lerroen arteko tartea baloratzeko.",
+    "previewLink": "Esteka bat",
+    "previewPrimary": "Ekintza nagusia",
+    "previewSecondary": "Beste ekintza bat",
+    "palette": "Koloreak",
+    "primary": "Nagusia",
+    "success": "Arrakasta",
+    "warning": "Abisua",
+    "error": "Errorea",
+    "info": "Informazioa",
+    "successText": "Ezarpena gorde da.",
+    "warningText": "Leihoaren tamaina aldatuko da.",
+    "errorText": "Balioa tartetik kanpo dago.",
+    "infoText": "Zuzenketak DevTools irekita dagoenean jarduten du.",
+    "spacingLabel": "Testuaren tartea",
+    "spacing": {
+      "default": "Ohikoa",
+      "wide": "Zabala",
+      "wcag": "WCAG 1.4.12ren gutxienekoa",
+      "widest": "Zabalena"
+    }
+  },
+  "debug": {
+    "record": "Erregistroa grabatu",
+    "paused": "Erregistroa desaktibatuta dago. Ez da ezer grabatzen.",
+    "title": "Arazketa-erregistroa",
+    "on": "Zuzenketa gaituta",
+    "off": "Zuzenketa desgaituta",
+    "clear": "Garbitu",
+    "empty": "Oraindik ez da ezer erregistratu. Ireki DevTools orri batean eta birkargatu."
+  },
+  "about": {
+    "source": "Iturburu-kodea",
+    "issues": "Arazo bat jakinarazi",
+    "privacy": "Pribatutasun-politika",
+    "madeBy": "Egilea: Stanislas Poisson (Zairakai)",
+    "support": "Lagundu streama",
+    "website": "Webgunea",
+    "links": "Proiektua",
+    "profiles": "Aurkitu nazazu",
+    "footerTitle": "Egileari buruz",
+    "footerText": "Stanislas Poisson, fullstack garatzaile seniorra, Zairakai ekosistema irekian eraikitzen du eta Twitch-en zuzenean programatzen du.",
+    "licence": "MIT lizentzia",
+    "group": "Zairakai taldea"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools: ምዕዋት መጠን ምስ ዝቕየር",
+    "description": "DevTools ምስ ተተኺሉ ገጽ ድሕሪ ዳግም ምጽዓን ምስ ዝበላሸ ናይ Chromium ጌጋ የስተኻኽል። DevTools ክፉት ክኸውን ከሎ ጥራይ ይሰርሕ።"
+  },
+  "options": {
+    "title": "ቅጥዕታት",
+    "enabled": "ንጡፍ",
+    "enabledHelp": "ምዕዋት ብምሉእ ዘጥፍእ፣ እቲ ቅጥዒ ከይወገደ።",
+    "language": "ቋንቋ",
+    "languageAuto": "ነቲ ብራውዘር ስዓብ",
+    "languageUnreviewed": "እዚ ትርጉም እዚ ብዝዛረብ ሰብ ኣይተረጋገጸን። ጌጋታት ክህልዎ ይኽእል።",
+    "languageReport": "ጌጋ ሸመት",
+    "languageEdit": "ኣብ ፋይል ኣስተኻኽል",
+    "nudgePx": "መጠን ምቕያር (px)",
+    "nudgePxHelp": "ወርዲ መስኮት ክንደይ ፒክሰል ተጸቢቡ ይመለስ። ዝነኣሰ እንተኾነ ገለ ስርዓታት ይሓልፍዎ፤ ዝዓቐነ እንተኾነ ይረአ።",
+    "restoreDelayMs": "ምምላስ ደንጋጽ (ms)",
+    "restoreDelayMsHelp": "ኣብ መንጎ ምንዕዓይን ምምላስን መስኮት ዘሎ ግዜ። ኣዝዩ ሓጺር እንተኾይኑ፣ ብራውዘር ነቲ ክልተ ለውጢ ዝዀነ ዘይገብር ሓደ ኣድርጉ ክሕዞ ይኽእል።",
+    "reset": "ናብ ቀዳማይ ተመለስ",
+    "saved": "ተዓቂቡ።",
+    "navigation": "ክፍልታት ቅጥዕታት",
+    "about": "ብዛዕባ",
+    "aboutText": "እቶም ዝተጣበቑ DevTools ድሕሪ ዳግም ምጽዓን ኣቀማምጣ ፍሉይ ዘበላሹ ናይ Chromium ጌጋ የስተኻኽል። ሕታም"
+  },
+  "appearance": {
+    "title": "ቅርጺ",
+    "help": "ሕብርታት፣ ንጽጽር፣ ምንቅስቓስን ጽሑፍን፣ ብዝበለጸ ክትርእይን ክትንብብን። ነፍሲ ወከፍ ገጽ ናይ ቅጥዒ እዞም ምርጫታት ይስዕብ።",
+    "themeLabel": "ዓይነት ምስሊ",
+    "theme": {
+      "auto": "ነቲ ስርዓት ስዓብ",
+      "light": "ብሩህ",
+      "dark": "ጸሊም"
+    },
+    "visionLabel": "ርእይቶ ሕብርታት",
+    "vision": {
+      "standard": "መደበኛ",
+      "red-green": "ቀይሕ-ሰማያዊ ዕውር ሕብሪ",
+      "blue-yellow": "ሰማያዊ-ቢጫ ዕውር ሕብሪ",
+      "monochrome": "ብዘይ ሕብሪ"
+    },
+    "contrastLabel": "ንጽጽር",
+    "contrast": {
+      "auto": "ነቲ ስርዓት ስዓብ",
+      "standard": "መደበኛ",
+      "high": "ልዑል"
+    },
+    "motionLabel": "ምንቅስቓስ",
+    "motion": {
+      "auto": "ነቲ ስርዓት ስዓብ",
+      "reduce": "ዝተኣኽለ"
+    },
+    "scaleLabel": "መጠን ጽሑፍ",
+    "previewTitle": "ቅድመ-ርእይቶ",
+    "previewHelp": "ምስ ምርጫታትካ ገጻት ከምዚ ይመስሉ። ነፍሲ ወከፍ ለውጢ ኣብዚ ብቀጥታ ይረአ።",
+    "previewText": "እዚ መጠን ጽሑፍን ርሕቀት ኣብ መንጎ ቊጽርታት፣ ቃላትን መስመራትን ንምዕቃን ዝኸውን ኣብነት ኣንቀጽ እዩ።",
+    "previewLink": "መላግቦ",
+    "previewPrimary": "ቀዳማይ ተግባር",
+    "previewSecondary": "ካልእ ተግባር",
+    "palette": "ሕብርታት",
+    "primary": "ቀዳማይ",
+    "success": "ዓወት",
+    "warning": "መጠንቀቕታ",
+    "error": "ጌጋ",
+    "info": "ሓበሬታ",
+    "successText": "ቅጥዒ ተዓቂቡ።",
+    "warningText": "መጠን መስኮት ክቕየር እዩ።",
+    "errorText": "ዋጋ ካብ ወሰን ወጻኢ እዩ።",
+    "infoText": "ምዕዋት DevTools ክፉት እንከሎ ይሰርሕ።",
+    "spacingLabel": "ርሕቀት ጽሑፍ",
+    "spacing": {
+      "default": "ልሙድ",
+      "wide": "ሰፊሕ",
+      "wcag": "ዝተሓተ WCAG 1.4.12",
+      "widest": "ዝሰፍሐ"
+    }
+  },
+  "debug": {
+    "record": "ሎግ መዝግብ",
+    "paused": "ሎግ ጠፊኡ እዩ። ዝኾነ ነገር ኣይምዝገብን።",
+    "title": "ምዝገባ ምርመራ ጌጋታት",
+    "on": "ምዕዋት ተኸፊቱ",
+    "off": "ምዕዋት ተዓጽዩ",
+    "clear": "ኣጽሪ",
+    "empty": "ክሳብ ሕጂ ዝተመዝገበ የለን። ኣብ ሓደ ገጽ DevTools ክፈት ከኣ ዳግም ጽዓን።"
+  },
+  "about": {
+    "source": "ምንጪ ኮድ",
+    "issues": "ጸገም ሸመት",
+    "privacy": "ፖሊሲ ብሕትውና",
+    "madeBy": "ብ Stanislas Poisson (Zairakai) ዝተሰርሐ",
+    "support": "ነቲ ዥረት ደግፍ",
+    "website": "መርበብ ሓበሬታ",
+    "links": "ፕሮጀክት",
+    "profiles": "ርኸቡኒ",
+    "footerTitle": "ብዛዕባ ደራሲ",
+    "footerText": "Stanislas Poisson፣ ልዑል fullstack ገንቢ፣ ነቲ ኢኮሲስተም Zairakai ብቕንዕና የሐንጽ ከኣ ኮዱ ብቀጥታ ኣብ Twitch ይጽሕፍ።",
+    "licence": "ፍቓድ MIT",
+    "group": "ጉጅለ Zairakai"
+  }
+}

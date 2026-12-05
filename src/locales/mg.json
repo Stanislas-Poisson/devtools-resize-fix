@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Manamboatra ny bug Chromium izay manimba ny endrik'ny pejy aorian'ny famerenana ny DevTools mifatotra."
+  },
+  "options": {
+    "title": "Fanamboarana",
+    "enabled": "Nampiasaina",
+    "enabledHelp": "Manafoana tanteraka ny fanitsiana nefa tsy manala ny fanitarana.",
+    "language": "Fiteny",
+    "languageAuto": "Araho ny mpizaha tany",
+    "languageUnreviewed": "Tsy nodinihin'ny olona mahay ny fiteny ity fandikan-teny ity. Mety ho misy fahadisoana.",
+    "languageReport": "Tatitra ny fahadisoana",
+    "languageEdit": "Anitsio ao amin'ny rakitra",
+    "nudgePx": "Habetsahan'ny fifindrana (px)",
+    "nudgePxHelp": "Pixel firy no ahena ary averina ny sakan'ny varavarankely. Raha kely loatra dia tsy raharahain'ny rafitra sasany; raha lehibe loatra dia hita.",
+    "restoreDelayMs": "Fahatarana amin'ny famerenana (ms)",
+    "restoreDelayMsHelp": "Ny fotoana eo anelanelan'ny fampihenana sy ny famerenana ny varavarankely. Raha fohy loatra dia mety hampiraisin'ny mpizaha tany ny fanovana roa ho iray tsy mamokatra na inona na inona.",
+    "reset": "Averina ny mahazatra",
+    "saved": "Voatahiry.",
+    "navigation": "Ireo fizarana amin'ny fanamboarana",
+    "about": "Momba",
+    "aboutText": "Manamboatra ny hadisoana Chromium izay manimba ny endrik'ny pejy ny DevTools voafaka aorian'ny famerenana ny pejy. Dikan-teny"
+  },
+  "appearance": {
+    "title": "Endrika",
+    "help": "Loko, fifanoherana, hetsika ary lahatsoratra, mba hahitanao sy hamakianao tsara indrindra. Araka ireto safidy ireto ny pejy rehetra amin'ny fanitarana.",
+    "themeLabel": "Lohahevitra",
+    "theme": {
+      "auto": "Araho ny rafitra",
+      "light": "Mazava",
+      "dark": "Maizina"
+    },
+    "visionLabel": "Fahitana loko",
+    "vision": {
+      "standard": "Mahazatra",
+      "red-green": "Fahajambana loko mena-maitso",
+      "blue-yellow": "Fahajambana loko manga-mavo",
+      "monochrome": "Tsy misy loko"
+    },
+    "contrastLabel": "Fifanoherana",
+    "contrast": {
+      "auto": "Araho ny rafitra",
+      "standard": "Mahazatra",
+      "high": "Avo"
+    },
+    "motionLabel": "Hetsika",
+    "motion": {
+      "auto": "Araho ny rafitra",
+      "reduce": "Nahena"
+    },
+    "scaleLabel": "Habeny ny lahatsoratra",
+    "previewTitle": "Topi-maso",
+    "previewHelp": "Toy izao ny fisehoan'ny pejy miaraka amin'ny safidinao. Hita eto avy hatrany ny fanovana rehetra.",
+    "previewText": "Ity dia fehintsoratra ohatra, hitsarana ny haben'ny lahatsoratra sy ny elanelana eo amin'ny litera, teny ary andalana.",
+    "previewLink": "Rohy",
+    "previewPrimary": "Hetsika lehibe",
+    "previewSecondary": "Hetsika hafa",
+    "palette": "Loko",
+    "primary": "Voalohany",
+    "success": "Fahombiazana",
+    "warning": "Fampitandremana",
+    "error": "Hadisoana",
+    "info": "Fampahalalana",
+    "successText": "Voatahiry ny fanamboarana.",
+    "warningText": "Hovana ny haben'ny varavarankely.",
+    "errorText": "Ny sanda dia ivelan'ny elanelana.",
+    "infoText": "Miasa ny fanitsiana rehefa misokatra ny DevTools.",
+    "spacingLabel": "Elanelan'ny lahatsoratra",
+    "spacing": {
+      "default": "Mahazatra",
+      "wide": "Malalaka",
+      "wcag": "Farafahakeliny WCAG 1.4.12",
+      "widest": "Malalaka indrindra"
+    }
+  },
+  "debug": {
+    "record": "Alefaso an-tsoratra ny log",
+    "paused": "Tsy mandeha ny log. Tsy misy voasoratra.",
+    "title": "Gazety fanitsiana hadisoana",
+    "on": "Nampiasaina ny fanitsiana",
+    "off": "Najanona ny fanitsiana",
+    "clear": "Fafao",
+    "empty": "Tsy mbola misy voasoratra. Sokafy ny DevTools amin'ny pejy iray ary avereno ny pejy."
+  },
+  "about": {
+    "source": "Kaody loharano",
+    "issues": "Tatitra olana",
+    "privacy": "Politikan'ny fiainana manokana",
+    "madeBy": "Nataon'i Stanislas Poisson (Zairakai)",
+    "support": "Tohano ny stream",
+    "website": "Tranokala",
+    "links": "Tetikasa",
+    "profiles": "Tadiavo aho",
+    "footerTitle": "Momba ny mpanoratra",
+    "footerText": "I Stanislas Poisson, mpamorona fullstack zokiolona, dia manorina ny rafitra Zairakai ampahibemaso ary mamoaka mivantana ny kaody amin'ny Twitch.",
+    "licence": "Fahazoan-dalana MIT",
+    "group": "Ny vondrona Zairakai"
+  }
+}

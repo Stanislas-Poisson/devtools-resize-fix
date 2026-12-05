@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools: 調整大小修正",
+    "description": "修復停靠的 DevTools 在頁面重新載入後破壞頁面版面的 Chromium 錯誤。僅在 DevTools 開啟時生效。"
+  },
+  "options": {
+    "title": "設定",
+    "enabled": "已啟用",
+    "enabledHelp": "完全關閉修正，但不移除擴充功能。",
+    "language": "語言",
+    "languageAuto": "跟隨瀏覽器",
+    "languageUnreviewed": "此翻譯尚未經過母語人士審閱，可能存在錯誤。",
+    "languageReport": "回報錯誤",
+    "languageEdit": "在檔案中修正",
+    "nudgePx": "位移大小（像素）",
+    "nudgePxHelp": "視窗寬度縮小並還原的像素數。太小時，部分系統會忽略；太大時則會被察覺。",
+    "restoreDelayMs": "還原延遲（毫秒）",
+    "restoreDelayMsHelp": "縮小視窗與還原視窗之間的時間。如果太短，瀏覽器可能會把兩次變更合併為一次無效的變更。",
+    "reset": "還原預設值",
+    "saved": "已儲存。",
+    "navigation": "設定區段",
+    "about": "關於",
+    "aboutText": "修正 Chromium 中的一個錯誤：停駐的 DevTools 在重新載入後會破壞頁面版面。版本"
+  },
+  "appearance": {
+    "title": "外觀",
+    "help": "顏色、對比、動態效果與文字，讓你看得更清楚、讀得更舒適。擴充功能的每個頁面都遵循這些選擇。",
+    "themeLabel": "主題",
+    "theme": {
+      "auto": "跟隨系統",
+      "light": "淺色",
+      "dark": "深色"
+    },
+    "visionLabel": "色彩感知",
+    "vision": {
+      "standard": "標準",
+      "red-green": "紅綠色盲",
+      "blue-yellow": "藍黃色盲",
+      "monochrome": "無色彩"
+    },
+    "contrastLabel": "對比",
+    "contrast": {
+      "auto": "跟隨系統",
+      "standard": "標準",
+      "high": "高"
+    },
+    "motionLabel": "動態效果",
+    "motion": {
+      "auto": "跟隨系統",
+      "reduce": "減弱"
+    },
+    "scaleLabel": "文字大小",
+    "previewTitle": "預覽",
+    "previewHelp": "頁面在你的選擇下就是這樣。每次變更都會立即顯示在這裡。",
+    "previewText": "這是一段範例文字，用來評估文字大小以及字、詞、行之間的間距。",
+    "previewLink": "連結",
+    "previewPrimary": "主要操作",
+    "previewSecondary": "其他操作",
+    "palette": "顏色",
+    "primary": "主色",
+    "success": "成功",
+    "warning": "警告",
+    "error": "錯誤",
+    "info": "資訊",
+    "successText": "設定已儲存。",
+    "warningText": "視窗大小將被變更。",
+    "errorText": "數值超出範圍。",
+    "infoText": "修正在 DevTools 開啟時生效。",
+    "spacingLabel": "文字間距",
+    "spacing": {
+      "default": "預設",
+      "wide": "寬鬆",
+      "wcag": "WCAG 1.4.12 最低值",
+      "widest": "最寬"
+    }
+  },
+  "debug": {
+    "record": "記錄日誌",
+    "paused": "日誌已關閉。不會記錄任何內容。",
+    "title": "偵錯記錄",
+    "on": "修正已開啟",
+    "off": "修正已關閉",
+    "clear": "清除",
+    "empty": "尚未記錄任何內容。請在頁面上開啟 DevTools 並重新載入。"
+  },
+  "about": {
+    "source": "原始碼",
+    "issues": "回報問題",
+    "privacy": "隱私權政策",
+    "madeBy": "作者：Stanislas Poisson (Zairakai)",
+    "support": "支持直播",
+    "website": "網站",
+    "links": "專案",
+    "profiles": "找到我",
+    "footerTitle": "關於作者",
+    "footerText": "資深 fullstack 開發者 Stanislas Poisson 公開建構 Zairakai 生態系統，並在 Twitch 上直播撰寫其程式碼。",
+    "licence": "MIT 授權",
+    "group": "Zairakai 小組"
+  }
+}

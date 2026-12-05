@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Herstel die Chromium-fout waar vasgemaakte DevTools die bladsy-uitleg ná herlaai breek. Net aktief terwyl DevTools oop is."
+  },
+  "options": {
+    "title": "Instellings",
+    "enabled": "Geaktiveer",
+    "enabledHelp": "Skakel die regstelling heeltemal af sonder om die uitbreiding te verwyder.",
+    "language": "Taal",
+    "languageAuto": "Volg die blaaier",
+    "languageUnreviewed": "Hierdie vertaling is nie deur iemand wat die taal praat nagegaan nie. Dit kan foute bevat.",
+    "languageReport": "Rapporteer 'n fout",
+    "languageEdit": "Verbeter dit in die lêer",
+    "nudgePx": "Grootte van die verskuiwing (px)",
+    "nudgePxHelp": "Met hoeveel piksels die breedte van die venster verklein en herstel word. Te klein en sommige stelsels ignoreer dit; te groot en dit is sigbaar.",
+    "restoreDelayMs": "Herstelvertraging (ms)",
+    "restoreDelayMsHelp": "Tyd tussen die verkleining en herstel van die venster. As dit te kort is, kan die blaaier die twee veranderinge saamsmelt tot een wat niks doen nie.",
+    "reset": "Herstel verstekwaardes",
+    "saved": "Gestoor.",
+    "navigation": "Afdelings van die instellings",
+    "about": "Oor",
+    "aboutText": "Regstel die Chromium-fout waar vasgemaakte DevTools die uitleg van 'n bladsy breek ná 'n herlaai. Weergawe"
+  },
+  "appearance": {
+    "title": "Voorkoms",
+    "help": "Kleure, kontras, beweging en teks, sodat u so goed as moontlik sien en lees. Elke bladsy van die uitbreiding volg hierdie keuses.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Volg die stelsel",
+      "light": "Lig",
+      "dark": "Donker"
+    },
+    "visionLabel": "Kleursig",
+    "vision": {
+      "standard": "Standaard",
+      "red-green": "Rooi-groen kleurblindheid",
+      "blue-yellow": "Blou-geel kleurblindheid",
+      "monochrome": "Geen kleur"
+    },
+    "contrastLabel": "Kontras",
+    "contrast": {
+      "auto": "Volg die stelsel",
+      "standard": "Standaard",
+      "high": "Hoog"
+    },
+    "motionLabel": "Beweging",
+    "motion": {
+      "auto": "Volg die stelsel",
+      "reduce": "Verminder"
+    },
+    "scaleLabel": "Teksgrootte",
+    "previewTitle": "Voorskou",
+    "previewHelp": "Só lyk die bladsye met u keuses. Elke verandering verskyn dadelik hier.",
+    "previewText": "Dit is 'n voorbeeldparagraaf om die teksgrootte en die spasie tussen letters, woorde en reëls te beoordeel.",
+    "previewLink": "'n Skakel",
+    "previewPrimary": "Hoofaksie",
+    "previewSecondary": "Ander aksie",
+    "palette": "Kleure",
+    "primary": "Primêr",
+    "success": "Sukses",
+    "warning": "Waarskuwing",
+    "error": "Fout",
+    "info": "Inligting",
+    "successText": "Die instelling is gestoor.",
+    "warningText": "Die grootte van die venster sal verander word.",
+    "errorText": "Die waarde is buite die reeks.",
+    "infoText": "Die regstelling werk wanneer DevTools oop is.",
+    "spacingLabel": "Teksspasiëring",
+    "spacing": {
+      "default": "Gewoon",
+      "wide": "Wyd",
+      "wcag": "Minimum van WCAG 1.4.12",
+      "widest": "Wydste"
+    }
+  },
+  "debug": {
+    "record": "Teken die joernaal op",
+    "paused": "Die joernaal is af. Niks word opgeneem nie.",
+    "title": "Ontfoutlogboek",
+    "on": "Regstelling geaktiveer",
+    "off": "Regstelling gedeaktiveer",
+    "clear": "Maak skoon",
+    "empty": "Nog niks aangeteken nie. Maak DevTools op 'n bladsy oop en laai dit weer."
+  },
+  "about": {
+    "source": "Bronkode",
+    "issues": "Rapporteer 'n probleem",
+    "privacy": "Privaatheidsbeleid",
+    "madeBy": "Gemaak deur Stanislas Poisson (Zairakai)",
+    "support": "Ondersteun die stroom",
+    "website": "Webwerf",
+    "links": "Projek",
+    "profiles": "Vind my",
+    "footerTitle": "Oor die outeur",
+    "footerText": "Stanislas Poisson, senior fullstack-ontwikkelaar, bou die Zairakai-ekosisteem openlik en programmeer dit regstreeks op Twitch.",
+    "licence": "MIT-lisensie",
+    "group": "Die Zairakai-groep"
+  }
+}

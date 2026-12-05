@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Retter Chromium-fejlen, hvor fastgjorte DevTools ødelægger sidens layout efter genindlæsning. Kun aktiv, mens DevTools er åben."
+  },
+  "options": {
+    "title": "Indstillinger",
+    "enabled": "Aktiveret",
+    "enabledHelp": "Slår rettelsen helt fra uden at fjerne udvidelsen.",
+    "language": "Sprog",
+    "languageAuto": "Følg browseren",
+    "languageUnreviewed": "Denne oversættelse er ikke kontrolleret af en person, der taler sproget. Den kan indeholde fejl.",
+    "languageReport": "Rapportér en fejl",
+    "languageEdit": "Ret i filen",
+    "nudgePx": "Forskydningens størrelse (px)",
+    "nudgePxHelp": "Hvor mange pixel vinduets bredde formindskes og gendannes med. For lidt og nogle systemer ignorerer det; for meget og det kan ses.",
+    "restoreDelayMs": "Gendannelsesforsinkelse (ms)",
+    "restoreDelayMsHelp": "Tiden mellem formindskelsen og gendannelsen af vinduet. Er den for kort, kan browseren slå de to ændringer sammen til én, der ikke gør noget.",
+    "reset": "Gendan standardværdier",
+    "saved": "Gemt.",
+    "navigation": "Afsnit i indstillingerne",
+    "about": "Om",
+    "aboutText": "Retter Chromium-fejlen, hvor fastgjorte DevTools ødelægger en sides layout efter en genindlæsning. Version"
+  },
+  "appearance": {
+    "title": "Udseende",
+    "help": "Farver, kontrast, bevægelse og tekst, så du ser og læser bedst muligt. Hver side i udvidelsen følger disse valg.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Følg systemet",
+      "light": "Lyst",
+      "dark": "Mørkt"
+    },
+    "visionLabel": "Farvesyn",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Rød-grøn farveblindhed",
+      "blue-yellow": "Blå-gul farveblindhed",
+      "monochrome": "Ingen farve"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Følg systemet",
+      "standard": "Standard",
+      "high": "Høj"
+    },
+    "motionLabel": "Bevægelse",
+    "motion": {
+      "auto": "Følg systemet",
+      "reduce": "Reduceret"
+    },
+    "scaleLabel": "Tekststørrelse",
+    "previewTitle": "Forhåndsvisning",
+    "previewHelp": "Sådan ser siderne ud med dine valg. Hver ændring vises her med det samme.",
+    "previewText": "Dette er et eksempelafsnit, så du kan vurdere tekststørrelsen og afstanden mellem bogstaver, ord og linjer.",
+    "previewLink": "Et link",
+    "previewPrimary": "Hovedhandling",
+    "previewSecondary": "Anden handling",
+    "palette": "Farver",
+    "primary": "Primær",
+    "success": "Lykkedes",
+    "warning": "Advarsel",
+    "error": "Fejl",
+    "info": "Information",
+    "successText": "Indstillingen blev gemt.",
+    "warningText": "Vinduets størrelse bliver ændret.",
+    "errorText": "Værdien er uden for intervallet.",
+    "infoText": "Rettelsen virker, når DevTools er åbne.",
+    "spacingLabel": "Tekstafstand",
+    "spacing": {
+      "default": "Almindelig",
+      "wide": "Bred",
+      "wcag": "Minimum ifølge WCAG 1.4.12",
+      "widest": "Bredest"
+    }
+  },
+  "debug": {
+    "record": "Optag loggen",
+    "paused": "Loggen er slået fra. Intet bliver optaget.",
+    "title": "Fejlfindingslog",
+    "on": "Rettelse aktiveret",
+    "off": "Rettelse deaktiveret",
+    "clear": "Ryd",
+    "empty": "Intet logget endnu. Åbn DevTools på en side, og genindlæs den."
+  },
+  "about": {
+    "source": "Kildekode",
+    "issues": "Rapportér et problem",
+    "privacy": "Privatlivspolitik",
+    "madeBy": "Lavet af Stanislas Poisson (Zairakai)",
+    "support": "Støt streamen",
+    "website": "Websted",
+    "links": "Projekt",
+    "profiles": "Find mig",
+    "footerTitle": "Om skaberen",
+    "footerText": "Stanislas Poisson, senior fullstack-udvikler, bygger Zairakai-økosystemet åbent og koder det live på Twitch.",
+    "licence": "MIT-licens",
+    "group": "Zairakai-gruppen"
+  }
+}

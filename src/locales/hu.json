@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Javítja a Chromium hibáját, amikor a rögzített DevTools újratöltés után szétzilálja az oldal elrendezését."
+  },
+  "options": {
+    "title": "Beállítások",
+    "enabled": "Bekapcsolva",
+    "enabledHelp": "Teljesen kikapcsolja a javítást a bővítmény eltávolítása nélkül.",
+    "language": "Nyelv",
+    "languageAuto": "A böngészőt követi",
+    "languageUnreviewed": "Ezt a fordítást nem ellenőrizte olyan személy, aki beszéli a nyelvet. Hibákat tartalmazhat.",
+    "languageReport": "Hiba jelentése",
+    "languageEdit": "Javítás a fájlban",
+    "nudgePx": "Eltolás mérete (px)",
+    "nudgePxHelp": "Hány képponttal csökken, majd áll vissza az ablak szélessége. Túl kicsi értéknél egyes rendszerek figyelmen kívül hagyják; túl nagynál látható.",
+    "restoreDelayMs": "Visszaállítás késleltetése (ms)",
+    "restoreDelayMsHelp": "A csökkentés és az ablak visszaállítása között eltelt idő. Ha túl rövid, a böngésző a két változtatást egyetlen, semmit sem csináló változtatássá vonhatja össze.",
+    "reset": "Alapértékek visszaállítása",
+    "saved": "Mentve.",
+    "navigation": "A beállítások részei",
+    "about": "Névjegy",
+    "aboutText": "Kijavítja azt a Chromium-hibát, amelynél a dokkolt DevTools újratöltés után tönkreteszi az oldal elrendezését. Verzió"
+  },
+  "appearance": {
+    "title": "Megjelenés",
+    "help": "Színek, kontraszt, mozgás és szöveg, hogy a lehető legjobban láss és olvass. A bővítmény minden oldala követi ezeket a választásokat.",
+    "themeLabel": "Téma",
+    "theme": {
+      "auto": "A rendszert követi",
+      "light": "Világos",
+      "dark": "Sötét"
+    },
+    "visionLabel": "Színlátás",
+    "vision": {
+      "standard": "Alapértelmezett",
+      "red-green": "Piros-zöld színtévesztés",
+      "blue-yellow": "Kék-sárga színtévesztés",
+      "monochrome": "Szín nélkül"
+    },
+    "contrastLabel": "Kontraszt",
+    "contrast": {
+      "auto": "A rendszert követi",
+      "standard": "Alapértelmezett",
+      "high": "Magas"
+    },
+    "motionLabel": "Mozgás",
+    "motion": {
+      "auto": "A rendszert követi",
+      "reduce": "Csökkentett"
+    },
+    "scaleLabel": "Szövegméret",
+    "previewTitle": "Előnézet",
+    "previewHelp": "Így néznek ki az oldalak a választásaiddal. Minden változás azonnal látszik itt.",
+    "previewText": "Ez egy példaszöveg, amelyen megítélheted a szövegméretet, valamint a betűk, a szavak és a sorok közti távolságot.",
+    "previewLink": "Egy hivatkozás",
+    "previewPrimary": "Fő művelet",
+    "previewSecondary": "Másik művelet",
+    "palette": "Színek",
+    "primary": "Elsődleges",
+    "success": "Siker",
+    "warning": "Figyelmeztetés",
+    "error": "Hiba",
+    "info": "Információ",
+    "successText": "A beállítás mentve.",
+    "warningText": "Az ablak átméretezésre kerül.",
+    "errorText": "Az érték a tartományon kívül esik.",
+    "infoText": "A javítás akkor működik, ha a DevTools nyitva van.",
+    "spacingLabel": "Szövegköz",
+    "spacing": {
+      "default": "Szokásos",
+      "wide": "Széles",
+      "wcag": "A WCAG 1.4.12 minimuma",
+      "widest": "Legszélesebb"
+    }
+  },
+  "debug": {
+    "record": "Napló rögzítése",
+    "paused": "A napló ki van kapcsolva. Semmi sem kerül rögzítésre.",
+    "title": "Hibakeresési napló",
+    "on": "Javítás bekapcsolva",
+    "off": "Javítás kikapcsolva",
+    "clear": "Törlés",
+    "empty": "Még nincs semmi naplózva. Nyisd meg a DevToolst egy oldalon, és töltsd újra."
+  },
+  "about": {
+    "source": "Forráskód",
+    "issues": "Probléma jelentése",
+    "privacy": "Adatvédelmi irányelvek",
+    "madeBy": "Készítette: Stanislas Poisson (Zairakai)",
+    "support": "A stream támogatása",
+    "website": "Weboldal",
+    "links": "Projekt",
+    "profiles": "Itt találsz meg",
+    "footerTitle": "A szerzőről",
+    "footerText": "Stanislas Poisson, senior fullstack fejlesztő, nyíltan építi a Zairakai ökoszisztémát, és élőben programozza a Twitch-en.",
+    "licence": "MIT-licenc",
+    "group": "A Zairakai csoport"
+  }
+}

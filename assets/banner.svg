@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<defs><linearGradient id="bn-devtools-resize-fix" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10245A"/><stop offset="1" stop-color="#08122F"/></linearGradient><clipPath id="rc-devtools-resize-fix"><rect width="1280" height="640" rx="32"/></clipPath></defs>
+<g clip-path="url(#rc-devtools-resize-fix)">
+<rect width="1280" height="640" fill="url(#bn-devtools-resize-fix)"/>
+<ellipse cx="640" cy="-200" rx="900" ry="320" fill="#FFFFFF" fill-opacity=".09"/>
+<g transform="matrix(0.5,0,0,0.5,120,160)">
+<defs><linearGradient id="bg-devtools-resize-fix" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient><clipPath id="clip-devtools-resize-fix"><path d="M512,112C512,50 462,0 400,0H112C50,0 0,50 0,112V400C0,462 50,512 112,512H400C462,512 512,462 512,400Z"/></clipPath></defs>
+<path d="M512,112C512,50 462,0 400,0H112C50,0 0,50 0,112V400C0,462 50,512 112,512H400C462,512 512,462 512,400Z" fill="url(#bg-devtools-resize-fix)"/>
+<g clip-path="url(#clip-devtools-resize-fix)"><ellipse cx="256" cy="-120" rx="380" ry="260" fill="#FFFFFF" fill-opacity=".10"/></g>
+<path d="M512,112C512,50 462,0 400,0H112C50,0 0,50 0,112V400C0,462 50,512 112,512H400C462,512 512,462 512,400Z" fill="none" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="4" transform="translate(2 2) scale(.992)"/>
+<rect x="64" y="64" width="384" height="398" rx="96" fill="#000000" fill-opacity=".14"/>
+<rect x="64" y="64" width="384" height="384" rx="96" fill="#FFFFFF" fill-opacity=".20" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="3"/>
+<g transform="translate(256 256) scale(0.7310) translate(-256.0 -220.0)"><g fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+<rect x="96" y="110" width="320" height="220" rx="28" />
+<path d="M330,110L330,330" />
+</g>
+<g fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".6">
+<path d="M150,220L286,220M190,180L150,220L190,260M246,180L286,220L246,260" />
+</g>
+</g>
+</g>
+<text x="440" y="270" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-weight="700" font-size="64" fill="#FFFFFF">DevTools Resize Fix</text>
+<text x="444" y="340" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="30" fill="#FFFFFF" fill-opacity=".85">A Chromium extension that fixes the page</text>
+<text x="444" y="380" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="30" fill="#FFFFFF" fill-opacity=".85">layout left wrong after a reload while DevTools</text>
+<text x="444" y="420" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="30" fill="#FFFFFF" fill-opacity=".85">is docked, by nudging the window.</text>
+<rect x="120" y="458" width="180" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="210" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">DevTools</text>
+<rect x="316" y="458" width="180" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="406" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">Chromium</text>
+<rect x="512" y="458" width="319" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="671.5" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">Browser extension</text>
+<rect x="847" y="458" width="164" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="929" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">Bug fix</text>
+</g>
+<rect x="2" y="2" width="1276" height="636" rx="30" fill="none" stroke="#94A3B8" stroke-opacity=".55" stroke-width="4"/>
+</svg>

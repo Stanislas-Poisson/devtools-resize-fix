@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Inogadzirisa dambudziko reChromium apo DevTools yakasungirirwa inoparadza kurongeka kwepeji mushure mekuload zvakare."
+  },
+  "options": {
+    "title": "Masetingi",
+    "enabled": "Yakadzikwa",
+    "enabledHelp": "Inodzima chigadziriso zvachose pasina kubvisa chiwedzero.",
+    "language": "Mutauro",
+    "languageAuto": "Tevera brauza",
+    "languageUnreviewed": "Shanduro iyi haina kutarisirwa nemunhu anotaura mutauro uyu. Inogona kunge ine mhosva.",
+    "languageReport": "Ratidza kukanganisa",
+    "languageEdit": "Chigadzirise mufaera",
+    "nudgePx": "Kukura kwekuchinjisa (px)",
+    "nudgePxHelp": "Mapikseli mangani upamhi hwewindo hunoderedzwa uye hunodzoserwa. Kudiki zvakanyanya uye mamwe masisitimu anozvirega; kukuru zvakanyanya uye kunoonekwa.",
+    "restoreDelayMs": "Kunonoka kudzorera (ms)",
+    "restoreDelayMsHelp": "Nguva iri pakati pekuderedza nekudzorera windo. Kana ichipfupika zvakanyanya, brauza inogona kubatanidza shanduko mbiri kuita imwe isingaite chinhu.",
+    "reset": "Dzorera zvakagadzirwa",
+    "saved": "Yachengetwa.",
+    "navigation": "Zvikamu zvemasetingi",
+    "about": "Nezve",
+    "aboutText": "Inogadzirisa dambudziko reChromium apo DevTools yakasungirirwa inoparadza chimiro chepeji mushure mekuiloda zvakare. Vhezheni"
+  },
+  "appearance": {
+    "title": "Kuonekwa",
+    "help": "Mavara, musiyano wechiedza, kufamba nezvinyorwa, kuti uone uye uverenge zvakanaka. Peji rimwe nerimwe rechiwedzero rinotevera sarudzo idzi.",
+    "themeLabel": "Dingindira",
+    "theme": {
+      "auto": "Tevera sisitimu",
+      "light": "Rinopenya",
+      "dark": "Rima"
+    },
+    "visionLabel": "Kuona mavara",
+    "vision": {
+      "standard": "Zvakajairika",
+      "red-green": "Kuoma kuona mavara tsvuku-girini",
+      "blue-yellow": "Kuoma kuona mavara bhuruu-yero",
+      "monochrome": "Pasina ruvara"
+    },
+    "contrastLabel": "Musiyano wechiedza",
+    "contrast": {
+      "auto": "Tevera sisitimu",
+      "standard": "Zvakajairika",
+      "high": "Wepamusoro"
+    },
+    "motionLabel": "Kufamba",
+    "motion": {
+      "auto": "Tevera sisitimu",
+      "reduce": "Kwakaderedzwa"
+    },
+    "scaleLabel": "Kukura kwezvinyorwa",
+    "previewTitle": "Kutarisa kwekutanga",
+    "previewHelp": "Izvi ndizvo zvinoitika mapeji nesarudzo dzako. Shanduko imwe neimwe inoonekwa pano ipapo.",
+    "previewText": "Ichi ndicho chikamu chekuenzanisira, chekuongorora kukura kwezvinyorwa nenzvimbo iri pakati pemavara, mazwi nemitsara.",
+    "previewLink": "Chinongedzo",
+    "previewPrimary": "Basa guru",
+    "previewSecondary": "Rimwe basa",
+    "palette": "Mavara",
+    "primary": "Epakutanga",
+    "success": "Kubudirira",
+    "warning": "Yambiro",
+    "error": "Kukanganisa",
+    "info": "Ruzivo",
+    "successText": "Setingi yachengetwa.",
+    "warningText": "Kukura kwewindo kuchachinjwa.",
+    "errorText": "Kukosha kuri kunze kwerukoko.",
+    "infoText": "Chigadziriso chinoshanda apo DevTools yakazaruka.",
+    "spacingLabel": "Nzvimbo yezvinyorwa",
+    "spacing": {
+      "default": "Yakajairika",
+      "wide": "Yakafara",
+      "wcag": "Shoma yeWCAG 1.4.12",
+      "widest": "Yakafara kupfuura dzose"
+    }
+  },
+  "debug": {
+    "record": "Nyora log",
+    "paused": "Log yakadzimwa. Hapana chinonyorwa.",
+    "title": "Rekodhi yekugadzirisa",
+    "on": "Chigadziriso chakadzikwa",
+    "off": "Chigadziriso chakadzimwa",
+    "clear": "Bvisa",
+    "empty": "Hapana chakanyorwa parizvino. Vhura DevTools papeji uye uiloda zvakare."
+  },
+  "about": {
+    "source": "Kodhi yemuvhiri",
+    "issues": "Ratidza dambudziko",
+    "privacy": "Mutemo wekuvanzika",
+    "madeBy": "Yakagadzirwa naStanislas Poisson (Zairakai)",
+    "support": "Tsigira stream",
+    "website": "Webhusaiti",
+    "links": "Purojekiti",
+    "profiles": "Ndiwanei",
+    "footerTitle": "Nezve munyori",
+    "footerText": "Stanislas Poisson, mugadziri wefullstack mukuru, anovaka nzira yeZairakai pachena uye anoinyora zvakananga paTwitch.",
+    "licence": "Rezinesi yeMIT",
+    "group": "Boka reZairakai"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Gisulbad ang Chromium bug diin gibungkag sa docked DevTools ang layout sa panid human sa reload."
+  },
+  "options": {
+    "title": "Mga setting",
+    "enabled": "Gipaandar",
+    "enabledHelp": "Hingpit nga gipalong ang pag-ayo nga wala tangtanga ang extension.",
+    "language": "Pinulongan",
+    "languageAuto": "Sunda ang browser",
+    "languageUnreviewed": "Kini nga hubad wala gisusi sa tawo nga nagsulti sa pinulongan. Mahimong adunay mga sayop.",
+    "languageReport": "Isumbong ang sayop",
+    "languageEdit": "Ayuha sa file",
+    "nudgePx": "Gidak-on sa pagbalhin (px)",
+    "nudgePxHelp": "Pila ka pixel ang pagpamenos ug pagpahiuli sa gilapdon sa bintana. Kung gamay kaayo, dili ibaliwala sa ubang sistema; kung dako kaayo, makita kini.",
+    "restoreDelayMs": "Paglangan sa pagpahiuli (ms)",
+    "restoreDelayMsHelp": "Ang oras tali sa pagpamenos ug pagpahiuli sa bintana. Kung mubo kaayo, mahimong ipundok sa browser ang duha ka kausaban ngadto sa usa nga walay buhaton.",
+    "reset": "I-reset sa mga default",
+    "saved": "Natipigan.",
+    "navigation": "Mga seksyon sa mga setting",
+    "about": "Mahitungod",
+    "aboutText": "Giayo ang bug sa Chromium diin gisamok sa naka-dock nga DevTools ang laraw sa panid human sa pag-reload. Bersyon"
+  },
+  "appearance": {
+    "title": "Hitsura",
+    "help": "Mga kolor, contrast, lihok, ug teksto, aron makakita ug makabasa ka sa labing maayo. Gisunod sa matag panid sa extension kining mga pilion.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Sunda ang sistema",
+      "light": "Hayag",
+      "dark": "Itom"
+    },
+    "visionLabel": "Panan-aw sa kolor",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Pula-berde nga pagkabuta sa kolor",
+      "blue-yellow": "Asul-dalag nga pagkabuta sa kolor",
+      "monochrome": "Walay kolor"
+    },
+    "contrastLabel": "Contrast",
+    "contrast": {
+      "auto": "Sunda ang sistema",
+      "standard": "Standard",
+      "high": "Taas"
+    },
+    "motionLabel": "Lihok",
+    "motion": {
+      "auto": "Sunda ang sistema",
+      "reduce": "Gipamenos"
+    },
+    "scaleLabel": "Gidak-on sa teksto",
+    "previewTitle": "Preview",
+    "previewHelp": "Mao kini ang hitsura sa mga panid sa imong mga pilion. Makita dayon dinhi ang matag kausaban.",
+    "previewText": "Kini usa ka sample nga paragraph aron tagdon ang gidak-on sa teksto ug ang gintang tali sa mga letra, pulong, ug linya.",
+    "previewLink": "Usa ka link",
+    "previewPrimary": "Panguna nga aksyon",
+    "previewSecondary": "Laing aksyon",
+    "palette": "Mga kolor",
+    "primary": "Panguna",
+    "success": "Malampuson",
+    "warning": "Pasidaan",
+    "error": "Sayop",
+    "info": "Impormasyon",
+    "successText": "Natipigan ang setting.",
+    "warningText": "Usbon ang gidak-on sa bintana.",
+    "errorText": "Ang bili naa sa gawas sa sakup.",
+    "infoText": "Molihok ang pag-ayo kung bukas ang DevTools.",
+    "spacingLabel": "Gintang sa teksto",
+    "spacing": {
+      "default": "Naandan",
+      "wide": "Lapad",
+      "wcag": "Minimum sa WCAG 1.4.12",
+      "widest": "Pinakalapad"
+    }
+  },
+  "debug": {
+    "record": "I-record ang log",
+    "paused": "Gipalong ang log. Walay narekord.",
+    "title": "Debug log",
+    "on": "Gipaandar ang pag-ayo",
+    "off": "Gipalong ang pag-ayo",
+    "clear": "Papasa",
+    "empty": "Wala pay natala. Ablihi ang DevTools sa usa ka panid ug i-reload kini."
+  },
+  "about": {
+    "source": "Source code",
+    "issues": "Isumbong ang problema",
+    "privacy": "Palisiya sa pagkapribado",
+    "madeBy": "Gihimo ni Stanislas Poisson (Zairakai)",
+    "support": "Suportahi ang stream",
+    "website": "Website",
+    "links": "Proyekto",
+    "profiles": "Pangitaa ko",
+    "footerTitle": "Mahitungod sa tagsulat",
+    "footerText": "Si Stanislas Poisson, senior fullstack developer, nagtukod sa ecosystem sa Zairakai nga dayag ug live niya kining gi-code sa Twitch.",
+    "licence": "Lisensya sa MIT",
+    "group": "Ang grupo sa Zairakai"
+  }
+}

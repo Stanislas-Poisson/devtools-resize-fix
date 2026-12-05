@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools: ispravka promene veličine",
+    "description": "Ispravlja grešku u Chromium-u zbog koje zakačeni DevTools kvari raspored stranice poslije ponovnog učitavanja."
+  },
+  "options": {
+    "title": "Podešavanja",
+    "enabled": "Uključeno",
+    "enabledHelp": "Potpuno isključuje ispravku bez uklanjanja proširenja.",
+    "language": "Jezik",
+    "languageAuto": "Prati pregledač",
+    "languageUnreviewed": "Ovaj prevod nije proverila osoba koja govori jezik. Može sadržati greške.",
+    "languageReport": "Prijavi grešku",
+    "languageEdit": "Ispravi u datoteci",
+    "nudgePx": "Veličina pomeranja (piks.)",
+    "nudgePxHelp": "Za koliko piksela se smanjuje i vraća širina prozora. Premalo i neki sistemi to zanemaruju; previše i primećuje se.",
+    "restoreDelayMs": "Odlaganje vraćanja (ms)",
+    "restoreDelayMsHelp": "Vreme između smanjivanja i vraćanja prozora. Ako je prekratko, pregledač može spojiti obe promene u jednu koja ništa ne radi.",
+    "reset": "Vrati na podrazumevane vrednosti",
+    "saved": "Sačuvano.",
+    "navigation": "Delovi podešavanja",
+    "about": "O proširenju",
+    "aboutText": "Ispravlja grešku u Chromium-u zbog koje zakačeni DevTools kvari raspored stranice nakon ponovnog učitavanja. Verzija"
+  },
+  "appearance": {
+    "title": "Izgled",
+    "help": "Boje, kontrast, kretanje i tekst, da biste videli i čitali što bolje. Svaka stranica proširenja prati ove izbore.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Prati sistem",
+      "light": "Svetla",
+      "dark": "Tamna"
+    },
+    "visionLabel": "Vid boja",
+    "vision": {
+      "standard": "Standardno",
+      "red-green": "Daltonizam crveno-zeleno",
+      "blue-yellow": "Daltonizam plavo-žuto",
+      "monochrome": "Bez boje"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Prati sistem",
+      "standard": "Standardan",
+      "high": "Visok"
+    },
+    "motionLabel": "Kretanje",
+    "motion": {
+      "auto": "Prati sistem",
+      "reduce": "Smanjeno"
+    },
+    "scaleLabel": "Veličina teksta",
+    "previewTitle": "Pregled",
+    "previewHelp": "Ovako stranice izgledaju sa vašim izborima. Svaka promena se ovde vidi odmah.",
+    "previewText": "Ovo je primerni pasus za procenu veličine teksta i razmaka između slova, reči i redova.",
+    "previewLink": "Veza",
+    "previewPrimary": "Glavna radnja",
+    "previewSecondary": "Druga radnja",
+    "palette": "Boje",
+    "primary": "Osnovna",
+    "success": "Uspeh",
+    "warning": "Upozorenje",
+    "error": "Greška",
+    "info": "Informacija",
+    "successText": "Podešavanje je sačuvano.",
+    "warningText": "Veličina prozora će biti promenjena.",
+    "errorText": "Vrednost je van opsega.",
+    "infoText": "Ispravka radi kada je DevTools otvoren.",
+    "spacingLabel": "Razmak u tekstu",
+    "spacing": {
+      "default": "Uobičajeno",
+      "wide": "Široko",
+      "wcag": "Minimum prema WCAG 1.4.12",
+      "widest": "Najšire"
+    }
+  },
+  "debug": {
+    "record": "Bilježi dnevnik",
+    "paused": "Dnevnik je isključen. Ništa se ne bilježi.",
+    "title": "Dnevnik otklanjanja grešaka",
+    "on": "Ispravka uključena",
+    "off": "Ispravka isključena",
+    "clear": "Obriši",
+    "empty": "Još ništa nije zabeleženo. Otvorite DevTools na stranici i ponovo je učitajte."
+  },
+  "about": {
+    "source": "Izvorni kod",
+    "issues": "Prijavi problem",
+    "privacy": "Politika privatnosti",
+    "madeBy": "Autor: Stanislas Poisson (Zairakai)",
+    "support": "Podrži strim",
+    "website": "Veb-sajt",
+    "links": "Projekat",
+    "profiles": "Gde me možete naći",
+    "footerTitle": "O autoru",
+    "footerText": "Stanislas Poisson, stariji fullstack programer, otvoreno gradi ekosistem Zairakai i piše njegov kod uživo na Twitch-u.",
+    "licence": "MIT licenca",
+    "group": "Grupa Zairakai"
+  }
+}

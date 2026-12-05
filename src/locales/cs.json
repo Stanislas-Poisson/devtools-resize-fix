@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Opravuje chybu Chromia, kdy ukotvené DevTools po obnovení rozbijí rozložení stránky. Aktivní jen při otevřených DevTools."
+  },
+  "options": {
+    "title": "Nastavení",
+    "enabled": "Zapnuto",
+    "enabledHelp": "Zcela vypne opravu bez odebrání rozšíření.",
+    "language": "Jazyk",
+    "languageAuto": "Podle prohlížeče",
+    "languageUnreviewed": "Tento překlad nezkontrolovala osoba, která daný jazyk ovládá. Může obsahovat chyby.",
+    "languageReport": "Nahlásit chybu",
+    "languageEdit": "Opravit v souboru",
+    "nudgePx": "Velikost posunu (px)",
+    "nudgePxHelp": "O kolik pixelů se šířka okna zmenší a obnoví. Příliš malá a některé systémy ji ignorují; příliš velká a je vidět.",
+    "restoreDelayMs": "Zpoždění obnovení (ms)",
+    "restoreDelayMsHelp": "Doba mezi zmenšením a obnovením okna. Je-li příliš krátká, může prohlížeč obě změny sloučit v jednu, která nic neudělá.",
+    "reset": "Obnovit výchozí hodnoty",
+    "saved": "Uloženo.",
+    "navigation": "Části nastavení",
+    "about": "O rozšíření",
+    "aboutText": "Opravuje chybu Chromia, kvůli níž ukotvené DevTools po opětovném načtení rozbijí vzhled stránky. Verze"
+  },
+  "appearance": {
+    "title": "Vzhled",
+    "help": "Barvy, kontrast, pohyb a text, abyste viděli a četli co nejlépe. Každá stránka rozšíření se řídí těmito volbami.",
+    "themeLabel": "Motiv",
+    "theme": {
+      "auto": "Podle systému",
+      "light": "Světlý",
+      "dark": "Tmavý"
+    },
+    "visionLabel": "Vnímání barev",
+    "vision": {
+      "standard": "Standardní",
+      "red-green": "Barvoslepost červená-zelená",
+      "blue-yellow": "Barvoslepost modrá-žlutá",
+      "monochrome": "Bez barev"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Podle systému",
+      "standard": "Standardní",
+      "high": "Vysoký"
+    },
+    "motionLabel": "Pohyb",
+    "motion": {
+      "auto": "Podle systému",
+      "reduce": "Omezený"
+    },
+    "scaleLabel": "Velikost textu",
+    "previewTitle": "Náhled",
+    "previewHelp": "Takto vypadají stránky s vašimi volbami. Každá změna se zde projeví hned.",
+    "previewText": "Toto je ukázkový odstavec, podle kterého posoudíte velikost textu a mezery mezi písmeny, slovy a řádky.",
+    "previewLink": "Odkaz",
+    "previewPrimary": "Hlavní akce",
+    "previewSecondary": "Jiná akce",
+    "palette": "Barvy",
+    "primary": "Hlavní",
+    "success": "Úspěch",
+    "warning": "Upozornění",
+    "error": "Chyba",
+    "info": "Informace",
+    "successText": "Nastavení bylo uloženo.",
+    "warningText": "Velikost okna se změní.",
+    "errorText": "Hodnota je mimo rozsah.",
+    "infoText": "Oprava funguje, když jsou DevTools otevřené.",
+    "spacingLabel": "Mezery v textu",
+    "spacing": {
+      "default": "Obvyklé",
+      "wide": "Široké",
+      "wcag": "Minimum podle WCAG 1.4.12",
+      "widest": "Nejširší"
+    }
+  },
+  "debug": {
+    "record": "Zaznamenávat protokol",
+    "paused": "Protokol je vypnutý. Nic se nezaznamenává.",
+    "title": "Ladicí záznam",
+    "on": "Oprava zapnuta",
+    "off": "Oprava vypnuta",
+    "clear": "Vymazat",
+    "empty": "Zatím nic nezaznamenáno. Otevřete DevTools na stránce a načtěte ji znovu."
+  },
+  "about": {
+    "source": "Zdrojový kód",
+    "issues": "Nahlásit problém",
+    "privacy": "Zásady ochrany osobních údajů",
+    "madeBy": "Autor: Stanislas Poisson (Zairakai)",
+    "support": "Podpořit stream",
+    "website": "Web",
+    "links": "Projekt",
+    "profiles": "Najdete mě",
+    "footerTitle": "O autorovi",
+    "footerText": "Stanislas Poisson, senior fullstack vývojář, buduje ekosystém Zairakai veřejně a programuje ho živě na Twitchi.",
+    "licence": "Licence MIT",
+    "group": "Skupina Zairakai"
+  }
+}

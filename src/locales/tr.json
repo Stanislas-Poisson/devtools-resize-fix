@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Yerleştirilmiş DevTools'un yeniden yüklemeden sonra sayfa düzenini bozduğu Chromium hatasını düzeltir."
+  },
+  "options": {
+    "title": "Ayarlar",
+    "enabled": "Etkin",
+    "enabledHelp": "Uzantıyı kaldırmadan düzeltmeyi tamamen kapatır.",
+    "language": "Dil",
+    "languageAuto": "Tarayıcıyı izle",
+    "languageUnreviewed": "Bu çeviri, dili konuşan bir kişi tarafından kontrol edilmedi. Hatalar içerebilir.",
+    "languageReport": "Hata bildir",
+    "languageEdit": "Dosyada düzelt",
+    "nudgePx": "Kaydırma boyutu (px)",
+    "nudgePxHelp": "Pencere genişliğinin kaç piksel küçültülüp geri yüklendiği. Çok küçükse bazı sistemler yok sayar; çok büyükse fark edilir.",
+    "restoreDelayMs": "Geri yükleme gecikmesi (ms)",
+    "restoreDelayMsHelp": "Pencerenin küçültülmesi ile geri yüklenmesi arasındaki süre. Çok kısaysa tarayıcı iki değişikliği hiçbir şey yapmayan tek bir değişiklikte birleştirebilir.",
+    "reset": "Varsayılanlara sıfırla",
+    "saved": "Kaydedildi.",
+    "navigation": "Ayar bölümleri",
+    "about": "Hakkında",
+    "aboutText": "Takılı DevTools'un yeniden yüklemeden sonra sayfanın düzenini bozduğu Chromium hatasını düzeltir. Sürüm"
+  },
+  "appearance": {
+    "title": "Görünüm",
+    "help": "Renkler, kontrast, hareket ve metin; en iyi şekilde görmeniz ve okumanız için. Uzantının her sayfası bu seçimleri izler.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Sistemi izle",
+      "light": "Açık",
+      "dark": "Koyu"
+    },
+    "visionLabel": "Renk görme",
+    "vision": {
+      "standard": "Standart",
+      "red-green": "Kırmızı-yeşil renk körlüğü",
+      "blue-yellow": "Mavi-sarı renk körlüğü",
+      "monochrome": "Renksiz"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Sistemi izle",
+      "standard": "Standart",
+      "high": "Yüksek"
+    },
+    "motionLabel": "Hareket",
+    "motion": {
+      "auto": "Sistemi izle",
+      "reduce": "Azaltılmış"
+    },
+    "scaleLabel": "Metin boyutu",
+    "previewTitle": "Önizleme",
+    "previewHelp": "Sayfalar seçimlerinizle böyle görünür. Her değişiklik burada hemen görünür.",
+    "previewText": "Bu, metin boyutunu ve harfler, sözcükler ve satırlar arasındaki boşluğu değerlendirmek için örnek bir paragraftır.",
+    "previewLink": "Bir bağlantı",
+    "previewPrimary": "Ana eylem",
+    "previewSecondary": "Diğer eylem",
+    "palette": "Renkler",
+    "primary": "Birincil",
+    "success": "Başarılı",
+    "warning": "Uyarı",
+    "error": "Hata",
+    "info": "Bilgi",
+    "successText": "Ayar kaydedildi.",
+    "warningText": "Pencerenin boyutu değiştirilecek.",
+    "errorText": "Değer aralığın dışında.",
+    "infoText": "Düzeltme, DevTools açıkken çalışır.",
+    "spacingLabel": "Metin aralığı",
+    "spacing": {
+      "default": "Olağan",
+      "wide": "Geniş",
+      "wcag": "WCAG 1.4.12 alt sınırı",
+      "widest": "En geniş"
+    }
+  },
+  "debug": {
+    "record": "Günlüğü kaydet",
+    "paused": "Günlük kapalı. Hiçbir şey kaydedilmiyor.",
+    "title": "Hata ayıklama günlüğü",
+    "on": "Düzeltme etkin",
+    "off": "Düzeltme devre dışı",
+    "clear": "Temizle",
+    "empty": "Henüz hiçbir şey kaydedilmedi. Bir sayfada DevTools'u açın ve sayfayı yeniden yükleyin."
+  },
+  "about": {
+    "source": "Kaynak kodu",
+    "issues": "Sorun bildir",
+    "privacy": "Gizlilik politikası",
+    "madeBy": "Yapan: Stanislas Poisson (Zairakai)",
+    "support": "Yayını destekle",
+    "website": "Web sitesi",
+    "links": "Proje",
+    "profiles": "Beni bulun",
+    "footerTitle": "Yazar hakkında",
+    "footerText": "Kıdemli fullstack geliştirici Stanislas Poisson, Zairakai ekosistemini açık olarak geliştiriyor ve Twitch'te canlı kodluyor.",
+    "licence": "MIT lisansı",
+    "group": "Zairakai grubu"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Riparas la Chromium-eraron, kie fiksitaj DevTools rompas la aranĝon de paĝo post reŝargo. Aktiva nur dum DevTools estas malfermita."
+  },
+  "options": {
+    "title": "Agordoj",
+    "enabled": "Ŝaltita",
+    "enabledHelp": "Tute malŝaltas la korekton sen forigi la etendaĵon.",
+    "language": "Lingvo",
+    "languageAuto": "Sekvi la retumilon",
+    "languageUnreviewed": "Ĉi tiun tradukon ne kontrolis homo, kiu parolas la lingvon. Ĝi povas enhavi erarojn.",
+    "languageReport": "Raporti eraron",
+    "languageEdit": "Korekti en la dosiero",
+    "nudgePx": "Grandeco de la movo (px)",
+    "nudgePxHelp": "Per kiom da bilderoj la larĝo de la fenestro malgrandiĝas kaj restariĝas. Tro malgranda kaj iuj sistemoj ignoras ĝin; tro granda kaj ĝi videblas.",
+    "restoreDelayMs": "Prokrasto de restarigo (ms)",
+    "restoreDelayMsHelp": "Tempo inter la malgrandigo kaj la restarigo de la fenestro. Se ĝi estas tro mallonga, la retumilo povas kunfandi la du ŝanĝojn en unu, kiu faras nenion.",
+    "reset": "Restarigi la implicitajn valorojn",
+    "saved": "Konservita.",
+    "navigation": "Sekcioj de la agordoj",
+    "about": "Pri",
+    "aboutText": "Riparas la eraron de Chromium, kie alkroĉitaj DevTools difektas la aranĝon de paĝo post reŝargo. Versio"
+  },
+  "appearance": {
+    "title": "Aspekto",
+    "help": "Koloroj, kontrasto, movo kaj teksto, por vidi kaj legi kiel eble plej bone. Ĉiu paĝo de la etendaĵo sekvas ĉi tiujn elektojn.",
+    "themeLabel": "Etoso",
+    "theme": {
+      "auto": "Sekvi la sistemon",
+      "light": "Hela",
+      "dark": "Malhela"
+    },
+    "visionLabel": "Kolorvido",
+    "vision": {
+      "standard": "Norma",
+      "red-green": "Ruĝ-verda daltonismo",
+      "blue-yellow": "Blu-flava daltonismo",
+      "monochrome": "Sen koloro"
+    },
+    "contrastLabel": "Kontrasto",
+    "contrast": {
+      "auto": "Sekvi la sistemon",
+      "standard": "Norma",
+      "high": "Alta"
+    },
+    "motionLabel": "Movo",
+    "motion": {
+      "auto": "Sekvi la sistemon",
+      "reduce": "Reduktita"
+    },
+    "scaleLabel": "Grandeco de la teksto",
+    "previewTitle": "Antaŭrigardo",
+    "previewHelp": "Tiel aspektas la paĝoj kun viaj elektoj. Ĉiu ŝanĝo aperas ĉi tie tuj.",
+    "previewText": "Ĉi tio estas ekzempla alineo, por juĝi la grandecon de la teksto kaj la spacon inter literoj, vortoj kaj linioj.",
+    "previewLink": "Ligilo",
+    "previewPrimary": "Ĉefa ago",
+    "previewSecondary": "Alia ago",
+    "palette": "Koloroj",
+    "primary": "Ĉefa",
+    "success": "Sukceso",
+    "warning": "Averto",
+    "error": "Eraro",
+    "info": "Informo",
+    "successText": "La agordo estis konservita.",
+    "warningText": "La grandeco de la fenestro estos ŝanĝita.",
+    "errorText": "La valoro estas ekster la amplekso.",
+    "infoText": "La korekto funkcias kiam DevTools estas malfermita.",
+    "spacingLabel": "Interspaco de la teksto",
+    "spacing": {
+      "default": "Kutima",
+      "wide": "Larĝa",
+      "wcag": "Minimumo de WCAG 1.4.12",
+      "widest": "Plej larĝa"
+    }
+  },
+  "debug": {
+    "record": "Registri la protokolon",
+    "paused": "La protokolo estas malŝaltita. Nenio estas registrata.",
+    "title": "Sencimiga protokolo",
+    "on": "Korekto ŝaltita",
+    "off": "Korekto malŝaltita",
+    "clear": "Vakigi",
+    "empty": "Ankoraŭ nenio protokolita. Malfermu DevTools sur paĝo kaj reŝargu ĝin."
+  },
+  "about": {
+    "source": "Fontkodo",
+    "issues": "Raporti problemon",
+    "privacy": "Privateca politiko",
+    "madeBy": "Farita de Stanislas Poisson (Zairakai)",
+    "support": "Subteni la elsendon",
+    "website": "Retejo",
+    "links": "Projekto",
+    "profiles": "Trovu min",
+    "footerTitle": "Pri la aŭtoro",
+    "footerText": "Stanislas Poisson, altranga fullstack-programisto, konstruas la ekosistemon Zairakai malkaŝe kaj programas ĝin rekte en Twitch.",
+    "licence": "MIT-licenco",
+    "group": "La grupo Zairakai"
+  }
+}

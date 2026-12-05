@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Na-edozi nsogbu Chromium ebe DevTools e jikọtara na-emebi nhazi peeji mgbe ebugharịrị. Na-arụ ọrụ naanị mgbe DevTools meghere."
+  },
+  "options": {
+    "title": "Ntọala",
+    "enabled": "Emepere",
+    "enabledHelp": "Na-ejichi mmezi ahụ kpamkpam n'ejighị mgbakwunye ahụ wepụ.",
+    "language": "Asụsụ",
+    "languageAuto": "Soro ihe nchọgharị",
+    "languageUnreviewed": "Onye na-asụ asụsụ ahụ enyochabeghị ntụgharị a. O nwere ike inwe njehie.",
+    "languageReport": "Kọọ njehie",
+    "languageEdit": "Mezie ya na faịlụ ahụ",
+    "nudgePx": "Nha mbugharị (px)",
+    "nudgePxHelp": "Pikselụ ole ka a na-ebelata ma weghachi obosara windo. Obere nke ukwuu, ụfọdụ sistemụ anaghị eche ya; nnukwu nke ukwuu, a na-ahụ ya.",
+    "restoreDelayMs": "Igbu oge mweghachi (ms)",
+    "restoreDelayMsHelp": "Oge dị n'etiti ibelata na iweghachi windo. Ọ bụrụ na ọ dị mkpụmkpụ nke ukwuu, ihe nchọgharị nwere ike ijikọta mgbanwe abụọ ahụ n'otu nke na-adịghị eme ihe.",
+    "reset": "Weghachi ndabara",
+    "saved": "Echekwara.",
+    "navigation": "Akụkụ ntọala",
+    "about": "Maka",
+    "aboutText": "Na-emezi njehie Chromium ebe DevTools e jikọtara na-emebi nhazi peeji mgbe ebugharịrị ya ọzọ. Ụdị"
+  },
+  "appearance": {
+    "title": "Ọdịdị",
+    "help": "Agba, ọdịiche ìhè, mmegharị na ederede, ka ị nwee ike ịhụ ma gụọ nke ọma. Peeji ọ bụla nke mgbakwunye na-agbaso nhọrọ ndị a.",
+    "themeLabel": "Isiokwu",
+    "theme": {
+      "auto": "Soro sistemụ",
+      "light": "Nke dị ìhè",
+      "dark": "Nke gbara ọchịchịrị"
+    },
+    "visionLabel": "Ọhụụ agba",
+    "vision": {
+      "standard": "Ọkọlọtọ",
+      "red-green": "Ịkpa agba uhie-akwụkwọ ndụ",
+      "blue-yellow": "Ịkpa agba nchara anụnụ-edo edo",
+      "monochrome": "Enweghị agba"
+    },
+    "contrastLabel": "Ọdịiche ìhè",
+    "contrast": {
+      "auto": "Soro sistemụ",
+      "standard": "Ọkọlọtọ",
+      "high": "Elu"
+    },
+    "motionLabel": "Mmegharị",
+    "motion": {
+      "auto": "Soro sistemụ",
+      "reduce": "Ebelatara"
+    },
+    "scaleLabel": "Nha ederede",
+    "previewTitle": "Nlele tupu oge",
+    "previewHelp": "Otu a ka peeji ndị si adị na nhọrọ gị. Mgbanwe ọ bụla na-apụta ebe a ozugbo.",
+    "previewText": "Nke a bụ paragraf ọmụmaatụ iji tụọ nha ederede na oghere dị n'etiti mkpụrụedemede, okwu na ahịrị.",
+    "previewLink": "Njikọ",
+    "previewPrimary": "Isi ọrụ",
+    "previewSecondary": "Ọrụ ọzọ",
+    "palette": "Agba",
+    "primary": "Nke mbụ",
+    "success": "Ihe gara nke ọma",
+    "warning": "Ịdọ aka ná ntị",
+    "error": "Njehie",
+    "info": "Ozi",
+    "successText": "Echekwara ntọala ahụ.",
+    "warningText": "A ga-agbanwe nha windo.",
+    "errorText": "Uru ahụ dị n'èzí oke.",
+    "infoText": "Mmezi ahụ na-arụ ọrụ mgbe DevTools mepere.",
+    "spacingLabel": "Oghere ederede",
+    "spacing": {
+      "default": "Nke a na-ahụkarị",
+      "wide": "Sara mbara",
+      "wcag": "Obere WCAG 1.4.12",
+      "widest": "Kasị sara mbara"
+    }
+  },
+  "debug": {
+    "record": "Dekọọ ndekọ ahụ",
+    "paused": "Ndekọ ahụ ada. A naghị edekọ ihe ọ bụla.",
+    "title": "Ndekọ debug",
+    "on": "Mmezi emepere",
+    "off": "Mmezi emechiri",
+    "clear": "Hichapụ",
+    "empty": "Edekọbeghị ihe ọ bụla. Mepee DevTools na peeji wee kpoo ya ọzọ."
+  },
+  "about": {
+    "source": "Koodu isi mmalite",
+    "issues": "Kọọ nsogbu",
+    "privacy": "Iwu nzuzo",
+    "madeBy": "Stanislas Poisson (Zairakai) mere ya",
+    "support": "Kwado stream ahụ",
+    "website": "Webụsaịtị",
+    "links": "Ọrụ",
+    "profiles": "Chọta m",
+    "footerTitle": "Banyere onye dere",
+    "footerText": "Stanislas Poisson, onye mmepe fullstack nwere ọgụgụ isi, na-ewu usoro Zairakai n'ihu ọha ma na-ede koodu ya ozugbo na Twitch.",
+    "licence": "Ikikere MIT",
+    "group": "Òtù Zairakai"
+  }
+}

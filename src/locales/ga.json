@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Ceartaíonn sé an fhoirm Chromium inar bhriseann DevTools duga leagan amach an leathanaigh tar éis athlódála."
+  },
+  "options": {
+    "title": "Socruithe",
+    "enabled": "Cumasaithe",
+    "enabledHelp": "Díchumasaíonn sé an ceartú go hiomlán gan an síneadh a bhaint.",
+    "language": "Teanga",
+    "languageAuto": "Lean an brabhsálaí",
+    "languageUnreviewed": "Níor sheiceáil duine a labhraíonn an teanga an t-aistriúchán seo. D'fhéadfadh botúin a bheith ann.",
+    "languageReport": "Tuairiscigh botún",
+    "languageEdit": "Ceartaigh sa chomhad é",
+    "nudgePx": "Méid an easnaimh (px)",
+    "nudgePxHelp": "Cé mhéad picteilín a laghdaítear agus a athshocraítear leithead na fuinneoige. Róbheag agus déanann roinnt córas neamhaird de; ró-mhór agus is léir é.",
+    "restoreDelayMs": "Moill athshocraithe (ms)",
+    "restoreDelayMsHelp": "An t-am idir an fhuinneog a laghdú agus í a athshocrú. Má tá sé róghearr, d'fhéadfadh an brabhsálaí an dá athrú a chumasc in aon cheann nach ndéanann faic.",
+    "reset": "Athshocraigh na réamhshocruithe",
+    "saved": "Sábháilte.",
+    "navigation": "Rannáin na socruithe",
+    "about": "Maidir leis",
+    "aboutText": "Ceartaíonn sé botún Chromium inar scriosann DevTools ceangailte leagan amach leathanaigh tar éis athlódála. Leagan"
+  },
+  "appearance": {
+    "title": "Cuma",
+    "help": "Dathanna, codarsnacht, gluaiseacht agus téacs, chun go bhfeicfidh agus go léifidh tú ar an mbealach is fearr. Leanann gach leathanach den síneadh na roghanna seo.",
+    "themeLabel": "Téama",
+    "theme": {
+      "auto": "Lean an córas",
+      "light": "Éadrom",
+      "dark": "Dorcha"
+    },
+    "visionLabel": "Radharc dathanna",
+    "vision": {
+      "standard": "Caighdeánach",
+      "red-green": "Dallacht dhath dearg-glas",
+      "blue-yellow": "Dallacht dhath gorm-buí",
+      "monochrome": "Gan dath"
+    },
+    "contrastLabel": "Codarsnacht",
+    "contrast": {
+      "auto": "Lean an córas",
+      "standard": "Caighdeánach",
+      "high": "Ard"
+    },
+    "motionLabel": "Gluaiseacht",
+    "motion": {
+      "auto": "Lean an córas",
+      "reduce": "Laghdaithe"
+    },
+    "scaleLabel": "Méid an téacs",
+    "previewTitle": "Réamhamharc",
+    "previewHelp": "Seo mar a fheictear na leathanaigh le do roghanna. Taispeántar gach athrú anseo láithreach.",
+    "previewText": "Seo mír shamplach, chun méid an téacs agus an spás idir litreacha, focail agus línte a mheas.",
+    "previewLink": "Nasc",
+    "previewPrimary": "Príomhghníomh",
+    "previewSecondary": "Gníomh eile",
+    "palette": "Dathanna",
+    "primary": "Príomhúil",
+    "success": "Rath",
+    "warning": "Rabhadh",
+    "error": "Earráid",
+    "info": "Eolas",
+    "successText": "Sábháladh an socrú.",
+    "warningText": "Athrófar méid na fuinneoige.",
+    "errorText": "Tá an luach as raon.",
+    "infoText": "Oibríonn an ceartú nuair a bhíonn DevTools oscailte.",
+    "spacingLabel": "Spásáil an téacs",
+    "spacing": {
+      "default": "Gnáth",
+      "wide": "Leathan",
+      "wcag": "Íosmhéid WCAG 1.4.12",
+      "widest": "Is leithne"
+    }
+  },
+  "debug": {
+    "record": "Taifead an logchomhad",
+    "paused": "Tá an logchomhad múchta. Ní thaifeadtar aon rud.",
+    "title": "Logchomhad dífhabhtaithe",
+    "on": "Ceartú cumasaithe",
+    "off": "Ceartú díchumasaithe",
+    "clear": "Glan",
+    "empty": "Níl aon rud logáilte fós. Oscail DevTools ar leathanach agus athluchtaigh é."
+  },
+  "about": {
+    "source": "Cód foinseach",
+    "issues": "Tuairiscigh fadhb",
+    "privacy": "Polasaí príobháideachta",
+    "madeBy": "Déanta ag Stanislas Poisson (Zairakai)",
+    "support": "Tacaigh leis an sruth",
+    "website": "Suíomh gréasáin",
+    "links": "Tionscadal",
+    "profiles": "Faigh mé",
+    "footerTitle": "Faoin údar",
+    "footerText": "Tógann Stanislas Poisson, forbróir fullstack sinsearach, éiceachóras Zairakai go hoscailte agus códaíonn sé beo ar Twitch é.",
+    "licence": "Ceadúnas MIT",
+    "group": "Grúpa Zairakai"
+  }
+}

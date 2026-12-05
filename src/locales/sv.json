@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Rättar Chromium-felet där dockade DevTools förstör sidans layout efter omladdning. Aktivt endast medan DevTools är öppet."
+  },
+  "options": {
+    "title": "Inställningar",
+    "enabled": "Aktiverad",
+    "enabledHelp": "Stänger av korrigeringen helt utan att ta bort tillägget.",
+    "language": "Språk",
+    "languageAuto": "Följ webbläsaren",
+    "languageUnreviewed": "Den här översättningen har inte kontrollerats av en person som talar språket. Den kan innehålla fel.",
+    "languageReport": "Rapportera ett fel",
+    "languageEdit": "Rätta i filen",
+    "nudgePx": "Förskjutningens storlek (px)",
+    "nudgePxHelp": "Hur många pixlar fönstrets bredd minskas och återställs med. För litet och vissa system ignorerar det; för stort och det syns.",
+    "restoreDelayMs": "Återställningsfördröjning (ms)",
+    "restoreDelayMsHelp": "Tiden mellan minskningen och återställningen av fönstret. Är den för kort kan webbläsaren slå ihop de två ändringarna till en som inte gör något.",
+    "reset": "Återställ standardvärden",
+    "saved": "Sparat.",
+    "navigation": "Avsnitt i inställningarna",
+    "about": "Om",
+    "aboutText": "Åtgärdar Chromium-felet där dockade DevTools förstör sidans layout efter en omladdning. Version"
+  },
+  "appearance": {
+    "title": "Utseende",
+    "help": "Färger, kontrast, rörelse och text, så att du ser och läser så bra som möjligt. Varje sida i tillägget följer dessa val.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Följ systemet",
+      "light": "Ljust",
+      "dark": "Mörkt"
+    },
+    "visionLabel": "Färgseende",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Rödgrön färgblindhet",
+      "blue-yellow": "Blågul färgblindhet",
+      "monochrome": "Ingen färg"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Följ systemet",
+      "standard": "Standard",
+      "high": "Hög"
+    },
+    "motionLabel": "Rörelse",
+    "motion": {
+      "auto": "Följ systemet",
+      "reduce": "Minskad"
+    },
+    "scaleLabel": "Textstorlek",
+    "previewTitle": "Förhandsvisning",
+    "previewHelp": "Så ser sidorna ut med dina val. Varje ändring syns här direkt.",
+    "previewText": "Det här är ett exempelstycke för att bedöma textstorleken och avståndet mellan bokstäver, ord och rader.",
+    "previewLink": "En länk",
+    "previewPrimary": "Huvudåtgärd",
+    "previewSecondary": "Annan åtgärd",
+    "palette": "Färger",
+    "primary": "Primär",
+    "success": "Lyckades",
+    "warning": "Varning",
+    "error": "Fel",
+    "info": "Information",
+    "successText": "Inställningen sparades.",
+    "warningText": "Fönstrets storlek kommer att ändras.",
+    "errorText": "Värdet ligger utanför intervallet.",
+    "infoText": "Korrigeringen verkar när DevTools är öppna.",
+    "spacingLabel": "Textavstånd",
+    "spacing": {
+      "default": "Vanligt",
+      "wide": "Brett",
+      "wcag": "Minimum enligt WCAG 1.4.12",
+      "widest": "Bredast"
+    }
+  },
+  "debug": {
+    "record": "Spela in loggen",
+    "paused": "Loggen är avstängd. Ingenting spelas in.",
+    "title": "Felsökningslogg",
+    "on": "Korrigering aktiverad",
+    "off": "Korrigering avaktiverad",
+    "clear": "Rensa",
+    "empty": "Inget loggat ännu. Öppna DevTools på en sida och ladda om den."
+  },
+  "about": {
+    "source": "Källkod",
+    "issues": "Rapportera ett problem",
+    "privacy": "Integritetspolicy",
+    "madeBy": "Gjord av Stanislas Poisson (Zairakai)",
+    "support": "Stöd streamen",
+    "website": "Webbplats",
+    "links": "Projekt",
+    "profiles": "Hitta mig",
+    "footerTitle": "Om skaparen",
+    "footerText": "Stanislas Poisson, senior fullstackutvecklare, bygger Zairakai-ekosystemet öppet och kodar det live på Twitch.",
+    "licence": "MIT-licens",
+    "group": "Zairakai-gruppen"
+  }
+}

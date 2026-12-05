@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Acontza su errore de Chromium in ue DevTools agantzadu isfatat s'impostatzione de sa pàgina a pustis de torrare a carrigare."
+  },
+  "options": {
+    "title": "Impostatziones",
+    "enabled": "Ativada",
+    "enabledHelp": "Disativat de su totu sa currezione chene bogare s'estensione.",
+    "language": "Limba",
+    "languageAuto": "Sighi su navigadore",
+    "languageUnreviewed": "Custa tradutzione no la at controllada una persone chi faeddat sa limba. Podet cuntenere errores.",
+    "languageReport": "Signala un'errore",
+    "languageEdit": "Corrige·ddu in s'archìviu",
+    "nudgePx": "Mannària de su ispostamentu (px)",
+    "nudgePxHelp": "Cantos pixel sa largària de sa ventana benit minimada e ripristinada. Tropu pagu e carchi sistema dd'ignorat; tropu meda e si bidet.",
+    "restoreDelayMs": "Tardada de ripristinu (ms)",
+    "restoreDelayMsHelp": "Tempus intre sa minimadura e su ripristinu de sa ventana. Si est tropu curtzu, su navigadore podet fùndere is duas modìficas in una chi no faghet nudda.",
+    "reset": "Ripristina is valores predefinidos",
+    "saved": "Sarvadu.",
+    "navigation": "Setziones de is impostatziones",
+    "about": "Informatziones",
+    "aboutText": "Curret s'errore de Chromium in ue is DevTools ancoradas ruinant sa distribuzione de una pàgina a pustis de torrare a carrigare. Versione"
+  },
+  "appearance": {
+    "title": "Aspetu",
+    "help": "Colores, cuntrastu, movimentu e testu, pro bìdere e lèghere a manera mègius. Cada pàgina de s'estensione sighit custas optziones.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Sighi su sistema",
+      "light": "Craru",
+      "dark": "Iscuru"
+    },
+    "visionLabel": "Vista de is colores",
+    "vision": {
+      "standard": "Istandard",
+      "red-green": "Daltonismu ruju-birde",
+      "blue-yellow": "Daltonismu biaitu-grogu",
+      "monochrome": "Chene colore"
+    },
+    "contrastLabel": "Cuntrastu",
+    "contrast": {
+      "auto": "Sighi su sistema",
+      "standard": "Istandard",
+      "high": "Artu"
+    },
+    "motionLabel": "Movimentu",
+    "motion": {
+      "auto": "Sighi su sistema",
+      "reduce": "Mancadu"
+    },
+    "scaleLabel": "Mannària de su testu",
+    "previewTitle": "Antiprima",
+    "previewHelp": "Gasi si bident is pàginas cun is optziones tuas. Ogni modìfica benit mustrada inoghe in cuddu istante.",
+    "previewText": "Custu est unu paràgrafu de esèmpiu, pro giudicare sa mannària de su testu e s'ispàtziu intre lìteras, faeddos e lìnias.",
+    "previewLink": "Unu ligòngiu",
+    "previewPrimary": "Atzione printzipale",
+    "previewSecondary": "Àtera atzione",
+    "palette": "Colores",
+    "primary": "Printzipale",
+    "success": "Sutzessu",
+    "warning": "Avisu",
+    "error": "Errore",
+    "info": "Informatzione",
+    "successText": "S'impostatzione est istada sarvada.",
+    "warningText": "Sa ventana at a èssere ridimensionada.",
+    "errorText": "Su valore est foras de s'intervallu.",
+    "infoText": "Sa currezione operat cando is DevTools sunt abertas.",
+    "spacingLabel": "Ispàtziu de su testu",
+    "spacing": {
+      "default": "Usuale",
+      "wide": "Largu",
+      "wcag": "Mìnimu de WCAG 1.4.12",
+      "widest": "Su prus largu"
+    }
+  },
+  "debug": {
+    "record": "Registra su registru",
+    "paused": "Su registru est istudadu. Nudda benit registradu.",
+    "title": "Registru de debug",
+    "on": "Currezione ativada",
+    "off": "Currezione disativada",
+    "clear": "Isbòida",
+    "empty": "Ancora nudda registradu. Aberi is DevTools in una pàgina e torra·dda a carrigare."
+  },
+  "about": {
+    "source": "Còdighe fonte",
+    "issues": "Signala unu problema",
+    "privacy": "Polìtica de riservadesa",
+    "madeBy": "Fatu dae Stanislas Poisson (Zairakai)",
+    "support": "Sustene s'istream",
+    "website": "Situ web",
+    "links": "Progetu",
+    "profiles": "Agatta·mi",
+    "footerTitle": "Subra de s'autore",
+    "footerText": "Stanislas Poisson, isvilupadore fullstack sènior, costruit s'ecosistema Zairakai in abertu e dd'isvilupat in diretta in Twitch.",
+    "licence": "Lissèntzia MIT",
+    "group": "Su grupu Zairakai"
+  }
+}

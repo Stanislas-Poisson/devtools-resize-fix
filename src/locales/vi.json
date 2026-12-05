@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Sửa lỗi Chromium khiến DevTools được gắn làm hỏng bố cục trang sau khi tải lại. Chỉ hoạt động khi DevTools đang mở."
+  },
+  "options": {
+    "title": "Cài đặt",
+    "enabled": "Đã bật",
+    "enabledHelp": "Tắt hoàn toàn bản sửa lỗi mà không cần gỡ tiện ích mở rộng.",
+    "language": "Ngôn ngữ",
+    "languageAuto": "Theo trình duyệt",
+    "languageUnreviewed": "Bản dịch này chưa được người nói ngôn ngữ này kiểm tra. Có thể có lỗi.",
+    "languageReport": "Báo lỗi",
+    "languageEdit": "Sửa trong tệp",
+    "nudgePx": "Kích thước độ lệch (px)",
+    "nudgePxHelp": "Số điểm ảnh mà chiều rộng cửa sổ được thu nhỏ rồi khôi phục. Quá nhỏ thì một số hệ thống bỏ qua; quá lớn thì sẽ thấy rõ.",
+    "restoreDelayMs": "Độ trễ khôi phục (ms)",
+    "restoreDelayMsHelp": "Khoảng thời gian giữa lúc thu nhỏ và khôi phục cửa sổ. Nếu quá ngắn, trình duyệt có thể gộp hai thay đổi thành một thay đổi không có tác dụng.",
+    "reset": "Đặt lại về mặc định",
+    "saved": "Đã lưu.",
+    "navigation": "Các mục cài đặt",
+    "about": "Giới thiệu",
+    "aboutText": "Sửa lỗi Chromium khiến DevTools được gắn vào làm hỏng bố cục trang sau khi tải lại. Phiên bản"
+  },
+  "appearance": {
+    "title": "Giao diện",
+    "help": "Màu sắc, độ tương phản, chuyển động và văn bản, để bạn nhìn và đọc tốt nhất. Mọi trang của tiện ích đều theo các lựa chọn này.",
+    "themeLabel": "Chủ đề",
+    "theme": {
+      "auto": "Theo hệ thống",
+      "light": "Sáng",
+      "dark": "Tối"
+    },
+    "visionLabel": "Thị lực màu",
+    "vision": {
+      "standard": "Tiêu chuẩn",
+      "red-green": "Mù màu đỏ-lục",
+      "blue-yellow": "Mù màu lam-vàng",
+      "monochrome": "Không màu"
+    },
+    "contrastLabel": "Độ tương phản",
+    "contrast": {
+      "auto": "Theo hệ thống",
+      "standard": "Tiêu chuẩn",
+      "high": "Cao"
+    },
+    "motionLabel": "Chuyển động",
+    "motion": {
+      "auto": "Theo hệ thống",
+      "reduce": "Giảm"
+    },
+    "scaleLabel": "Cỡ chữ",
+    "previewTitle": "Xem trước",
+    "previewHelp": "Đây là giao diện các trang với lựa chọn của bạn. Mọi thay đổi hiện ra ở đây ngay lập tức.",
+    "previewText": "Đây là đoạn văn mẫu để đánh giá cỡ chữ và khoảng cách giữa các chữ cái, từ và dòng.",
+    "previewLink": "Một liên kết",
+    "previewPrimary": "Hành động chính",
+    "previewSecondary": "Hành động khác",
+    "palette": "Màu sắc",
+    "primary": "Chính",
+    "success": "Thành công",
+    "warning": "Cảnh báo",
+    "error": "Lỗi",
+    "info": "Thông tin",
+    "successText": "Cài đặt đã được lưu.",
+    "warningText": "Cửa sổ sẽ được đổi kích thước.",
+    "errorText": "Giá trị nằm ngoài phạm vi.",
+    "infoText": "Bản sửa lỗi hoạt động khi DevTools đang mở.",
+    "spacingLabel": "Khoảng cách chữ",
+    "spacing": {
+      "default": "Thông thường",
+      "wide": "Rộng",
+      "wcag": "Mức tối thiểu của WCAG 1.4.12",
+      "widest": "Rộng nhất"
+    }
+  },
+  "debug": {
+    "record": "Ghi nhật ký",
+    "paused": "Nhật ký đang tắt. Không có gì được ghi lại.",
+    "title": "Nhật ký gỡ lỗi",
+    "on": "Đã bật bản sửa lỗi",
+    "off": "Đã tắt bản sửa lỗi",
+    "clear": "Xóa",
+    "empty": "Chưa ghi gì cả. Hãy mở DevTools trên một trang rồi tải lại trang."
+  },
+  "about": {
+    "source": "Mã nguồn",
+    "issues": "Báo vấn đề",
+    "privacy": "Chính sách quyền riêng tư",
+    "madeBy": "Do Stanislas Poisson (Zairakai) thực hiện",
+    "support": "Ủng hộ buổi phát trực tiếp",
+    "website": "Trang web",
+    "links": "Dự án",
+    "profiles": "Tìm tôi",
+    "footerTitle": "Về tác giả",
+    "footerText": "Stanislas Poisson, lập trình viên fullstack cấp cao, xây dựng hệ sinh thái Zairakai công khai và lập trình trực tiếp trên Twitch.",
+    "licence": "Giấy phép MIT",
+    "group": "Nhóm Zairakai"
+  }
+}

@@ -1,18 +1,16 @@
-<div align="center">
-
-<img src="icons/icon128.png" width="96" alt="DevTools Resize Fix icon" />
+<p align="center">
+  <img src="assets/banner.png" width="720" alt="DevTools Resize Fix: fixes the Chromium bug where docked DevTools breaks page layout after reload" />
+</p>
 
 # DevTools Resize Fix
 
 **Fixes the Chromium bug where docked DevTools breaks page layout after reload.**
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
-[![Manifest V3](https://img.shields.io/badge/manifest-v3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](manifest.json)
-[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-available-34A853?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devtools-resize-fix/dcpnklkeicghdphjbcbaccemjofdagli)
-
-</div>
-
----
+[![CI][ci-badge]][ci]
+[![Release][release-badge]][releases]
+[![Chrome Web Store][store-badge]][store]
+[![Manifest V3][mv3-badge]][manifest]
+[![License][license-badge]][license]
 
 A tiny Chrome/Chromium extension that fixes an annoying, long-standing
 Chromium bug: when DevTools is docked (bottom, side, or right) and you
@@ -26,141 +24,42 @@ window or toggle DevTools off and on again to "unstick" the layout.
 
 ## Install
 
-[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/devtools-resize-fix/dcpnklkeicghdphjbcbaccemjofdagli)
-(the badge above links there too).
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/devtools-resize-fix/dcpnklkeicghdphjbcbaccemjofdagli) (the badge above links there too).
 
-<details>
-<summary>Manually, from a release zip</summary>
+Other ways (release zip, Edge, Opera, Brave, from source), the options, the debug page and how it works: see the [HOWTO](HOWTO.md).
 
-1. Download the latest `devtools-resize-fix-X.Y.Z.zip` from the
-   [Releases](../../releases) page and unzip it somewhere permanent.
-2. Go to `chrome://extensions`.
-3. Enable **Developer mode** (top right).
-4. Click **Load unpacked** and select the unzipped folder.
+## Develop
 
-</details>
+Built with Vite, Vue and TypeScript, from the [extension template](https://gitlab.com/zairakai/templates/extension).
+Everything runs in the Node image through `make`; the [HOWTO](HOWTO.md) says how to build, check and test it.
 
-<details>
-<summary>Microsoft Edge, Opera, Brave (Chromium)</summary>
-
-They are Chromium browsers, so the same zip runs as it is. The bug was seen in
-Opera GX and was not seen in Edge, where the extension may not be needed; Brave
-was not tested. Open `edge://extensions`, `opera://extensions` or
-`brave://extensions`, enable **Developer mode** and use **Load unpacked** on the
-unzipped release. The extension asks for no permission
-that these browsers do not know (`tabs`, `windows`, `storage`, `devtools_page`).
-
-</details>
-
-<details>
-<summary>From source</summary>
-
-```sh
-git clone https://github.com/Stanislas-Poisson/devtools-resize-fix.git
-```
-
-Then follow the "Load unpacked" steps above, pointing at the cloned
-folder.
-
-</details>
-
-## Options
-
-Open `chrome-extension://<extension-id>/options.html` directly, or from
-the extensions puzzle-piece icon in the toolbar → find **DevTools Resize
-Fix** → right-click → **Options**, to adjust:
-
-- **Enabled** - turn the fix off without removing the extension.
-- **Nudge size (px)** - how far the window shrinks and restores. Too
-  small and some systems silently ignore it.
-- **Restore delay (ms)** - time between the shrink and the restore. Too
-  short and the two changes can get coalesced into a no-op.
-
-<details>
-<summary>Screenshot</summary>
-
-<img src="store-assets/screenshot_options.png" alt="Options page screenshot" width="640" />
-
-</details>
-
-## Limitations
-
-- Maximized windows flicker through a brief `normal`/`maximized` cycle
-  instead of the subtler plain nudge (see [How it works](#how-it-works)).
-- The fix runs on every navigation while DevTools is open, whether
-  DevTools is actually docked or undocked (floating in its own window).
-  When undocked, the nudge is harmless but unnecessary - there is no
-  public Chrome API to detect dock state from an extension.
-- The bug was seen in Chrome and Opera GX. It was not seen in Edge or Firefox,
-  so the extension is not published for them: Edge users can install it from
-  the Chrome Web Store. Open an issue if you can reproduce the bug there.
-
-## Debugging
-
-`devtools_page` scripts have no console reachable through normal
-DevTools inspection, so the extension logs its own operations to
-`chrome.storage.local` instead. Open
-`chrome-extension://<extension-id>/debug.html` (a plain page, no special
-DevTools gymnastics needed) to see what it's doing in real time.
-
-<details>
-<summary>Screenshot</summary>
-
-<img src="store-assets/screenshot_debug.png" alt="Debug log page screenshot" width="640" />
-
-</details>
-
-<a id="how-it-works"></a>
-
-<details>
-<summary>How it works</summary>
-
-The extension only runs while DevTools is actually open on a tab (via
-Chrome's `devtools_page` API - it is not a background script watching
-every tab). On every navigation of the inspected tab, it nudges the
-browser window's width by a few pixels and back a short delay later.
-That's enough to force Chromium to recompute layout; the nudge itself is
-close to imperceptible. Both the nudge size and the delay are
-configurable (see [Options](#options)) - the right values depend a bit
-on your OS and machine, since it's ultimately about winning a race
-against Chromium's own resize/layout timing.
-
-If the window is maximized, it can't be resized directly, so the
-extension pins its bounds and briefly drops it to `normal` and back
-instead of letting it snap through its pre-maximize size - still more
-noticeable than the plain nudge on a `normal` window (see
-[Limitations](#limitations)).
-
-No `host_permissions` are requested: the extension never reads or
-touches page content on any site, so it works everywhere, and Chrome
-doesn't need to warn you about "reading your data on all websites".
-
-</details>
-
-<details>
-<summary>Rebuilding the icons</summary>
-
-Icons are generated deterministically with Pillow, no external assets:
-
-```sh
-python3 icons/generate.py
-```
-
-</details>
+| Folder | What is in it |
+| :--- | :--- |
+| `src/devtools` | The page that DevTools loads: the fix itself (`shared/nudge.ts`). |
+| `src/options` | The options page, in Vue: the settings, the appearance, the debug log. |
+| `src/shared`, `src/stores` | The settings, the log, the storage and the translations. |
+| `src/locales` | The texts of the interface, one nested file per language (`en.json`), and the list of the languages. The build writes `locales/` for the pages and `_locales/` for the browser. A language is a file and a line: see the [HOWTO](HOWTO.md#add-a-language). |
+| `tests` | `unit` (Vitest) and `e2e` (a real browser, with DevTools open, and axe). |
 
 ## Statistics
 
-![Statistics of devtools-resize-fix][stats-card]
+<details>
+<summary>Show the statistics</summary>
+
+<p>
+  <img src="https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/projects/devtools-resize-fix.svg" width="420" alt="Statistics of devtools-resize-fix" />
+  <img src="https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/charts/projects/devtools-resize-fix/activity.svg" width="420" alt="Activity of devtools-resize-fix" />
+  <img src="https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/charts/projects/devtools-resize-fix/punch-card.svg" width="420" alt="Punch card of devtools-resize-fix" />
+  <img src="https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/charts/projects/devtools-resize-fix/releases.svg" width="420" alt="Releases of devtools-resize-fix" />
+</p>
+
+</details>
 
 ## License
 
 MIT - see [LICENSE](LICENSE).
 
----
-
-<div align="center">
-
-<img src="https://avatars.githubusercontent.com/u/3681410" width="80" height="80" style="border-radius:50%" alt="Stanislas Poisson" />
+<img src="https://avatars.githubusercontent.com/u/3681410" width="80" height="80" alt="Stanislas Poisson" />
 
 ### Stanislas Poisson - Zairakai
 
@@ -177,6 +76,15 @@ games with the chat.*
 [![Linktree](https://img.shields.io/badge/Linktree-Zairakai-43E55E?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/Zairakai)
 [![Support the stream](https://img.shields.io/badge/Support-the_stream-FF5A5F?style=flat-square)](https://pots.lydia.me/collect/pots?id=18363-dons-stream)
 
-</div>
+<!-- Badges -->
 
-[stats-card]: https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/projects/devtools-resize-fix.svg
+[ci-badge]: https://github.com/Stanislas-Poisson/devtools-resize-fix/actions/workflows/ci.yml/badge.svg
+[ci]: https://github.com/Stanislas-Poisson/devtools-resize-fix/actions/workflows/ci.yml
+[release-badge]: https://img.shields.io/github/v/release/Stanislas-Poisson/devtools-resize-fix
+[releases]: https://github.com/Stanislas-Poisson/devtools-resize-fix/releases
+[store-badge]: https://img.shields.io/chrome-web-store/v/dcpnklkeicghdphjbcbaccemjofdagli?logo=googlechrome&logoColor=white
+[store]: https://chromewebstore.google.com/detail/devtools-resize-fix/dcpnklkeicghdphjbcbaccemjofdagli
+[mv3-badge]: https://img.shields.io/badge/manifest-v3-4285F4?logo=googlechrome&logoColor=white
+[manifest]: manifests/base.json
+[license-badge]: https://img.shields.io/github/license/Stanislas-Poisson/devtools-resize-fix
+[license]: LICENSE

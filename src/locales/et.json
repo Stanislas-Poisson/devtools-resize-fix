@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Parandab Chromiumi vea, kus dokitud DevTools rikub lehe paigutuse pärast uuesti laadimist. Aktiivne ainult avatud DevToolsi korral."
+  },
+  "options": {
+    "title": "Seaded",
+    "enabled": "Sees",
+    "enabledHelp": "Lülitab parenduse täielikult välja, laiendust eemaldamata.",
+    "language": "Keel",
+    "languageAuto": "Järgi brauserit",
+    "languageUnreviewed": "Seda tõlget pole kontrollinud keelt oskav inimene. See võib sisaldada vigu.",
+    "languageReport": "Teata veast",
+    "languageEdit": "Paranda failis",
+    "nudgePx": "Nihke suurus (px)",
+    "nudgePxHelp": "Mitme piksli võrra akna laiust vähendatakse ja taastatakse. Liiga väike ja mõni süsteem ignoreerib seda; liiga suur ja see on märgatav.",
+    "restoreDelayMs": "Taastamise viivitus (ms)",
+    "restoreDelayMsHelp": "Aeg akna vähendamise ja taastamise vahel. Kui see on liiga lühike, võib brauser kaks muudatust liita üheks, mis midagi ei tee.",
+    "reset": "Taasta vaikeväärtused",
+    "saved": "Salvestatud.",
+    "navigation": "Seadete jaotised",
+    "about": "Teave",
+    "aboutText": "Parandab Chromiumi vea, mille puhul dokitud DevTools rikub lehe paigutuse pärast uuesti laadimist. Versioon"
+  },
+  "appearance": {
+    "title": "Välimus",
+    "help": "Värvid, kontrast, liikumine ja tekst, et näeksid ja loeksid võimalikult hästi. Laienduse iga leht järgib neid valikuid.",
+    "themeLabel": "Teema",
+    "theme": {
+      "auto": "Järgi süsteemi",
+      "light": "Hele",
+      "dark": "Tume"
+    },
+    "visionLabel": "Värvinägemine",
+    "vision": {
+      "standard": "Tavaline",
+      "red-green": "Punase-rohelise värvipimedus",
+      "blue-yellow": "Sinise-kollase värvipimedus",
+      "monochrome": "Ilma värvita"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Järgi süsteemi",
+      "standard": "Tavaline",
+      "high": "Kõrge"
+    },
+    "motionLabel": "Liikumine",
+    "motion": {
+      "auto": "Järgi süsteemi",
+      "reduce": "Vähendatud"
+    },
+    "scaleLabel": "Teksti suurus",
+    "previewTitle": "Eelvaade",
+    "previewHelp": "Nii näevad lehed välja sinu valikutega. Iga muudatus on siin kohe näha.",
+    "previewText": "See on näidislõik, mille põhjal hinnata teksti suurust ning tähtede, sõnade ja ridade vahelisi vahesid.",
+    "previewLink": "Link",
+    "previewPrimary": "Põhitoiming",
+    "previewSecondary": "Muu toiming",
+    "palette": "Värvid",
+    "primary": "Esmane",
+    "success": "Õnnestus",
+    "warning": "Hoiatus",
+    "error": "Viga",
+    "info": "Teave",
+    "successText": "Säte salvestati.",
+    "warningText": "Akna suurust muudetakse.",
+    "errorText": "Väärtus on vahemikust väljas.",
+    "infoText": "Parandus toimib, kui DevTools on avatud.",
+    "spacingLabel": "Teksti vahed",
+    "spacing": {
+      "default": "Tavaline",
+      "wide": "Lai",
+      "wcag": "WCAG 1.4.12 miinimum",
+      "widest": "Kõige laiem"
+    }
+  },
+  "debug": {
+    "record": "Salvesta logi",
+    "paused": "Logi on välja lülitatud. Midagi ei salvestata.",
+    "title": "Silumislogi",
+    "on": "Parandus sees",
+    "off": "Parandus väljas",
+    "clear": "Tühjenda",
+    "empty": "Midagi pole veel logitud. Ava DevTools lehel ja laadi see uuesti."
+  },
+  "about": {
+    "source": "Lähtekood",
+    "issues": "Teata probleemist",
+    "privacy": "Privaatsuspoliitika",
+    "madeBy": "Autor: Stanislas Poisson (Zairakai)",
+    "support": "Toeta striimi",
+    "website": "Veebisait",
+    "links": "Projekt",
+    "profiles": "Leia mind",
+    "footerTitle": "Autorist",
+    "footerText": "Stanislas Poisson, vanemarendaja (fullstack), ehitab Zairakai ökosüsteemi avalikult ja programmeerib seda otse Twitchis.",
+    "licence": "MIT-litsents",
+    "group": "Zairakai rühm"
+  }
+}

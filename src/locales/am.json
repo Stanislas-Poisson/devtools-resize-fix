@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools፦ የመጠን ለውጥ ማስተካከያ",
+    "description": "DevTools ከተሰካ በኋላ ገጽ ሲታደስ አቀማመጡን የሚያበላሸውን የChromium ስህተት ያስተካክላል። DevTools ክፍት ሲሆን ብቻ ይሰራል።"
+  },
+  "options": {
+    "title": "ቅንብሮች",
+    "enabled": "ነቅቷል",
+    "enabledHelp": "ቅጥያውን ሳያስወግድ ማስተካከያውን ሙሉ በሙሉ ያጠፋል።",
+    "language": "ቋንቋ",
+    "languageAuto": "አሳሹን ተከተል",
+    "languageUnreviewed": "ይህ ትርጉም ቋንቋውን በሚናገር ሰው አልተመረመረም። ስህተቶችን ሊይዝ ይችላል።",
+    "languageReport": "ስህተት ሪፖርት አድርግ",
+    "languageEdit": "በፋይሉ ውስጥ አስተካክል",
+    "nudgePx": "የመቀየሪያ መጠን (px)",
+    "nudgePxHelp": "የመስኮቱ ስፋት ስንት ፒክሰል ተቀንሶ ይመለሳል። በጣም ትንሽ ከሆነ አንዳንድ ሥርዓቶች ይተውታል፤ በጣም ትልቅ ከሆነ ይታያል።",
+    "restoreDelayMs": "የመመለስ መዘግየት (ms)",
+    "restoreDelayMsHelp": "መስኮቱን በማሳነስ እና በመመለስ መካከል ያለው ጊዜ። በጣም አጭር ከሆነ አሳሹ ሁለቱን ለውጦች ምንም ወደማይሠራ አንድ ሊያዋህዳቸው ይችላል።",
+    "reset": "ወደ ነባሪ መልስ",
+    "saved": "ተቀምጧል።",
+    "navigation": "የቅንብሮች ክፍሎች",
+    "about": "ስለ",
+    "aboutText": "የተያያዙ DevTools ዳግም ከተጫኑ በኋላ የገጽ አቀማመጥን የሚያበላሹበትን የChromium ስህተት ያስተካክላል። ስሪት"
+  },
+  "appearance": {
+    "title": "ገጽታ",
+    "help": "ቀለሞች፣ ንፅፅር፣ እንቅስቃሴ እና ጽሑፍ፣ በተሻለ ለማየት እና ለማንበብ። እያንዳንዱ የቅጥያው ገጽ እነዚህን ምርጫዎች ይከተላል።",
+    "themeLabel": "ገጽታ",
+    "theme": {
+      "auto": "ሥርዓቱን ተከተል",
+      "light": "ብሩህ",
+      "dark": "ጨለማ"
+    },
+    "visionLabel": "የቀለም እይታ",
+    "vision": {
+      "standard": "መደበኛ",
+      "red-green": "ቀይ-አረንጓዴ የቀለም ዓይነ ስውርነት",
+      "blue-yellow": "ሰማያዊ-ቢጫ የቀለም ዓይነ ስውርነት",
+      "monochrome": "ቀለም የለም"
+    },
+    "contrastLabel": "ንፅፅር",
+    "contrast": {
+      "auto": "ሥርዓቱን ተከተል",
+      "standard": "መደበኛ",
+      "high": "ከፍተኛ"
+    },
+    "motionLabel": "እንቅስቃሴ",
+    "motion": {
+      "auto": "ሥርዓቱን ተከተል",
+      "reduce": "የተቀነሰ"
+    },
+    "scaleLabel": "የጽሑፍ መጠን",
+    "previewTitle": "ቅድመ እይታ",
+    "previewHelp": "ገጾቹ በምርጫዎችዎ እንዲህ ይታያሉ። እያንዳንዱ ለውጥ እዚህ ወዲያውኑ ይታያል።",
+    "previewText": "ይህ የጽሑፍ መጠንን እና በፊደላት፣ በቃላት እና በመስመሮች መካከል ያለውን ክፍተት ለመገምገም የናሙና አንቀጽ ነው።",
+    "previewLink": "አገናኝ",
+    "previewPrimary": "ዋና እርምጃ",
+    "previewSecondary": "ሌላ እርምጃ",
+    "palette": "ቀለሞች",
+    "primary": "ዋና",
+    "success": "ስኬት",
+    "warning": "ማስጠንቀቂያ",
+    "error": "ስህተት",
+    "info": "መረጃ",
+    "successText": "ቅንብሩ ተቀምጧል።",
+    "warningText": "የመስኮቱ መጠን ይቀየራል።",
+    "errorText": "ዋጋው ከክልል ውጭ ነው።",
+    "infoText": "ማስተካከያው DevTools ክፍት ሲሆን ይሠራል።",
+    "spacingLabel": "የጽሑፍ ክፍተት",
+    "spacing": {
+      "default": "የተለመደ",
+      "wide": "ሰፊ",
+      "wcag": "የWCAG 1.4.12 ዝቅተኛ",
+      "widest": "እጅግ ሰፊ"
+    }
+  },
+  "debug": {
+    "record": "መዝገቡን ይቅዱ",
+    "paused": "መዝገቡ ጠፍቷል። ምንም አይመዘገብም።",
+    "title": "የስህተት ማረሚያ መዝገብ",
+    "on": "ማስተካከያ ነቅቷል",
+    "off": "ማስተካከያ ጠፍቷል",
+    "clear": "አጽዳ",
+    "empty": "እስካሁን ምንም አልተመዘገበም። በገጽ ላይ DevTools ይክፈቱ እና ገጹን እንደገና ይጫኑ።"
+  },
+  "about": {
+    "source": "ምንጭ ኮድ",
+    "issues": "ችግር ሪፖርት አድርግ",
+    "privacy": "የግላዊነት መመሪያ",
+    "madeBy": "የተሠራው በStanislas Poisson (Zairakai)",
+    "support": "ዥረቱን ደግፍ",
+    "website": "ድር ጣቢያ",
+    "links": "ፕሮጀክት",
+    "profiles": "ፈልጉኝ",
+    "footerTitle": "ስለ ደራሲው",
+    "footerText": "ከፍተኛ fullstack ገንቢ Stanislas Poisson የZairakai ሥነ-ምህዳርን በግልጽ ይገነባል እና ኮዱን በTwitch ላይ በቀጥታ ይጽፋል።",
+    "licence": "የMIT ፈቃድ",
+    "group": "የZairakai ቡድን"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Dogoggora Chromium DevTools hidhame booda deebi'ee fe'uun fuula barbaachisu balleessu sirreessa."
+  },
+  "options": {
+    "title": "Qindaa'inoota",
+    "enabled": "Banameera",
+    "enabledHelp": "Sirreeffamni guutummaatti hin hojjetu, dabalataa sana hin balleessin.",
+    "language": "Afaan",
+    "languageAuto": "Biraawzara hordofi",
+    "languageUnreviewed": "Namni afaan sana dubbatu hiikni kun hin sakatta'in. Dogoggoraan keessatti argamuu danda'a.",
+    "languageReport": "Dogoggora gabaasi",
+    "languageEdit": "Faayilii keessatti sirreessi",
+    "nudgePx": "Hamma jijjiirraa (px)",
+    "nudgePxHelp": "Piiksela meeqa balʼina foddaa xiqqeessanii deebisu. Yoo baay'ee xiqqaate, sirnoonni tokko tokko ni dhiisu; yoo baay'ee guddate, ni mul'ata.",
+    "restoreDelayMs": "Turtii deebisuu (ms)",
+    "restoreDelayMsHelp": "Yeroo xiqqeessuu fi deebisuu foddaa gidduu jiru. Yoo baay'ee gabaabaate, biraawzarri jijjiirama lamaan gara tokkootti walitti makuu danda'a kan homaa hin hojjenne.",
+    "reset": "Duraan jiru deebisi",
+    "saved": "Kuufameera.",
+    "navigation": "Kutaalee qindaa'inootaa",
+    "about": "Waa'ee",
+    "aboutText": "Dogoggora Chromium DevTools hidhaman sirna fuula deebi'ee fe'amuun booda diigu sirreessa. Gosa"
+  },
+  "appearance": {
+    "title": "Bifa",
+    "help": "Halluu, garaagarummaa ibsaa, socho'uu fi barreeffama, akka gaariitti argituu fi dubbistuuf. Fuulli dabalataa hundi filannoowwan kana hordofa.",
+    "themeLabel": "Mataduree",
+    "theme": {
+      "auto": "Sirna hordofi",
+      "light": "Ifaa",
+      "dark": "Dukkanaa'aa"
+    },
+    "visionLabel": "Argaa halluu",
+    "vision": {
+      "standard": "Idilee",
+      "red-green": "Jaamummaa halluu diimaa-magariisaa",
+      "blue-yellow": "Jaamummaa halluu cuquliisaa-bulloo",
+      "monochrome": "Halluu malee"
+    },
+    "contrastLabel": "Garaagarummaa ibsaa",
+    "contrast": {
+      "auto": "Sirna hordofi",
+      "standard": "Idilee",
+      "high": "Ol'aanaa"
+    },
+    "motionLabel": "Socho'uu",
+    "motion": {
+      "auto": "Sirna hordofi",
+      "reduce": "Hir'ifame"
+    },
+    "scaleLabel": "Hamma barreeffamaa",
+    "previewTitle": "Dursa ilaaluu",
+    "previewHelp": "Akkasitti fuulonni filannoo keetiin mul'atu. Jijjiiramni hundi asitti battalumatti mul'ata.",
+    "previewText": "Kun keewwata fakkeenyaati, hamma barreeffamaa fi iddoo qubeewwan, jechootaa fi sarara gidduu jiru madaaluuf.",
+    "previewLink": "Hidhaa",
+    "previewPrimary": "Gochaa ijoo",
+    "previewSecondary": "Gochaa biraa",
+    "palette": "Halluuwwan",
+    "primary": "Inni jalqabaa",
+    "success": "Milkaa'ina",
+    "warning": "Akeekkachiisa",
+    "error": "Dogoggora",
+    "info": "Odeeffannoo",
+    "successText": "Qindaa'inni kuufameera.",
+    "warningText": "Hammi foddaa ni jijjiirama.",
+    "errorText": "Gatiin daangaa ala jira.",
+    "infoText": "Sirreeffamni yeroo DevTools banamu hojjeta.",
+    "spacingLabel": "Iddoo barreeffamaa",
+    "spacing": {
+      "default": "Idilee",
+      "wide": "Bal'aa",
+      "wcag": "Xiqqaan WCAG 1.4.12",
+      "widest": "Kan caalaatti bal'aa"
+    }
+  },
+  "debug": {
+    "record": "Galmee galmeessi",
+    "paused": "Galmeen cufameera. Homaatuu hin galmaa’u.",
+    "title": "Galmee dogoggora sirreessuu",
+    "on": "Sirreeffamni banameera",
+    "off": "Sirreeffamni cufameera",
+    "clear": "Haqi",
+    "empty": "Ammaaf homaa hin galmoofne. DevTools fuula tokko irratti banii deebisii fe'i."
+  },
+  "about": {
+    "source": "Koodii madda",
+    "issues": "Rakkoo gabaasi",
+    "privacy": "Imaammata iccitii",
+    "madeBy": "Stanislas Poisson (Zairakai) tiin hojjetame",
+    "support": "Stream deeggari",
+    "website": "Marsariitii",
+    "links": "Pirojektii",
+    "profiles": "Na barbaadi",
+    "footerTitle": "Waa'ee barreessaa",
+    "footerText": "Stanislas Poisson, misoomsaa fullstack ol'aanaan, ekosistemii Zairakai ifatti ijaaraa kallattiin Twitch irratti koodii barreessa.",
+    "licence": "Hayyama MIT",
+    "group": "Gareen Zairakai"
+  }
+}

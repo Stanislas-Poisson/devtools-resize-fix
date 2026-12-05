@@ -1,0 +1,100 @@
+{
+  "ext": {
+    "name": "DevTools Resize Fix",
+    "description": "Reparearret de Chromium-bug dêr't fêstmakke DevTools de sidelay-out nei it opnij laden ferneatiget."
+  },
+  "options": {
+    "title": "Ynstellings",
+    "enabled": "Ynskeakele",
+    "enabledHelp": "Skeakelet de korreksje folslein út sûnder de útwreiding te ferwiderjen.",
+    "language": "Taal",
+    "languageAuto": "De browser folgje",
+    "languageUnreviewed": "Dizze oersetting is net kontrolearre troch immen dy't de taal sprekt. Se kin flaters befetsje.",
+    "languageReport": "In flater melde",
+    "languageEdit": "Yn it bestân korrigearje",
+    "nudgePx": "Grutte fan de ferpleatsing (px)",
+    "nudgePxHelp": "Mei hoefolle piksels de breedte fan it finster ferlytse en werombrocht wurdt. Te lyts en guon systemen negearje it; te grut en it falt op.",
+    "restoreDelayMs": "Fertraging by weromsette (ms)",
+    "restoreDelayMsHelp": "Tiid tusken it ferlytsjen en it weromsetten fan it finster. Is it te koart, dan kin de browser de twa wizigingen gearfoegje ta ien dy't neat docht.",
+    "reset": "Standertwearden weromsette",
+    "saved": "Bewarre.",
+    "navigation": "Dielen fan de ynstellings",
+    "about": "Oer",
+    "aboutText": "Reparearret de Chromium-flater wêrby't fêstmakke DevTools de yndieling fan in side ferneatigje nei it opnij laden. Ferzje"
+  },
+  "appearance": {
+    "title": "Uterlik",
+    "help": "Kleuren, kontrast, beweging en tekst, om sa goed mooglik te sjen en te lêzen. Elke side fan de útwreiding folget dizze kar.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "It systeem folgje",
+      "light": "Ljocht",
+      "dark": "Tsjuster"
+    },
+    "visionLabel": "Kleursjen",
+    "vision": {
+      "standard": "Standert",
+      "red-green": "Read-grien kleurblinens",
+      "blue-yellow": "Blau-giel kleurblinens",
+      "monochrome": "Gjin kleur"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "It systeem folgje",
+      "standard": "Standert",
+      "high": "Heech"
+    },
+    "motionLabel": "Beweging",
+    "motion": {
+      "auto": "It systeem folgje",
+      "reduce": "Fermindere"
+    },
+    "scaleLabel": "Tekstgrutte",
+    "previewTitle": "Foarbyld",
+    "previewHelp": "Sa sjogge de siden der út mei jo kar. Elke wiziging is hjir fuortdaliks te sjen.",
+    "previewText": "Dit is in foarbyldalinea om de tekstgrutte en de romte tusken letters, wurden en rigels te beoardieljen.",
+    "previewLink": "In keppeling",
+    "previewPrimary": "Haadaksje",
+    "previewSecondary": "Oare aksje",
+    "palette": "Kleuren",
+    "primary": "Primêr",
+    "success": "Slagge",
+    "warning": "Warskôging",
+    "error": "Flater",
+    "info": "Ynformaasje",
+    "successText": "De ynstelling is bewarre.",
+    "warningText": "De grutte fan it finster wurdt wizige.",
+    "errorText": "De wearde is bûten it berik.",
+    "infoText": "De korreksje wurket as DevTools iepen is.",
+    "spacingLabel": "Tekstôfstân",
+    "spacing": {
+      "default": "Gewoan",
+      "wide": "Breed",
+      "wcag": "Minimum fan WCAG 1.4.12",
+      "widest": "Breedst"
+    }
+  },
+  "debug": {
+    "record": "It logboek opnimme",
+    "paused": "It logboek is út. Der wurdt neat opnommen.",
+    "title": "Debuglochboek",
+    "on": "Korreksje ynskeakele",
+    "off": "Korreksje útskeakele",
+    "clear": "Wiskje",
+    "empty": "Noch neat fêstlein. Iepenje DevTools op in side en laad dy opnij."
+  },
+  "about": {
+    "source": "Boarnekoade",
+    "issues": "In probleem melde",
+    "privacy": "Privacybelied",
+    "madeBy": "Makke troch Stanislas Poisson (Zairakai)",
+    "support": "De stream stypje",
+    "website": "Webside",
+    "links": "Projekt",
+    "profiles": "Fyn my",
+    "footerTitle": "Oer de skriuwer",
+    "footerText": "Stanislas Poisson, senior fullstack-ûntwikkelder, bout it Zairakai-ekosysteem iepen en programmearret it live op Twitch.",
+    "licence": "MIT-lisinsje",
+    "group": "De Zairakai-groep"
+  }
+}
