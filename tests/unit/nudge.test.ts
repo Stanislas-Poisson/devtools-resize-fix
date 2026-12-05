@@ -81,6 +81,31 @@ describe('window nudge', () => {
     ])
   })
 
+  it('pins what the window has when its position or size is not told', () => {
+    windows.current = { state: 'fullscreen' }
+
+    windowNudge(1, { nudgePx: 5, restoreDelayMs: 100 })
+    vi.advanceTimersByTime(100)
+
+    expect(windows.updates[0]).toEqual({
+      state: 'normal',
+      left: 0,
+      top: 0,
+      width: 0,
+      height: 0,
+    })
+    expect(windows.updates.at(-1)).toEqual({ state: 'fullscreen' })
+  })
+
+  it('does not restore a state when the window did not tell its own', () => {
+    windows.current = { state: undefined, width: 800, height: 600 }
+
+    windowNudge(1, { nudgePx: 5, restoreDelayMs: 100 })
+    vi.advanceTimersByTime(100)
+
+    expect(windows.updates.at(-1)).toEqual({ width: 800 })
+  })
+
   it('does nothing when the window is gone', () => {
     windows.current = undefined as never
     windowNudge(1, { nudgePx: 3, restoreDelayMs: 150 })
