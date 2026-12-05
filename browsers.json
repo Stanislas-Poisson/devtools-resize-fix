@@ -1,0 +1,6 @@
+{
+  "chromium": {
+    "label": "Chrome, Edge, Brave and Opera",
+    "manifest": "manifests/chromium.json"
+  }
+}

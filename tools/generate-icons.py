@@ -1,11 +1,11 @@
 """
-Regenerate the extension icons (icons/icon16.png, icon48.png, icon128.png).
+Regenerate the extension icons (public/icons/icon16.png, icon48.png, icon128.png).
 
 Simple double-arrow glyph on a rounded square background, evoking the
 "width nudge" the extension performs. No external assets, no network —
 just Pillow primitives, so anyone can rebuild the icons deterministically.
 
-Usage: python3 icons/generate.py
+Usage: python3 tools/generate-icons.py
 """
 
 from pathlib import Path
@@ -64,7 +64,7 @@ def draw_icon(size: int) -> Image.Image:
 
 
 def main() -> None:
-    out_dir = Path(__file__).parent
+    out_dir = Path(__file__).resolve().parent.parent / "public" / "icons"
     for size in SIZES:
         icon = draw_icon(size)
         out_path = out_dir / f"icon{size}.png"
