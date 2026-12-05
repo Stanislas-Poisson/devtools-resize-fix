@@ -9,66 +9,72 @@ on:
 permissions:
   contents: read
 
+# The order: the build, the checks, the tests (unit, then the browsers), then the zips. Each job waits for the ones
+# before it, so a zip is made only when everything before it passed.
 jobs:
-  validate-manifest:
-    name: Validate Manifest & Version
+  build:
+    name: Build
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: Validate manifest.json format
-        run: jq . manifest.json > /dev/null
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
 
-      - name: Check manifest version matches CHANGELOG.md
-        run: |
-          MANIFEST_VERSION=$(jq -r '.version' manifest.json)
-          CHANGELOG_VERSION=$(grep -m 1 -E '^## [0-9]+\.[0-9]+\.[0-9]+' CHANGELOG.md | sed -E 's/^## ([0-9]+\.[0-9]+\.[0-9]+).*/\1/')
+      - run: npm ci
+      - run: npm run build
 
-          if [ "$MANIFEST_VERSION" != "$CHANGELOG_VERSION" ]; then
-            echo "Error: manifest.json version ($MANIFEST_VERSION) does not match CHANGELOG.md version ($CHANGELOG_VERSION)"
-            exit 1
-          fi
-          echo "Version match confirmed: $MANIFEST_VERSION"
+      - name: Keep the build for the zips
+        uses: actions/upload-artifact@v7
+        with:
+          name: dist
+          path: dist/
+          retention-days: 1
 
-  build-check:
-    name: ShellCheck & Build Validation
+  check:
+    name: Checks
+    needs: build
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: Run ShellCheck on build.sh
-        run: shellcheck build.sh
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
 
-      - name: Execute build.sh
-        run: bash build.sh
+      - run: npm ci
+      - run: make quality
 
-      - name: Verify build zip contents
-        run: |
-          ZIP_FILE=$(ls dist/*.zip 2>/dev/null | head -n 1)
-          if [ -z "$ZIP_FILE" ]; then
-            echo "Error: No zip file produced by build.sh"
-            exit 1
-          fi
+  test:
+    name: Tests
+    needs: check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
 
-          echo "Checking contents of $ZIP_FILE..."
-          ZIP_CONTENTS=$(unzip -l "$ZIP_FILE")
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
 
-          REQUIRED_FILES=("manifest.json" "LICENSE")
-          for file in "${REQUIRED_FILES[@]}"; do
-            if ! echo "$ZIP_CONTENTS" | grep -q "$file"; then
-              echo "Error: Missing required file '$file' in $ZIP_FILE"
-              exit 1
-            fi
-          done
-          echo "All required files present in zip archive."
+      - run: npm ci
+      - run: make test
 
-  # The package is loaded in the real browsers of the runner, with DevTools open on a page. See tests/e2e.
+  # The extension in a real browser, from the build that was made: Chrome and Edge run the chromium build.
   e2e:
     name: Browser test (${{ matrix.browser }})
+    needs: check
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     strategy:
       fail-fast: false
       matrix:
@@ -77,25 +83,62 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: Install the test dependencies
-        working-directory: tests/e2e
-        run: npm ci
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
 
-      - name: Build the package
-        run: bash build.sh
+      - run: npm ci
 
-      # DevTools only opens in a browser with a window: a virtual screen replaces headless mode.
+      - name: Take the build
+        uses: actions/download-artifact@v7
+        with:
+          name: dist
+          path: dist/
+
       - name: Run the tests in ${{ matrix.browser }}
-        working-directory: tests/e2e
         env:
           BROWSER: ${{ matrix.browser }}
-        run: xvfb-run -a npm test
+        # DevTools only opens in a browser with a window: a virtual screen replaces headless mode.
+        run: xvfb-run -a npm run e2e
 
-  # The check that the branch protection requires. It runs even when a job
-  # fails, and fails with it: a skipped job would count as a success.
+  package:
+    name: Zips
+    needs: [test, e2e]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+
+      - run: npm ci
+
+      - name: Take the build that was checked and tested
+        uses: actions/download-artifact@v7
+        with:
+          name: dist
+          path: dist/
+
+      - run: npm run package
+
+      - name: Keep the zips
+        uses: actions/upload-artifact@v7
+        with:
+          name: zips
+          path: dist/*.zip
+          retention-days: 7
+
+  # The check that the branch protection requires. It runs even when a job fails, and fails with it: a skipped job
+  # would count as a success.
   ci:
     name: ci
-    needs: [validate-manifest, build-check, e2e]
+    needs: [build, check, test, e2e, package]
     runs-on: ubuntu-latest
     if: always()
     steps:
