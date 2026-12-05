@@ -114,6 +114,7 @@ async function launchOnce(dir, devtools) {
     const options = new edge.Options()
       .addArguments(...args(dir, devtools))
       .excludeSwitches('disable-extensions')
+      .setLoggingPrefs({ browser: 'ALL' })
 
     options.setBrowserVersion('stable')
     builder.forBrowser(Browser.EDGE).setEdgeOptions(options)
@@ -121,6 +122,7 @@ async function launchOnce(dir, devtools) {
     const options = new chrome.Options()
       .addArguments(...args(dir, devtools))
       .excludeSwitches('disable-extensions')
+      .setLoggingPrefs({ browser: 'ALL' })
 
     // Chrome for Testing, downloaded by Selenium Manager: the Chrome of a machine can ignore --load-extension.
     options.setBrowserVersion('stable')
@@ -194,14 +196,40 @@ export async function openPage(driver, url, ready) {
   await driver.switchTo().newWindow('tab')
   await driver.get(url)
 
-  await waitFor(
-    async () =>
-      await driver.executeScript(
-        `return !!document.querySelector(arguments[0])`,
-        ready,
-      ),
-    { message: `${url} to draw ${ready}` },
-  )
+  try {
+    await waitFor(
+      async () =>
+        await driver.executeScript(
+          `return !!document.querySelector(arguments[0])`,
+          ready,
+        ),
+      { message: `${url} to draw ${ready}` },
+    )
+  } catch (error) {
+    // What the page shows when it does not draw: without it, a run on a machine that cannot be reached says nothing.
+    error.message += `\n${await describePage(driver)}`
+
+    throw error
+  }
+}
+
+// The address, the state, the start of the text of the page, and what its console said.
+async function describePage(driver) {
+  try {
+    const page = await driver.executeScript(
+      `return { url: location.href, state: document.readyState, text: document.body?.innerText.slice(0, 300) ?? null, html: document.body?.innerHTML.slice(0, 300) ?? null }`,
+    )
+    const logs = await driver
+      .manage()
+      .logs()
+      .get('browser')
+      .then((entries) => entries.map((entry) => entry.message))
+      .catch(() => ['(no console log)'])
+
+    return `page: ${JSON.stringify(page)}\nconsole: ${JSON.stringify(logs)}`
+  } catch (error) {
+    return `page: not readable (${error.message})`
+  }
 }
 
 export async function quitBrowser(driver) {
