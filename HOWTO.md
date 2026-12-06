@@ -80,9 +80,9 @@ is shown in English.
   DevTools is actually docked or undocked (floating in its own window).
   When undocked, the nudge is harmless but unnecessary - there is no
   public Chrome API to detect dock state from an extension.
-- The bug was seen in Chrome and Opera GX. It was not seen in Edge or Firefox,
-  so the extension is not published for them: Edge users can install it from
-  the Chrome Web Store. Open an issue if you can reproduce the bug there.
+- The bug was seen in Chrome and Opera GX. It was not seen in Firefox, so the
+  extension is not published for it. It is published on Microsoft Edge Add-ons
+  too. Open an issue if you can reproduce the bug in Firefox.
 
 ## Debugging
 
