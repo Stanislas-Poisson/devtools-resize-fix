@@ -10,7 +10,7 @@
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
   },
-  "permissions": ["tabs", "windows", "storage"],
+  "permissions": ["windows", "storage"],
   "devtools_page": "devtools/index.html",
   "options_ui": {
     "page": "options/index.html",

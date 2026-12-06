@@ -39,8 +39,7 @@ THE OPTIONS PAGE
 
 WHY IT ASKS FOR SO FEW PERMISSIONS
 DevTools Resize Fix never reads, modifies, or has access to the content of any page you visit. It only needs:
-- "tabs" - to find which browser window the inspected tab belongs to.
-- "windows" - to trigger the resize nudge on that window.
+- "windows" - to find which browser window the inspected tab belongs to and to trigger the resize nudge on it.
 - "storage" - to remember your settings and to keep the debug log, entirely on your device.
 
 There is no host permission for any website, because the extension doesn't need to see page content to do its job. It works identically on every site.
@@ -68,12 +67,6 @@ Fixes a Chromium layout bug: forces a tiny, invisible window resize so the inspe
 ### Permission justifications
 
 Each text is 1000 characters at most.
-
-#### `tabs`
-
-```text
-Used to read the parent window id of the currently inspected tab (chrome.tabs.get), so the extension knows which browser window to resize. No tab URL, title, or page content is read, stored, or transmitted.
-```
 
 #### `windows`
 
