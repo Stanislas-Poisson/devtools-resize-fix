@@ -21,7 +21,7 @@ Opera GX and was not seen in Edge, where the extension may not be needed; Brave
 was not tested. Open `edge://extensions`, `opera://extensions` or
 `brave://extensions`, enable **Developer mode** and use **Load unpacked** on the
 unzipped release. The extension asks for no permission
-that these browsers do not know (`tabs`, `windows`, `storage`, `devtools_page`).
+that these browsers do not know (`windows`, `storage`, `devtools_page`).
 
 ### From source
 

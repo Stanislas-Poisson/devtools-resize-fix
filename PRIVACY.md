@@ -44,10 +44,9 @@ transmitted, cleared if you remove the extension):
 
 ## Permissions used
 
-- **`tabs`** - to identify the browser window that owns the tab currently
-  being inspected in DevTools, so the correct window can be resized. No
-  tab URL, title, or page content is read or stored.
-- **`windows`** - to perform the resize itself.
+- **`windows`** - to find the browser window that owns the tab being
+  inspected in DevTools and to resize it. No tab URL, title, or page content
+  is read or stored.
 - **`storage`** - to save your options and the local debug log described
   above.
 
