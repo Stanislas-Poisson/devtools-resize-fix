@@ -8,9 +8,11 @@
 
 [![CI][ci-badge]][ci]
 [![Release][release-badge]][releases]
-[![Chrome Web Store][store-badge]][store]
-[![Manifest V3][mv3-badge]][manifest]
 [![License][license-badge]][license]
+[![Manifest V3][mv3-badge]][manifest]
+
+[![Chrome Web Store][chrome-badge]][chrome]
+[![Edge Add-ons][edge-badge]][edge]
 
 A tiny Chrome/Chromium extension that fixes an annoying, long-standing
 Chromium bug: when DevTools is docked (bottom, side, or right) and you
@@ -24,9 +26,9 @@ window or toggle DevTools off and on again to "unstick" the layout.
 
 ## Install
 
-[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/devtools-resize-fix/dcpnklkeicghdphjbcbaccemjofdagli) (the badge above links there too).
+Install from the [Chrome Web Store][chrome] or [Microsoft Edge Add-ons][edge] (the badges above link there too).
 
-Other ways (release zip, Edge, Opera, Brave, from source), the options, the debug page and how it works: see the [HOWTO](HOWTO.md).
+Other ways (release zip, Opera, Brave, from source), the options, the debug page and how it works: see the [HOWTO](HOWTO.md).
 
 ## Develop
 
@@ -81,9 +83,11 @@ games with the chat.*
 [ci]: https://github.com/Stanislas-Poisson/devtools-resize-fix/actions/workflows/ci.yml
 [release-badge]: https://img.shields.io/github/v/release/Stanislas-Poisson/devtools-resize-fix
 [releases]: https://github.com/Stanislas-Poisson/devtools-resize-fix/releases
-[store-badge]: https://img.shields.io/chrome-web-store/v/dcpnklkeicghdphjbcbaccemjofdagli?logo=googlechrome&logoColor=white
-[store]: https://chromewebstore.google.com/detail/devtools-resize-fix/dcpnklkeicghdphjbcbaccemjofdagli
-[mv3-badge]: https://img.shields.io/badge/manifest-v3-4285F4?logo=googlechrome&logoColor=white
-[manifest]: manifests/base.json
 [license-badge]: https://img.shields.io/github/license/Stanislas-Poisson/devtools-resize-fix
 [license]: LICENSE
+[chrome-badge]: https://img.shields.io/chrome-web-store/v/dcpnklkeicghdphjbcbaccemjofdagli?logo=googlechrome
+[chrome]: https://chromewebstore.google.com/detail/devtools-resize-fix/dcpnklkeicghdphjbcbaccemjofdagli
+[edge]: https://microsoftedge.microsoft.com/addons/detail/devtools-resize-fix/opcklkbnnnbgigjnohplpkgccffankkk
+[mv3-badge]: https://img.shields.io/badge/manifest-v3-4285F4?logo=googlechrome
+[manifest]: manifests/base.json
+[edge-badge]: https://img.shields.io/badge/edge%20add--ons-available-0078D7.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTWljcm9zb2Z0IEVkZ2U8L3RpdGxlPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0yMS44NiAxNy44NnEuMTQgMCAuMjUuMTIuMS4xMy4xLjI1dC0uMTEuMzNsLS4zMi40Ni0uNDMuNTMtLjQ0LjVxLS4yMS4yNS0uMzguNDJsLS4yMi4yM3EtLjU4LjUzLTEuMzQgMS4wNC0uNzYuNTEtMS42LjkxLS44Ni40LTEuNzQuNjR0LTEuNjcuMjRxLS45IDAtMS42OS0uMjgtLjgtLjI4LTEuNDgtLjc4LS42OC0uNS0xLjIyLTEuMTctLjUzLS42Ni0uOTItMS40NC0uMzgtLjc3LS41OC0xLjYtLjItLjgzLS4yLTEuNjcgMC0xIC4zMi0xLjk2LjMzLS45Ny44Ny0xLjguMTQuOTUuNTUgMS43Ny40MS44MiAxLjAyIDEuNS42LjY4IDEuMzggMS4yMS43OC41NCAxLjY0LjkuODYuMzYgMS43Ny41Ni45Mi4yIDEuOC4yIDEuMTIgMCAyLjE4LS4yNCAxLjA2LS4yMyAyLjA2LS43MmwuMi0uMS4yLS4wNXptLTE1LjUtMS4yN3EwIDEuMS4yNyAyLjE1LjI3IDEuMDYuNzggMi4wMy41MS45NiAxLjI0IDEuNzcuNzQuODIgMS42NiAxLjQtMS40Ny0uMi0yLjgtLjc0LTEuMzMtLjU1LTIuNDgtMS4zNy0xLjE1LS44My0yLjA4LTEuOS0uOTItMS4wNy0xLjU4LTIuMzNULjM2IDE0Ljk0UTAgMTMuNTQgMCAxMi4wNnEwLS44MS4zMi0xLjQ5LjMxLS42OC44My0xLjIzLjUzLS41NSAxLjItLjk2LjY2LS40IDEuMzUtLjY2Ljc0LS4yNyAxLjUtLjM5Ljc4LS4xMiAxLjU1LS4xMi43IDAgMS40Mi4xLjcyLjEyIDEuNC4zNS42OC4yMyAxLjMyLjU3LjYzLjM1IDEuMTYuODMtLjM1IDAtLjcuMDctLjMzLjA3LS42NS4yM3YtLjAycS0uNjMuMjgtMS4yLjc0LS41Ny40Ni0xLjA1IDEuMDQtLjQ4LjU4LS44NyAxLjI2LS4zOC42Ny0uNjUgMS4zOS0uMjcuNzEtLjQyIDEuNDQtLjE1LjcyLS4xNSAxLjM4ek0xMS45Ni4wNnExLjcgMCAzLjMzLjM5IDEuNjMuMzggMy4wNyAxLjE1IDEuNDMuNzcgMi42MiAxLjkzIDEuMTggMS4xNiAxLjk4IDIuNy40OS45NC43NiAxLjk2LjI4IDEgLjI4IDIuMDggMCAuODktLjIzIDEuNy0uMjQuOC0uNjkgMS40OC0uNDUuNjgtMS4xIDEuMjItLjY0LjUzLTEuNDUuODgtLjU0LjI0LTEuMTEuMzYtLjU4LjEzLTEuMTYuMTMtLjQyIDAtLjk3LS4wMy0uNTQtLjAzLTEuMS0uMTItLjU1LS4xLTEuMDUtLjI4LS41LS4xOS0uODQtLjUtLjEyLS4wOS0uMjMtLjI0LS4xLS4xNi0uMS0uMzMgMC0uMTUuMTYtLjM1LjE2LS4yLjM1LS41LjItLjI4LjM2LS42OC4xNi0uNC4xNi0uOTUgMC0xLjA2LS40LTEuOTYtLjQtLjkxLTEuMDYtMS42NC0uNjYtLjc0LTEuNTItMS4yOC0uODYtLjU1LTEuNzktLjg5LS44NC0uMy0xLjcyLS40NC0uODctLjE0LTEuNzYtLjE0LTEuNTUgMC0zLjA2LjQ1VC45NCA3LjU1cS43MS0xLjc0IDEuODEtMy4xMyAxLjEtMS4zOCAyLjUyLTIuMzVRNi42OCAxLjEgOC4zNy41OHExLjctLjUyIDMuNTgtLjUyWiIvPjwvc3ZnPg%3D%3D
