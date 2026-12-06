@@ -47,10 +47,10 @@ Everything runs in the Node image through `make`; the [HOWTO](HOWTO.md) says how
 <summary>Show the statistics</summary>
 
 <p>
-  <img src="https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/projects/devtools-resize-fix.svg" width="420" alt="Statistics of devtools-resize-fix" />
-  <img src="https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/charts/projects/devtools-resize-fix/activity.svg" width="420" alt="Activity of devtools-resize-fix" />
-  <img src="https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/charts/projects/devtools-resize-fix/punch-card.svg" width="420" alt="Punch card of devtools-resize-fix" />
-  <img src="https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/charts/projects/devtools-resize-fix/releases.svg" width="420" alt="Releases of devtools-resize-fix" />
+  <img src="https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/projects/devtools-resize-fix.svg" width="416" alt="Statistics of devtools-resize-fix" />
+  <img src="https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/charts/projects/devtools-resize-fix/activity.svg" width="416" alt="Activity of devtools-resize-fix" />
+  <img src="https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/charts/projects/devtools-resize-fix/punch-card.svg" width="416" alt="Punch card of devtools-resize-fix" />
+  <img src="https://raw.githubusercontent.com/Stanislas-Poisson/Stanislas-Poisson/main/assets/charts/projects/devtools-resize-fix/releases.svg" width="416" alt="Releases of devtools-resize-fix" />
 </p>
 
 </details>
@@ -63,7 +63,6 @@ MIT - see [LICENSE](LICENSE).
 
 ### Stanislas Poisson - Zairakai
 
-<!-- Drafted by Claude at Stanislas's request - edit freely, it's a guess, not a bio. -->
 *Software developer who occasionally gets annoyed enough at a bug to fix
 it and ship the fix as a tiny open-source tool - this extension being a
 good example. Also streams on Twitch as **Zairakai**, mixing code and
